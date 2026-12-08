@@ -38,3 +38,26 @@ def padronizar_time(nome: str) -> str:
     if canonico not in TIMES:
         raise ValueError(f'Time desconhecido: {nome!r}. Adicione-o em times.py.')
     return canonico
+
+
+# Os nomes canônicos não têm acento (são chaves); na tela aparecem assim:
+_EXIBICAO = {
+    'America-MG': 'América-MG', 'America-RN': 'América-RN', 'Athletico-PR': 'Athletico-PR',
+    'Atletico-GO': 'Atlético-GO', 'Atletico-MG': 'Atlético-MG', 'Avai': 'Avaí',
+    'Botafogo-RJ': 'Botafogo', 'Ceara': 'Ceará', 'Criciuma': 'Criciúma', 'Cuiaba': 'Cuiabá',
+    'Goias': 'Goiás', 'Gremio': 'Grêmio', 'Gremio Prudente': 'Grêmio Prudente',
+    'Nautico': 'Náutico', 'Parana': 'Paraná', 'Santo Andre': 'Santo André',
+    'Sao Caetano': 'São Caetano', 'Sao Paulo': 'São Paulo', 'Vitoria': 'Vitória',
+}
+_FEMININOS = {'Chapecoense', 'Ponte Preta', 'Portuguesa'}
+
+
+def nome_exibicao(time: str) -> str:
+    return _EXIBICAO.get(time, time)
+
+
+def com_artigo(time: str, artigo: str = 'o') -> str:
+    """'o Flamengo', 'a Chapecoense'; aceita contrações: do/da, no/na."""
+    if time in _FEMININOS:
+        artigo = artigo[:-1] + 'a'
+    return f'{artigo} {nome_exibicao(time)}'

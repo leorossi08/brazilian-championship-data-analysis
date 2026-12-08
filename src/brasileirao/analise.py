@@ -141,3 +141,48 @@ def times_disponiveis(times: pd.DataFrame, temporada: int | None = None) -> list
     if temporada:
         times = times[times['temporada'] == temporada]
     return sorted(times['time'].unique())
+
+
+def corrida(times: pd.DataFrame, temporada: int) -> pd.DataFrame:
+    """Pontos acumulados: linha = enésimo jogo de cada time, coluna = time.
+
+    Conta jogos disputados, não rodadas, porque partidas adiadas saem de ordem.
+    """
+    ano = times[times['temporada'] == temporada].sort_values('data', kind='stable')
+    pontos = ano['resultado'].map({'Vitória': 3, 'Empate': 1, 'Derrota': 0})
+    ano = ano.assign(
+        jogo=ano.groupby('time').cumcount() + 1,
+        pontos=pontos.groupby(ano['time']).cumsum())
+    return ano.pivot(index='jogo', columns='time', values='pontos')
+
+
+def lider_desde(pontos: pd.DataFrame, time: str) -> int | None:
+    """A partir de qual jogo o time ficou sozinho ou empatado na ponta até o fim."""
+    na_ponta = pontos[time] >= pontos.max(axis=1)
+    if not na_ponta.iloc[-1]:
+        return None
+    fora = na_ponta[~na_ponta]
+    return int(na_ponta.index[0] if fora.empty else fora.index[-1] + 1)
+
+
+def trajetoria(times: pd.DataFrame, time: str) -> pd.DataFrame:
+    """Posição final por temporada; anos fora da Série A ficam nulos."""
+    linhas = {}
+    for temporada in sorted(times.loc[times['time'] == time, 'temporada'].unique()):
+        tabela = classificacao(times, temporada)
+        posicao = tabela.index[tabela['time'] == time][0]
+        linhas[int(temporada)] = {
+            'posicao': posicao, 'times': len(tabela), 'pontos': tabela.loc[posicao, 'Pts']}
+    tabela = pd.DataFrame.from_dict(linhas, orient='index')
+    anos = pd.RangeIndex(times['temporada'].min(), times['temporada'].max() + 1, name='temporada')
+    return tabela.reindex(anos)
+
+
+def rebaixados(temporada: int) -> int:
+    """Quantos caíam naquele ano: dois em 2003, quatro desde então."""
+    return 2 if temporada == 2003 else 4
+
+
+def cobertura(partidas: pd.DataFrame, coluna: str = 'mandante_posse_de_bola') -> pd.DataFrame:
+    """Por temporada, quantas partidas existem e quantas têm o dado."""
+    return partidas.groupby('temporada')[coluna].agg(partidas='size', com_dado='count')

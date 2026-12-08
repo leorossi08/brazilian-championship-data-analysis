@@ -94,3 +94,26 @@ def test_campeoes_calculados_batem_com_os_oficiais():
     times = analise.por_time(carga.carregar_partidas())
     calculados = {ano: analise.classificacao(times, ano).loc[1, 'time'] for ano in CAMPEOES}
     assert calculados == CAMPEOES
+
+
+def test_corrida_acumula_pontos_na_ordem_das_datas(criar_partida):
+    partidas = pd.DataFrame([
+        criar_partida('Santos', 'Bahia', (1, 0)),
+        criar_partida('Bahia', 'Santos', (0, 0)),
+    ])
+    partidas['data'] = pd.to_datetime(['2022-08-01', '2022-05-01'])  # fora de ordem
+    pontos = analise.corrida(analise.por_time(partidas), 2022)
+    assert pontos['Santos'].tolist() == [1, 4]
+    assert analise.lider_desde(pontos, 'Santos') == 1
+    assert analise.lider_desde(pontos, 'Bahia') is None
+
+
+def test_trajetoria_deixa_nulo_o_ano_fora_da_serie_a(criar_partida):
+    times = analise.por_time(pd.DataFrame([
+        criar_partida('Santos', 'Bahia', (1, 0), temporada=2020),
+        criar_partida('Gremio', 'Bahia', (1, 0), temporada=2021),
+        criar_partida('Santos', 'Bahia', (0, 1), temporada=2022),
+    ]))
+    posicoes = analise.trajetoria(times, 'Santos')['posicao']
+    assert posicoes.loc[2020] == 1 and posicoes.loc[2022] == 2
+    assert pd.isna(posicoes.loc[2021])

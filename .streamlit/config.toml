@@ -1,0 +1,11 @@
+[theme]
+base = "light"
+primaryColor = "#0E5230"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EFF3F0"
+textColor = "#10231A"
+font = "Archivo:https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&display=swap"
+headingFont = "'Saira Extra Condensed':https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@600;800&display=swap"
+
+[client]
+toolbarMode = "minimal"
