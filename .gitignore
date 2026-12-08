@@ -1,4 +1,52 @@
-.ipynb_checkpoints
-.venv/
+# Python
 __pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Testes e ferramentas
 .pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit (config.toml pode ser versionado; segredos não)
+.streamlit/secrets.toml
+
+# Segredos locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporários
+*.tmp
+*.swp
+*.swo
+*~
+*.log
+
+# data/ é versionado de propósito: o dashboard roda logo após o clone,
+# e o CSV do football-data muda na origem.
