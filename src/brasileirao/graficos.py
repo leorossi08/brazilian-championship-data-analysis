@@ -146,12 +146,13 @@ def posicoes_por_rodada(evolucao: pd.DataFrame, rodada: int, destaque: list[str]
 def resultados_por_temporada(tabela: pd.DataFrame, parciais: set[int]) -> Figure:
     """Saída de analise.por_temporada, com barras de erro; anos de cobertura parcial vazados."""
     figura = Figure()
-    for coluna, nome, cor in (('vitorias', 'Venceu', CORES['Vitória']),
-                              ('derrotas', 'Perdeu', CORES['Derrota'])):
+    # Formato além da cor: verde e vermelho se confundem para daltônicos.
+    for coluna, nome, cor, forma in (('vitorias', 'Venceu', CORES['Vitória'], 'circle'),
+                                     ('derrotas', 'Perdeu', CORES['Derrota'], 'diamond')):
         figura.add_trace(Scatter(
             x=tabela['temporada'], y=tabela[coluna], name=nome, mode='markers',
             marker=dict(color=cor, size=10, symbol=[
-                'circle-open' if a in parciais else 'circle' for a in tabela['temporada']]),
+                f'{forma}-open' if a in parciais else forma for a in tabela['temporada']]),
             error_y=dict(type='data', symmetric=False, color=cor, thickness=1.5,
                          array=tabela[f'{coluna}_max'] - tabela[coluna],
                          arrayminus=tabela[coluna] - tabela[f'{coluna}_min']),
