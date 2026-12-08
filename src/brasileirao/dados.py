@@ -1,0 +1,152 @@
+"""Leitura e limpeza das três fontes, até a tabela única de partidas."""
+import json
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+from .times import padronizar_time
+
+ESTATISTICAS = [
+    'chutes', 'chutes_no_alvo', 'posse_de_bola', 'passes', 'precisao_passes',
+    'faltas', 'cartao_amarelo', 'cartao_vermelho', 'impedimentos', 'escanteios',
+]
+CHAVE = ['temporada', 'mandante', 'visitante']
+PRIMEIRO_ANO_FOOTBALL_DATA = 2012
+# Antes disso a fonte registra quase só zeros em "chutes no alvo".
+PRIMEIRO_ANO_CHUTES_NO_ALVO = 2017
+
+NOMES_JSON = {
+    'Chutes': 'chutes',
+    'Chutes a gol': 'chutes_no_alvo',
+    'Posse de bola': 'posse_de_bola',
+    'Passes': 'passes',
+    'Precisão de passe': 'precisao_passes',
+    'Faltas': 'faltas',
+    'Cartões amarelos': 'cartao_amarelo',
+    'Cartões vermelhos': 'cartao_vermelho',
+    'Impedimentos': 'impedimentos',
+    'Escanteios': 'escanteios',
+}
+
+
+def para_numero(serie: pd.Series) -> pd.Series:
+    """'40%' -> 40.0; '', 'None' e lixo viram nulo."""
+    texto = serie.astype(str).str.rstrip('%')
+    return pd.to_numeric(texto, errors='coerce').astype(float)
+
+
+def temporada_da_data(data: pd.Series) -> pd.Series:
+    """O campeonato de 2020 terminou em fevereiro de 2021."""
+    atrasado = (data.dt.year == 2021) & (data.dt.month <= 2)
+    return data.dt.year - atrasado.astype(int)
+
+
+def marcar_ausentes(partidas: pd.DataFrame) -> pd.DataFrame:
+    """Troca por nulo os zeros que significam 'ninguém coletou'."""
+    df = partidas.copy()
+
+    def zerado_nos_dois(coluna):
+        return (df[f'mandante_{coluna}'].fillna(0) == 0) & (df[f'visitante_{coluna}'].fillna(0) == 0)
+
+    def anular(linhas, colunas):
+        alvo = [f'{lado}_{c}' for lado in ('mandante', 'visitante') for c in colunas]
+        df.loc[linhas, alvo] = np.nan
+
+    # Sem nenhum chute dos dois lados: a partida não tem estatística alguma.
+    anular(zerado_nos_dois('chutes'), ESTATISTICAS)
+    for coluna in ('chutes_no_alvo', 'posse_de_bola', 'passes', 'precisao_passes'):
+        anular(zerado_nos_dois(coluna), [coluna])
+    anular(df['temporada'] < PRIMEIRO_ANO_CHUTES_NO_ALVO, ['chutes_no_alvo'])
+    return df
+
+
+def ler_adaoduque(pasta: Path) -> pd.DataFrame:
+    """Partidas de 2003 a 2024, com as estatísticas de cada lado em colunas."""
+    partidas = pd.read_csv(pasta / 'campeonato-brasileiro-full.csv')
+    stats = pd.read_csv(pasta / 'campeonato-brasileiro-estatisticas-full.csv')
+
+    partidas['data'] = pd.to_datetime(partidas['data'], format='%d/%m/%Y')
+    partidas['temporada'] = temporada_da_data(partidas['data'])
+    partidas = partidas.rename(columns={
+        'ID': 'partida_id', 'rodata': 'rodada',
+        'mandante_Placar': 'gols_mandante', 'visitante_Placar': 'gols_visitante',
+    })
+    for lado in ('mandante', 'visitante'):
+        partidas[lado] = partidas[lado].map(padronizar_time)
+
+    stats['clube'] = stats['clube'].map(padronizar_time)
+    for coluna in ESTATISTICAS:
+        stats[coluna] = para_numero(stats[coluna])
+
+    # Uma linha por (partida, clube) vira duas famílias de colunas na partida.
+    for lado in ('mandante', 'visitante'):
+        do_lado = stats[['partida_id', 'clube', *ESTATISTICAS]].rename(
+            columns={'clube': lado, **{c: f'{lado}_{c}' for c in ESTATISTICAS}})
+        partidas = partidas.merge(do_lado, on=['partida_id', lado], how='left', validate='1:1')
+    return partidas
+
+
+def ler_json_temporada(caminho: Path, temporada: int) -> pd.DataFrame:
+    """Converte o JSON por rodada para o mesmo formato de ler_adaoduque."""
+    rodadas = json.loads(caminho.read_text(encoding='utf-8'))
+    linhas = []
+    for rodada, jogos in rodadas.items():
+        for jogo in jogos:
+            dia, mes = jogo['date'].split('/')[:2]  # o ano às vezes falta
+            linha = {
+                'temporada': temporada,
+                'rodada': int(rodada),
+                'data': pd.Timestamp(temporada, int(mes), int(dia)),
+            }
+            for lado, chave in (('mandante', 'home'), ('visitante', 'away')):
+                linha[lado] = padronizar_time(jogo['clubs'][chave])
+                linha[f'gols_{lado}'] = int(jogo['goals'][chave])
+                for item in jogo['stats']:
+                    linha[f"{lado}_{NOMES_JSON[item['stat']]}"] = item[chave]
+            linhas.append(linha)
+
+    df = pd.DataFrame(linhas)
+    for lado in ('mandante', 'visitante'):
+        for coluna in ESTATISTICAS:
+            df[f'{lado}_{coluna}'] = para_numero(df[f'{lado}_{coluna}'])
+    return df
+
+
+def ler_football_data(caminho: Path) -> pd.DataFrame:
+    """Resultados de 2012 em diante."""
+    bruto = pd.read_csv(caminho, encoding='utf-8-sig').dropna(subset=['HG', 'AG'])
+    return pd.DataFrame({
+        'temporada': bruto['Season'].astype(int),
+        'data': pd.to_datetime(bruto['Date'], format='%d/%m/%Y'),
+        'mandante': bruto['Home'].map(padronizar_time),
+        'visitante': bruto['Away'].map(padronizar_time),
+        'gols_mandante': bruto['HG'].astype(int),
+        'gols_visitante': bruto['AG'].astype(int),
+    })
+
+
+def montar_partidas(historico: pd.DataFrame, resultados: pd.DataFrame) -> pd.DataFrame:
+    """Une o histórico (com estatísticas) aos resultados do football-data.
+
+    Até 2011 vale o histórico; de 2012 em diante o placar é do football-data
+    e o histórico só contribui com rodada e estatísticas.
+    """
+    colunas_stats = [f'{lado}_{c}' for lado in ('mandante', 'visitante') for c in ESTATISTICAS]
+    antigas = historico[historico['temporada'] < PRIMEIRO_ANO_FOOTBALL_DATA]
+    complemento = historico[historico['temporada'] >= PRIMEIRO_ANO_FOOTBALL_DATA]
+
+    recentes = resultados.merge(
+        complemento[[*CHAVE, 'rodada', *colunas_stats]],
+        on=CHAVE, how='left', validate='1:1')
+
+    sem_par = complemento.merge(resultados[CHAVE], on=CHAVE, how='left', indicator=True)
+    sem_par = sem_par[sem_par['_merge'] == 'left_only']
+    if not sem_par.empty:
+        raise ValueError(f'Partidas sem correspondência:\n{sem_par[CHAVE].to_string(index=False)}')
+
+    colunas = [*CHAVE, 'rodada', 'data', 'gols_mandante', 'gols_visitante', *colunas_stats]
+    partidas = pd.concat([antigas[colunas], recentes[colunas]], ignore_index=True)
+    partidas['rodada'] = partidas['rodada'].astype('Int64')  # nula em 2026
+    partidas = marcar_ausentes(partidas)
+    return partidas.sort_values(['data', 'mandante'], ignore_index=True)
