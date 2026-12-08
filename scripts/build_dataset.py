@@ -12,7 +12,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'src'))
 
-from brasileirao import caminhos, carga, dados  # noqa: E402
+from brasileirao import caminhos, carga, dados, qualidade  # noqa: E402
 
 # Commit fixo: a mesma execução dá sempre o mesmo resultado.
 ADAODUQUE = ('https://raw.githubusercontent.com/adaoduque/Brasileirao_Dataset/'
@@ -51,7 +51,8 @@ def baixar_sofascore() -> None:
             tabelas[nome] = pd.DataFrame(json.load(resposta))
     jogos = tabelas['partidas_resumo']
     jogos = jogos[jogos['temporada'].isin([2024, 2026])]
-    jogos = jogos[['partida_id', 'temporada', 'rodada', 'mandante', 'visitante']]
+    jogos = jogos[['partida_id', 'temporada', 'rodada', 'mandante', 'visitante',
+                   'gols_mandante', 'gols_visitante']]
     for lado in dados.LADOS:
         do_lado = tabelas['estatisticas'].query('clube == @lado')[['partida_id', 'chutes', 'posse_de_bola']]
         do_lado = do_lado.rename(columns={c: f'{lado}_{c}' for c in ('chutes', 'posse_de_bola')})
@@ -74,6 +75,8 @@ def main() -> None:
     carga.validar_partidas(partidas)  # não grava uma tabela inválida
     caminhos.PARTIDAS.parent.mkdir(parents=True, exist_ok=True)
     partidas.to_parquet(caminhos.PARTIDAS, index=False)
+    (caminhos.RAIZ / 'docs' / 'qualidade.md').write_text(
+        qualidade.relatorio_markdown(partidas), encoding='utf-8')
     print(f'{len(partidas)} partidas em {caminhos.PARTIDAS.relative_to(caminhos.RAIZ)}')
 
 

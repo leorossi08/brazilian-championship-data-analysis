@@ -14,6 +14,7 @@ ESTATISTICAS = [
 LADOS = ('mandante', 'visitante')
 CHAVE = ['temporada', *LADOS]
 PRIMEIRO_ANO_FOOTBALL_DATA = 2012
+PRIMEIRO_ANO_JSON = 2025
 # Antes disso a fonte registra quase só zeros em "chutes no alvo".
 PRIMEIRO_ANO_CHUTES_NO_ALVO = 2017
 
@@ -84,6 +85,13 @@ def ler_adaoduque(pasta: Path) -> pd.DataFrame:
     for coluna in ESTATISTICAS:
         stats[coluna] = para_numero(stats[coluna])
 
+    orfas = stats.merge(
+        partidas.melt(id_vars='partida_id', value_vars=list(LADOS), value_name='clube'),
+        on=['partida_id', 'clube'], how='left', indicator=True)
+    if (orfas['_merge'] == 'left_only').any():
+        exemplo = orfas.loc[orfas['_merge'] == 'left_only', ['partida_id', 'clube']].head(3)
+        raise ValueError(f'Estatísticas sem partida correspondente:\n{exemplo.to_string(index=False)}')
+
     # Uma linha por (partida, clube) vira duas famílias de colunas na partida.
     for lado in LADOS:
         do_lado = stats[['partida_id', 'clube', *ESTATISTICAS]].rename(
@@ -117,17 +125,34 @@ def ler_json_temporada(caminho: Path, temporada: int) -> pd.DataFrame:
     return df
 
 
+def data_de_brasilia(dia: pd.Series, hora: pd.Series) -> pd.Series:
+    """O football-data publica no horário de Londres; um jogo à noite virava o dia seguinte."""
+    londres = pd.to_datetime(dia + ' ' + hora, format='%d/%m/%Y %H:%M').dt.tz_localize(
+        'Europe/London', ambiguous=True, nonexistent='shift_forward')
+    return londres.dt.tz_convert('America/Sao_Paulo').dt.tz_localize(None).dt.normalize()
+
+
 def ler_football_data(caminho: Path) -> pd.DataFrame:
     """Resultados de 2012 em diante."""
     bruto = pd.read_csv(caminho, encoding='utf-8-sig').dropna(subset=['HG', 'AG'])
     return pd.DataFrame({
         'temporada': bruto['Season'].astype(int),
-        'data': pd.to_datetime(bruto['Date'], format='%d/%m/%Y'),
+        'data': data_de_brasilia(bruto['Date'], bruto['Time']),
         'mandante': bruto['Home'].map(padronizar_time),
         'visitante': bruto['Away'].map(padronizar_time),
         'gols_mandante': bruto['HG'].astype(int),
         'gols_visitante': bruto['AG'].astype(int),
     })
+
+
+def conferir_placares(nossa: pd.DataFrame, outra: pd.DataFrame, fonte: str) -> None:
+    """Para quando duas fontes dão placares diferentes para a mesma partida."""
+    junto = nossa.merge(outra, on=CHAVE, suffixes=('', '_outra'), validate='1:1')
+    diverge = junto[(junto['gols_mandante'] != junto['gols_mandante_outra'])
+                    | (junto['gols_visitante'] != junto['gols_visitante_outra'])]
+    if not diverge.empty:
+        exemplo = diverge[[*CHAVE, 'gols_mandante', 'gols_visitante']].head(3)
+        raise ValueError(f'{len(diverge)} placares divergem de {fonte}:\n{exemplo.to_string(index=False)}')
 
 
 def montar_partidas(historico: pd.DataFrame, resultados: pd.DataFrame) -> pd.DataFrame:
@@ -136,6 +161,8 @@ def montar_partidas(historico: pd.DataFrame, resultados: pd.DataFrame) -> pd.Dat
     Até 2011 vale o histórico; de 2012 em diante o placar é do football-data
     e o histórico só contribui com rodada e estatísticas.
     """
+    conferir_placares(historico[[*CHAVE, 'gols_mandante', 'gols_visitante']],
+                      resultados[[*CHAVE, 'gols_mandante', 'gols_visitante']], 'football-data')
     colunas_stats = colunas_estatisticas()
     antigas = historico[historico['temporada'] < PRIMEIRO_ANO_FOOTBALL_DATA]
     complemento = historico[historico['temporada'] >= PRIMEIRO_ANO_FOOTBALL_DATA]
@@ -153,6 +180,9 @@ def montar_partidas(historico: pd.DataFrame, resultados: pd.DataFrame) -> pd.Dat
     partidas = pd.concat([antigas[colunas], recentes[colunas]], ignore_index=True)
     partidas['rodada'] = partidas['rodada'].astype('Int64')  # nula em 2026
     partidas = marcar_ausentes(partidas)
+    partidas['fonte_estatisticas'] = np.where(
+        partidas['temporada'] >= PRIMEIRO_ANO_JSON, 'adaoduque-json', 'adaoduque')
+    partidas.loc[partidas['mandante_chutes'].isna(), 'fonte_estatisticas'] = None
     return partidas.sort_values(['data', 'mandante'], ignore_index=True)
 
 
@@ -167,6 +197,13 @@ def ler_sofascore(caminho: Path) -> pd.DataFrame:
 def completar_estatisticas(partidas: pd.DataFrame, extra: pd.DataFrame) -> pd.DataFrame:
     """Preenche rodada, chutes e posse apenas onde `partidas` não tem o dado."""
     colunas = colunas_estatisticas(['chutes', 'posse_de_bola'])
+    sem_par = extra.merge(partidas[CHAVE], on=CHAVE, how='left', indicator=True)
+    if (sem_par['_merge'] == 'left_only').any():
+        raise ValueError(f'{(sem_par["_merge"] == "left_only").sum()} partidas da fonte extra sem par.')
+    if 'gols_mandante' in extra:
+        gols = ['gols_mandante', 'gols_visitante']
+        conferir_placares(partidas[[*CHAVE, *gols]], extra[[*CHAVE, *gols]], 'Sofascore')
+        extra = extra.drop(columns=gols)
     novo = partidas[CHAVE].merge(extra, on=CHAVE, how='left', validate='1:1')
     novo.index = partidas.index
 
@@ -176,4 +213,5 @@ def completar_estatisticas(partidas: pd.DataFrame, extra: pd.DataFrame) -> pd.Da
     sem_dado = df['mandante_chutes'].isna()
     completo = novo[colunas].notna().all(axis=1) & (novo['mandante_chutes'] > 0)
     df.loc[sem_dado & completo, colunas] = novo.loc[sem_dado & completo, colunas]
+    df.loc[sem_dado & completo, 'fonte_estatisticas'] = 'sofascore'
     return df
