@@ -1,761 +1,761 @@
-temporada,rodada,mandante,visitante,gols_mandante,gols_visitante,mandante_chutes,mandante_posse_de_bola,visitante_chutes,visitante_posse_de_bola
-2026,1,Fluminense,Gremio,2,1,10.0,51.0,12.0,49.0
-2026,1,Corinthians,Bahia,1,2,17.0,59.0,11.0,41.0
-2026,1,Atletico-MG,Palmeiras,2,2,14.0,52.0,13.0,48.0
-2026,1,Internacional,Athletico-PR,0,1,19.0,71.0,6.0,29.0
-2026,1,Coritiba,Bragantino,0,1,8.0,29.0,30.0,71.0
-2026,1,Vitoria,Remo,2,0,20.0,42.0,14.0,58.0
-2026,1,Chapecoense,Santos,4,2,8.0,34.0,25.0,66.0
-2026,1,Sao Paulo,Flamengo,2,1,10.0,41.0,15.0,59.0
-2026,1,Mirassol,Vasco,2,1,13.0,47.0,13.0,53.0
-2026,1,Botafogo-RJ,Cruzeiro,4,0,10.0,46.0,17.0,54.0
-2026,2,Flamengo,Internacional,1,1,18.0,65.0,9.0,35.0
-2026,2,Santos,Sao Paulo,1,1,12.0,50.0,8.0,50.0
-2026,2,Bragantino,Atletico-MG,1,0,19.0,48.0,12.0,52.0
-2026,2,Remo,Mirassol,2,2,18.0,37.0,8.0,63.0
-2026,2,Vasco,Chapecoense,1,1,30.0,67.0,7.0,33.0
-2026,2,Palmeiras,Vitoria,5,1,17.0,60.0,9.0,40.0
-2026,2,Gremio,Botafogo-RJ,5,3,14.0,43.0,9.0,57.0
-2026,2,Bahia,Fluminense,1,1,19.0,42.0,13.0,58.0
-2026,2,Cruzeiro,Coritiba,1,2,19.0,68.0,10.0,32.0
-2026,2,Athletico-PR,Corinthians,0,1,19.0,56.0,4.0,44.0
-2026,3,Mirassol,Cruzeiro,2,2,20.0,56.0,9.0,44.0
-2026,3,Atletico-MG,Remo,3,3,18.0,59.0,18.0,41.0
-2026,3,Vitoria,Flamengo,1,2,10.0,44.0,6.0,56.0
-2026,3,Chapecoense,Coritiba,3,3,21.0,51.0,13.0,49.0
-2026,3,Fluminense,Botafogo-RJ,1,0,10.0,48.0,5.0,52.0
-2026,3,Vasco,Bahia,0,1,26.0,62.0,8.0,38.0
-2026,3,Sao Paulo,Gremio,2,0,18.0,58.0,5.0,42.0
-2026,3,Corinthians,Bragantino,2,0,13.0,60.0,9.0,40.0
-2026,3,Athletico-PR,Santos,2,1,13.0,56.0,10.0,44.0
-2026,3,Internacional,Palmeiras,1,3,26.0,62.0,11.0,38.0
-2026,4,Bragantino,Athletico-PR,1,1,7.0,39.0,18.0,61.0
-2026,4,Cruzeiro,Corinthians,1,1,11.0,48.0,4.0,52.0
-2026,4,Coritiba,Sao Paulo,0,1,18.0,42.0,9.0,58.0
-2026,4,Remo,Internacional,1,1,11.0,41.0,18.0,59.0
-2026,4,Santos,Vasco,2,1,8.0,40.0,16.0,60.0
-2026,4,Palmeiras,Fluminense,2,1,14.0,35.0,18.0,65.0
-2026,4,Gremio,Atletico-MG,2,1,18.0,63.0,8.0,37.0
-2026,4,Bahia,Chapecoense,2,0,17.0,65.0,10.0,35.0
-2026,4,Botafogo-RJ,Vitoria,0,0,,,,
-2026,4,Flamengo,Mirassol,2,0,14.0,56.0,8.0,44.0
-2026,5,Mirassol,Santos,2,2,20.0,54.0,16.0,46.0
-2026,5,Atletico-MG,Internacional,1,0,7.0,35.0,19.0,65.0
-2026,5,Bahia,Vitoria,1,1,13.0,63.0,6.0,37.0
-2026,5,Flamengo,Cruzeiro,2,0,15.0,44.0,13.0,56.0
-2026,5,Vasco,Palmeiras,2,1,17.0,50.0,8.0,50.0
-2026,5,Sao Paulo,Chapecoense,2,0,18.0,63.0,7.0,37.0
-2026,5,Corinthians,Coritiba,0,2,11.0,73.0,4.0,27.0
-2026,5,Remo,Fluminense,0,2,10.0,33.0,15.0,67.0
-2026,5,Gremio,Bragantino,1,1,13.0,39.0,20.0,61.0
-2026,5,Athletico-PR,Botafogo-RJ,4,1,11.0,46.0,12.0,54.0
-2026,6,Botafogo-RJ,Flamengo,0,3,7.0,42.0,18.0,58.0
-2026,6,Vitoria,Atletico-MG,2,0,9.0,33.0,12.0,67.0
-2026,6,Fluminense,Athletico-PR,3,2,24.0,79.0,4.0,21.0
-2026,6,Santos,Corinthians,1,1,11.0,44.0,10.0,56.0
-2026,6,Palmeiras,Mirassol,1,0,11.0,43.0,12.0,57.0
-2026,6,Bragantino,Sao Paulo,1,2,13.0,50.0,4.0,50.0
-2026,6,Cruzeiro,Vasco,3,3,20.0,60.0,15.0,40.0
-2026,6,Internacional,Bahia,0,1,14.0,53.0,7.0,47.0
-2026,6,Coritiba,Remo,1,0,8.0,42.0,14.0,58.0
-2026,6,Chapecoense,Gremio,1,1,11.0,35.0,13.0,65.0
-2026,7,Palmeiras,Botafogo-RJ,2,1,19.0,52.0,6.0,48.0
-2026,7,Mirassol,Coritiba,0,1,21.0,69.0,14.0,31.0
-2026,7,Atletico-MG,Sao Paulo,1,0,13.0,29.0,12.0,71.0
-2026,7,Athletico-PR,Cruzeiro,2,1,8.0,48.0,11.0,52.0
-2026,7,Bahia,Bragantino,2,0,15.0,57.0,15.0,43.0
-2026,7,Flamengo,Remo,3,0,11.0,65.0,7.0,35.0
-2026,7,Vasco,Fluminense,3,2,16.0,52.0,14.0,48.0
-2026,7,Santos,Internacional,1,2,11.0,61.0,17.0,39.0
-2026,7,Gremio,Vitoria,2,0,14.0,43.0,8.0,57.0
-2026,7,Chapecoense,Corinthians,0,0,14.0,36.0,13.0,64.0
-2026,8,Fluminense,Atletico-MG,1,0,14.0,56.0,14.0,44.0
-2026,8,Bragantino,Botafogo-RJ,1,2,18.0,59.0,8.0,41.0
-2026,8,Vasco,Gremio,2,1,10.0,37.0,9.0,63.0
-2026,8,Sao Paulo,Palmeiras,0,1,3.0,63.0,6.0,37.0
-2026,8,Corinthians,Flamengo,1,1,13.0,54.0,10.0,46.0
-2026,8,Cruzeiro,Santos,0,0,8.0,60.0,5.0,40.0
-2026,8,Internacional,Chapecoense,2,0,14.0,48.0,10.0,52.0
-2026,8,Athletico-PR,Coritiba,2,0,6.0,53.0,4.0,47.0
-2026,8,Vitoria,Mirassol,1,0,13.0,40.0,14.0,60.0
-2026,8,Remo,Bahia,4,1,16.0,38.0,11.0,62.0
-2026,9,Botafogo-RJ,Mirassol,3,2,11.0,35.0,19.0,65.0
-2026,9,Cruzeiro,Vitoria,3,0,11.0,59.0,4.0,41.0
-2026,9,Internacional,Sao Paulo,1,1,6.0,34.0,15.0,66.0
-2026,9,Coritiba,Vasco,1,1,18.0,65.0,11.0,35.0
-2026,9,Bahia,Athletico-PR,3,0,7.0,52.0,12.0,48.0
-2026,9,Chapecoense,Atletico-MG,0,4,19.0,45.0,20.0,55.0
-2026,9,Fluminense,Corinthians,3,1,20.0,61.0,12.0,39.0
-2026,9,Santos,Remo,2,0,7.0,58.0,11.0,42.0
-2026,9,Palmeiras,Gremio,2,1,16.0,60.0,10.0,40.0
-2026,9,Bragantino,Flamengo,3,0,18.0,56.0,7.0,44.0
-2026,10,Sao Paulo,Cruzeiro,4,1,11.0,36.0,14.0,64.0
-2026,10,Coritiba,Fluminense,1,1,10.0,33.0,15.0,67.0
-2026,10,Atletico-MG,Athletico-PR,2,1,15.0,49.0,11.0,51.0
-2026,10,Gremio,Remo,0,0,20.0,63.0,11.0,37.0
-2026,10,Corinthians,Internacional,0,1,11.0,65.0,8.0,35.0
-2026,10,Bahia,Palmeiras,1,2,19.0,59.0,8.0,41.0
-2026,10,Chapecoense,Vitoria,1,1,25.0,58.0,15.0,42.0
-2026,10,Vasco,Botafogo-RJ,1,2,17.0,63.0,18.0,37.0
-2026,10,Mirassol,Bragantino,0,1,15.0,54.0,16.0,46.0
-2026,10,Flamengo,Santos,3,1,19.0,63.0,17.0,37.0
-2026,11,Santos,Atletico-MG,1,0,18.0,45.0,11.0,55.0
-2026,11,Mirassol,Bahia,1,2,16.0,42.0,14.0,58.0
-2026,11,Vitoria,Sao Paulo,2,0,15.0,41.0,16.0,59.0
-2026,11,Remo,Vasco,1,1,12.0,43.0,19.0,57.0
-2026,11,Internacional,Gremio,0,0,11.0,54.0,4.0,46.0
-2026,11,Fluminense,Flamengo,1,2,19.0,60.0,17.0,40.0
-2026,11,Botafogo-RJ,Coritiba,2,2,21.0,61.0,14.0,39.0
-2026,11,Corinthians,Palmeiras,0,0,6.0,32.0,16.0,68.0
-2026,11,Cruzeiro,Bragantino,2,1,16.0,49.0,16.0,51.0
-2026,11,Athletico-PR,Chapecoense,2,0,14.0,58.0,8.0,42.0
-2026,12,Vasco,Sao Paulo,2,1,20.0,62.0,10.0,38.0
-2026,12,Vitoria,Corinthians,0,0,13.0,54.0,7.0,46.0
-2026,12,Chapecoense,Botafogo-RJ,1,4,9.0,49.0,13.0,51.0
-2026,12,Cruzeiro,Gremio,2,0,18.0,41.0,9.0,59.0
-2026,12,Flamengo,Bahia,2,0,20.0,52.0,13.0,48.0
-2026,12,Bragantino,Remo,4,2,16.0,51.0,7.0,49.0
-2026,12,Santos,Fluminense,2,3,7.0,47.0,10.0,53.0
-2026,12,Internacional,Mirassol,1,2,25.0,72.0,10.0,28.0
-2026,12,Coritiba,Atletico-MG,2,0,2.0,23.0,23.0,77.0
-2026,12,Palmeiras,Athletico-PR,1,0,10.0,50.0,9.0,50.0
-2026,13,Botafogo-RJ,Internacional,2,2,16.0,53.0,8.0,47.0
-2026,13,Remo,Cruzeiro,0,1,14.0,47.0,6.0,53.0
-2026,13,Bahia,Santos,2,2,18.0,64.0,11.0,36.0
-2026,13,Fluminense,Chapecoense,2,1,30.0,71.0,8.0,29.0
-2026,13,Sao Paulo,Mirassol,1,0,17.0,53.0,10.0,47.0
-2026,13,Corinthians,Vasco,1,0,13.0,40.0,21.0,60.0
-2026,13,Bragantino,Palmeiras,0,1,19.0,61.0,6.0,39.0
-2026,13,Atletico-MG,Flamengo,0,4,18.0,51.0,9.0,49.0
-2026,13,Gremio,Coritiba,1,0,22.0,56.0,15.0,44.0
-2026,13,Athletico-PR,Vitoria,3,1,23.0,61.0,7.0,39.0
-2026,14,Palmeiras,Santos,1,1,22.0,54.0,14.0,46.0
-2026,14,Botafogo-RJ,Remo,1,2,16.0,58.0,18.0,42.0
-2026,14,Vitoria,Coritiba,4,1,11.0,61.0,5.0,39.0
-2026,14,Athletico-PR,Gremio,0,0,11.0,45.0,8.0,55.0
-2026,14,Flamengo,Vasco,2,2,12.0,49.0,20.0,51.0
-2026,14,Sao Paulo,Bahia,2,2,18.0,39.0,19.0,61.0
-2026,14,Mirassol,Corinthians,2,1,7.0,39.0,11.0,61.0
-2026,14,Internacional,Fluminense,2,0,18.0,33.0,11.0,67.0
-2026,14,Cruzeiro,Atletico-MG,1,3,14.0,69.0,6.0,31.0
-2026,14,Chapecoense,Bragantino,1,2,19.0,55.0,7.0,45.0
-2026,15,Fluminense,Vitoria,2,2,12.0,58.0,10.0,42.0
-2026,15,Coritiba,Internacional,2,2,8.0,36.0,22.0,64.0
-2026,15,Vasco,Athletico-PR,1,0,16.0,53.0,9.0,47.0
-2026,15,Corinthians,Sao Paulo,3,2,15.0,49.0,7.0,51.0
-2026,15,Gremio,Flamengo,0,1,6.0,32.0,20.0,68.0
-2026,15,Santos,Bragantino,2,0,9.0,53.0,10.0,47.0
-2026,15,Atletico-MG,Botafogo-RJ,1,1,17.0,43.0,18.0,57.0
-2026,15,Bahia,Cruzeiro,1,2,8.0,46.0,20.0,54.0
-2026,15,Mirassol,Chapecoense,1,1,23.0,59.0,11.0,41.0
-2026,15,Remo,Palmeiras,1,1,15.0,34.0,18.0,66.0
-2026,16,Fluminense,Sao Paulo,2,1,10.0,50.0,14.0,50.0
-2026,16,Atletico-MG,Mirassol,3,1,14.0,49.0,7.0,51.0
-2026,16,Internacional,Vasco,4,1,12.0,40.0,14.0,60.0
-2026,16,Botafogo-RJ,Corinthians,3,1,13.0,35.0,19.0,65.0
-2026,16,Santos,Coritiba,0,3,13.0,63.0,9.0,37.0
-2026,16,Palmeiras,Cruzeiro,1,1,16.0,47.0,11.0,53.0
-2026,16,Chapecoense,Remo,2,3,18.0,52.0,11.0,48.0
-2026,16,Bahia,Gremio,1,1,17.0,59.0,3.0,41.0
-2026,16,Bragantino,Vitoria,2,0,23.0,49.0,8.0,51.0
-2026,16,Athletico-PR,Flamengo,1,1,18.0,36.0,12.0,64.0
-2026,17,Sao Paulo,Botafogo-RJ,1,1,14.0,54.0,14.0,46.0
-2026,17,Gremio,Santos,3,2,14.0,50.0,13.0,50.0
-2026,17,Vitoria,Internacional,2,0,7.0,44.0,20.0,56.0
-2026,17,Mirassol,Fluminense,1,0,13.0,33.0,10.0,67.0
-2026,17,Vasco,Bragantino,0,3,14.0,60.0,21.0,40.0
-2026,17,Corinthians,Atletico-MG,1,0,10.0,58.0,11.0,42.0
-2026,17,Flamengo,Palmeiras,0,3,22.0,48.0,12.0,52.0
-2026,17,Cruzeiro,Chapecoense,2,1,18.0,66.0,8.0,34.0
-2026,17,Remo,Athletico-PR,1,2,3.0,44.0,16.0,56.0
-2026,17,Coritiba,Bahia,3,2,13.0,44.0,14.0,56.0
-2026,18,Flamengo,Coritiba,3,0,21.0,62.0,10.0,38.0
-2026,18,Santos,Vitoria,3,1,5.0,44.0,22.0,56.0
-2026,18,Gremio,Corinthians,1,3,10.0,41.0,24.0,59.0
-2026,18,Bahia,Botafogo-RJ,2,1,24.0,69.0,13.0,31.0
-2026,18,Athletico-PR,Mirassol,1,0,13.0,50.0,10.0,50.0
-2026,18,Palmeiras,Chapecoense,1,0,13.0,48.0,15.0,52.0
-2026,18,Bragantino,Internacional,3,1,18.0,52.0,8.0,48.0
-2026,18,Cruzeiro,Fluminense,1,1,19.0,61.0,10.0,39.0
-2026,18,Vasco,Atletico-MG,0,1,26.0,60.0,10.0,40.0
-2026,18,Remo,Sao Paulo,1,0,9.0,39.0,9.0,61.0
-2026,19,Botafogo-RJ,Santos,2,1,17.0,48.0,22.0,52.0
-2026,19,Vitoria,Vasco,1,0,14.0,49.0,13.0,51.0
-2026,19,Fluminense,Bragantino,1,1,24.0,67.0,6.0,33.0
-2026,19,Mirassol,Gremio,2,1,14.0,45.0,9.0,55.0
-2026,19,Atletico-MG,Bahia,1,1,16.0,50.0,21.0,50.0
-2026,19,Coritiba,Palmeiras,1,3,17.0,52.0,14.0,48.0
-2026,19,Sao Paulo,Athletico-PR,1,2,18.0,70.0,11.0,30.0
-2026,19,Corinthians,Remo,3,0,,,,
-2026,19,Internacional,Cruzeiro,1,2,21.0,47.0,13.0,53.0
-2026,19,Chapecoense,Flamengo,0,4,13.0,37.0,10.0,63.0
-2026,20,Athletico-PR,Internacional,2,0,,,,
-2026,20,Santos,Chapecoense,2,2,,,,
-2026,20,Vasco,Mirassol,1,1,,,,
-2026,20,Gremio,Fluminense,1,1,,,,
-2026,20,Palmeiras,Atletico-MG,1,2,,,,
-2026,20,Bahia,Corinthians,1,1,,,,
-2026,20,Bragantino,Coritiba,0,0,,,,
-2026,20,Cruzeiro,Botafogo-RJ,0,1,,,,
-2026,20,Remo,Vitoria,2,0,,,,
-2026,20,Flamengo,Sao Paulo,1,1,,,,
-2026,21,Mirassol,Remo,2,1,,,,
-2026,21,Internacional,Flamengo,1,1,,,,
-2026,21,Corinthians,Athletico-PR,0,0,,,,
-2026,21,Fluminense,Bahia,0,0,,,,
-2026,21,Vitoria,Palmeiras,0,4,,,,
-2026,21,Coritiba,Cruzeiro,0,1,,,,
-2026,21,Botafogo-RJ,Gremio,3,2,,,,
-2026,21,Sao Paulo,Santos,1,2,,,,
-2026,21,Atletico-MG,Bragantino,1,0,,,,
-2026,21,Chapecoense,Vasco,0,2,,,,
-2026,22,Gremio,Sao Paulo,2,1,,,,
-2026,22,Coritiba,Chapecoense,2,1,,,,
-2026,22,Remo,Atletico-MG,2,2,,,,
-2026,22,Bahia,Vasco,0,0,,,,
-2026,22,Botafogo-RJ,Fluminense,1,1,,,,
-2026,22,Flamengo,Vitoria,2,0,,,,
-2026,22,Cruzeiro,Mirassol,3,1,,,,
-2026,22,Santos,Athletico-PR,0,2,,,,
-2026,22,Palmeiras,Internacional,0,0,,,,
-2026,22,Bragantino,Corinthians,0,2,,,,
-2026,23,Athletico-PR,Bragantino,1,1,,,,
-2026,23,Fluminense,Palmeiras,3,2,,,,
-2026,23,Mirassol,Flamengo,1,5,,,,
-2026,23,Chapecoense,Bahia,3,3,,,,
-2026,23,Atletico-MG,Gremio,3,0,,,,
-2026,23,Vitoria,Botafogo-RJ,1,0,,,,
-2026,23,Vasco,Santos,0,3,,,,
-2026,23,Sao Paulo,Coritiba,1,1,,,,
-2026,23,Corinthians,Cruzeiro,1,2,,,,
-2026,23,Internacional,Remo,1,1,,,,
-2026,24,Cruzeiro,Flamengo,2,1,,,,
-2026,24,Internacional,Atletico-MG,0,0,,,,
-2026,24,Fluminense,Remo,2,1,,,,
-2026,24,Coritiba,Corinthians,2,1,,,,
-2026,24,Vitoria,Bahia,0,2,,,,
-2026,24,Chapecoense,Sao Paulo,1,0,,,,
-2026,24,Palmeiras,Vasco,4,1,,,,
-2026,24,Santos,Mirassol,1,1,,,,
-2026,24,Bragantino,Gremio,1,0,,,,
-2026,24,Botafogo-RJ,Athletico-PR,2,3,,,,
-2026,25,Sao Paulo,Bragantino,2,1,,,,
-2026,25,Atletico-MG,Vitoria,2,1,,,,
-2026,25,Corinthians,Santos,0,1,,,,
-2026,25,Flamengo,Botafogo-RJ,3,0,,,,
-2026,25,Athletico-PR,Fluminense,3,3,,,,
-2026,25,Bahia,Internacional,3,2,,,,
-2026,25,Mirassol,Palmeiras,1,1,,,,
-2026,25,Vasco,Cruzeiro,3,1,,,,
-2026,25,Gremio,Chapecoense,3,1,,,,
-2026,25,Remo,Coritiba,2,3,,,,
-2026,26,Bragantino,Bahia,2,3,,,,
-2026,26,Sao Paulo,Atletico-MG,2,0,,,,
-2026,26,Internacional,Santos,2,3,,,,
-2026,26,Remo,Flamengo,0,1,,,,
-2026,26,Coritiba,Mirassol,1,2,,,,
-2026,26,Botafogo-RJ,Palmeiras,0,0,,,,
-2026,26,Fluminense,Vasco,1,0,,,,
-2026,26,Corinthians,Chapecoense,1,2,,,,
-2026,26,Cruzeiro,Athletico-PR,3,1,,,,
-2026,26,Vitoria,Gremio,1,0,,,,
-2026,27,Coritiba,Athletico-PR,3,3,,,,
-2026,27,Gremio,Vasco,1,2,,,,
-2026,27,Chapecoense,Internacional,1,2,,,,
-2026,27,Botafogo-RJ,Bragantino,1,1,,,,
-2026,27,Palmeiras,Sao Paulo,2,0,,,,
-2026,27,Atletico-MG,Fluminense,3,1,,,,
-2026,27,Mirassol,Vitoria,2,2,,,,
-2026,27,Flamengo,Corinthians,2,1,,,,
-2026,27,Santos,Cruzeiro,2,1,,,,
-2026,27,Bahia,Remo,2,1,,,,
-2026,28,Atletico-MG,Chapecoense,1,1,,,,
-2026,28,Remo,Santos,1,2,,,,
-2026,28,Vasco,Coritiba,5,0,,,,
-2026,28,Mirassol,Botafogo-RJ,2,0,,,,
-2026,28,Athletico-PR,Bahia,2,1,,,,
-2026,28,Vitoria,Cruzeiro,1,3,,,,
-2026,28,Flamengo,Bragantino,2,1,,,,
-2026,28,Sao Paulo,Internacional,1,0,,,,
-2026,28,Gremio,Palmeiras,0,0,,,,
-2026,28,Corinthians,Fluminense,1,3,,,,
-2026,29,Internacional,Corinthians,2,1,,,,
-2026,29,Vitoria,Chapecoense,4,0,,,,
-2026,29,Remo,Gremio,1,1,,,,
-2026,29,Botafogo-RJ,Vasco,1,2,,,,
-2026,29,Bragantino,Mirassol,1,1,,,,
-2026,29,Athletico-PR,Atletico-MG,2,2,,,,
-2026,29,Santos,Flamengo,2,2,,,,
-2026,29,Cruzeiro,Sao Paulo,2,0,,,,
-2026,29,Fluminense,Coritiba,4,0,,,,
-2026,29,Palmeiras,Bahia,1,0,,,,
-2026,30,Vasco,Remo,0,0,,,,
-2026,30,Gremio,Internacional,1,1,,,,
-2026,30,Bahia,Mirassol,1,0,,,,
-2026,30,Flamengo,Fluminense,1,0,,,,
-2026,30,Sao Paulo,Vitoria,2,1,,,,
-2026,30,Palmeiras,Corinthians,4,1,,,,
-2026,30,Atletico-MG,Santos,2,1,,,,
-2026,30,Chapecoense,Athletico-PR,1,4,,,,
-2026,30,Coritiba,Botafogo-RJ,1,1,,,,
-2026,30,Bragantino,Cruzeiro,4,2,,,,
-2026,31,Mirassol,Internacional,2,0,,,,
-2026,31,Botafogo-RJ,Chapecoense,1,0,,,,
-2026,31,Atletico-MG,Coritiba,1,0,,,,
-2026,31,Athletico-PR,Palmeiras,0,2,,,,
-2026,31,Remo,Bragantino,1,1,,,,
-2026,31,Gremio,Cruzeiro,2,4,,,,
-2026,31,Sao Paulo,Vasco,1,0,,,,
-2026,31,Fluminense,Santos,1,2,,,,
-2026,31,Bahia,Flamengo,0,3,,,,
-2026,31,Corinthians,Vitoria,1,1,,,,
-2026,32,Cruzeiro,Remo,1,0,,,,
-2026,32,Mirassol,Sao Paulo,1,1,,,,
-2026,32,Internacional,Botafogo-RJ,3,0,,,,
-2026,32,Chapecoense,Fluminense,2,1,,,,
-2026,32,Vasco,Corinthians,3,2,,,,
-2026,32,Vitoria,Athletico-PR,1,1,,,,
-2026,32,Palmeiras,Bragantino,2,0,,,,
-2026,32,Santos,Bahia,1,1,,,,
-2026,32,Flamengo,Atletico-MG,3,2,,,,
-2026,32,Coritiba,Gremio,0,1,,,,
-2026,33,Fluminense,Internacional,2,1,,,,
-2026,33,Santos,Palmeiras,0,0,,,,
-2026,33,Bragantino,Chapecoense,3,0,,,,
-2026,33,Bahia,Sao Paulo,3,2,,,,
-2026,33,Remo,Botafogo-RJ,2,1,,,,
-2026,33,Vasco,Flamengo,1,4,,,,
-2026,33,Atletico-MG,Cruzeiro,0,1,,,,
-2026,33,Gremio,Athletico-PR,2,0,,,,
-2026,33,Corinthians,Mirassol,2,0,,,,
-2026,33,Coritiba,Vitoria,2,0,,,,
-2026,34,Bragantino,Santos,2,1,,,,
-2026,34,Chapecoense,Mirassol,1,2,,,,
-2026,34,Athletico-PR,Vasco,1,3,,,,
-2026,34,Flamengo,Gremio,3,1,,,,
-2026,34,Internacional,Coritiba,1,0,,,,
-2026,34,Sao Paulo,Corinthians,0,0,,,,
-2026,34,Botafogo-RJ,Atletico-MG,1,0,,,,
-2026,34,Palmeiras,Remo,6,1,,,,
-2026,34,Cruzeiro,Bahia,3,2,,,,
-2026,34,Vitoria,Fluminense,0,3,,,,
-2026,35,Mirassol,Atletico-MG,0,0,,,,
-2026,35,Cruzeiro,Palmeiras,2,1,,,,
-2026,35,Coritiba,Santos,0,1,,,,
-2026,35,Remo,Chapecoense,2,0,,,,
-2026,35,Flamengo,Athletico-PR,2,1,,,,
-2026,35,Vasco,Internacional,2,1,,,,
-2026,35,Corinthians,Botafogo-RJ,4,0,,,,
-2026,35,Gremio,Bahia,0,0,,,,
-2026,35,Vitoria,Bragantino,2,1,,,,
-2026,35,Sao Paulo,Fluminense,0,1,,,,
-2026,36,Bahia,Coritiba,0,1,,,,
-2026,36,Palmeiras,Flamengo,1,1,,,,
-2026,36,Chapecoense,Cruzeiro,1,2,,,,
-2026,36,Athletico-PR,Remo,4,2,,,,
-2026,36,Fluminense,Mirassol,1,0,,,,
-2026,36,Bragantino,Vasco,1,0,,,,
-2026,36,Internacional,Vitoria,2,5,,,,
-2026,36,Botafogo-RJ,Sao Paulo,1,1,,,,
-2026,36,Santos,Gremio,0,2,,,,
-2026,36,Atletico-MG,Corinthians,1,1,,,,
-2026,37,Chapecoense,Palmeiras,3,0,,,,
-2026,37,Sao Paulo,Remo,3,1,,,,
-2026,37,Fluminense,Cruzeiro,0,1,,,,
-2026,37,Mirassol,Athletico-PR,3,0,,,,
-2026,37,Botafogo-RJ,Bahia,1,2,,,,
-2026,37,Internacional,Bragantino,1,0,,,,
-2026,37,Atletico-MG,Vasco,0,2,,,,
-2026,37,Corinthians,Gremio,3,1,,,,
-2026,37,Vitoria,Santos,2,3,,,,
-2026,37,Coritiba,Flamengo,2,2,,,,
-2026,38,Gremio,Mirassol,1,0,,,,
-2026,38,Athletico-PR,Sao Paulo,1,1,,,,
-2026,38,Bahia,Atletico-MG,2,1,,,,
-2026,38,Remo,Corinthians,0,3,,,,
-2026,38,Vasco,Vitoria,3,0,,,,
-2026,38,Flamengo,Chapecoense,0,0,,,,
-2026,38,Santos,Botafogo-RJ,4,0,,,,
-2026,38,Palmeiras,Coritiba,1,1,,,,
-2026,38,Bragantino,Fluminense,2,1,,,,
-2026,38,Cruzeiro,Internacional,3,2,,,,
-2024,1,Criciuma,Juventude,1,1,10.0,47.0,15.0,53.0
-2024,1,Internacional,Bahia,2,1,17.0,53.0,9.0,47.0
-2024,1,Sao Paulo,Fortaleza,1,2,14.0,72.0,6.0,28.0
-2024,1,Athletico-PR,Cuiaba,4,0,20.0,62.0,1.0,38.0
-2024,1,Atletico-GO,Flamengo,1,2,11.0,32.0,15.0,68.0
-2024,1,Cruzeiro,Botafogo-RJ,3,2,15.0,56.0,6.0,44.0
-2024,1,Vitoria,Palmeiras,0,1,13.0,56.0,15.0,44.0
-2024,1,Fluminense,Bragantino,2,2,26.0,69.0,16.0,31.0
-2024,1,Vasco,Gremio,2,1,15.0,47.0,9.0,53.0
-2024,1,Corinthians,Atletico-MG,0,0,14.0,48.0,8.0,52.0
-2024,2,Bragantino,Vasco,2,1,17.0,40.0,13.0,60.0
-2024,2,Fortaleza,Cruzeiro,1,1,14.0,39.0,14.0,61.0
-2024,2,Juventude,Corinthians,2,0,16.0,45.0,17.0,55.0
-2024,2,Gremio,Athletico-PR,2,0,14.0,48.0,4.0,52.0
-2024,2,Atletico-MG,Criciuma,1,1,22.0,68.0,5.0,32.0
-2024,2,Bahia,Fluminense,2,1,12.0,40.0,9.0,60.0
-2024,2,Palmeiras,Internacional,0,1,18.0,64.0,5.0,36.0
-2024,2,Flamengo,Sao Paulo,2,1,12.0,47.0,10.0,53.0
-2024,2,Botafogo-RJ,Atletico-GO,1,0,13.0,53.0,12.0,47.0
-2024,2,Cuiaba,Vitoria,0,0,11.0,54.0,13.0,46.0
-2024,3,Gremio,Cuiaba,1,0,7.0,57.0,14.0,43.0
-2024,3,Bragantino,Corinthians,1,0,10.0,35.0,15.0,65.0
-2024,3,Fluminense,Vasco,2,1,11.0,58.0,21.0,42.0
-2024,3,Athletico-PR,Internacional,1,0,,,,
-2024,3,Atletico-GO,Sao Paulo,0,3,9.0,35.0,19.0,65.0
-2024,3,Atletico-MG,Cruzeiro,3,0,9.0,56.0,10.0,44.0
-2024,3,Vitoria,Bahia,2,2,13.0,42.0,20.0,58.0
-2024,3,Botafogo-RJ,Juventude,5,1,13.0,56.0,12.0,44.0
-2024,3,Palmeiras,Flamengo,0,0,12.0,49.0,8.0,51.0
-2024,3,Criciuma,Fortaleza,1,1,13.0,48.0,15.0,52.0
-2024,4,Vasco,Criciuma,0,4,21.0,58.0,17.0,42.0
-2024,4,Cuiaba,Atletico-MG,0,3,4.0,33.0,12.0,67.0
-2024,4,Bahia,Gremio,1,0,14.0,60.0,3.0,40.0
-2024,4,Flamengo,Botafogo-RJ,0,2,15.0,60.0,9.0,40.0
-2024,4,Corinthians,Fluminense,3,0,17.0,31.0,13.0,69.0
-2024,4,Fortaleza,Bragantino,1,1,22.0,44.0,10.0,56.0
-2024,4,Juventude,Athletico-PR,1,1,15.0,55.0,15.0,45.0
-2024,4,Internacional,Atletico-GO,1,1,22.0,72.0,4.0,28.0
-2024,4,Cruzeiro,Vitoria,3,1,15.0,54.0,8.0,46.0
-2024,4,Sao Paulo,Palmeiras,0,0,16.0,57.0,9.0,43.0
-2024,5,Fluminense,Atletico-MG,2,2,11.0,43.0,19.0,57.0
-2024,5,Bragantino,Flamengo,1,1,18.0,43.0,19.0,57.0
-2024,5,Cuiaba,Palmeiras,0,2,9.0,45.0,15.0,55.0
-2024,5,Vitoria,Sao Paulo,1,3,6.0,33.0,20.0,67.0
-2024,5,Botafogo-RJ,Bahia,1,2,16.0,55.0,10.0,45.0
-2024,5,Corinthians,Fortaleza,0,0,18.0,65.0,12.0,35.0
-2024,5,Athletico-PR,Vasco,1,0,26.0,56.0,7.0,44.0
-2024,5,Juventude,Atletico-GO,1,0,8.0,42.0,22.0,58.0
-2024,5,Cruzeiro,Internacional,0,0,19.0,69.0,1.0,31.0
-2024,5,Gremio,Criciuma,1,2,15.0,65.0,11.0,35.0
-2024,6,Flamengo,Corinthians,2,0,18.0,58.0,13.0,42.0
-2024,6,Bahia,Bragantino,1,0,8.0,50.0,15.0,50.0
-2024,6,Vasco,Vitoria,2,1,17.0,57.0,13.0,43.0
-2024,6,Palmeiras,Athletico-PR,0,2,23.0,63.0,11.0,37.0
-2024,6,Atletico-GO,Cruzeiro,0,1,17.0,46.0,12.0,54.0
-2024,6,Fortaleza,Botafogo-RJ,1,1,10.0,43.0,11.0,57.0
-2024,6,Sao Paulo,Fluminense,2,1,15.0,49.0,7.0,51.0
-2024,6,Criciuma,Cuiaba,2,5,23.0,62.0,13.0,38.0
-2024,6,Internacional,Juventude,2,1,21.0,48.0,8.0,52.0
-2024,6,Atletico-MG,Gremio,2,1,14.0,44.0,14.0,56.0
-2024,7,Gremio,Bragantino,0,2,9.0,44.0,14.0,56.0
-2024,7,Vitoria,Atletico-GO,0,2,12.0,33.0,12.0,67.0
-2024,7,Cuiaba,Internacional,0,1,8.0,36.0,9.0,64.0
-2024,7,Fluminense,Juventude,1,1,17.0,62.0,12.0,38.0
-2024,7,Atletico-MG,Bahia,1,1,21.0,64.0,9.0,36.0
-2024,7,Sao Paulo,Cruzeiro,2,0,11.0,56.0,10.0,44.0
-2024,7,Criciuma,Palmeiras,1,2,12.0,39.0,23.0,61.0
-2024,7,Fortaleza,Athletico-PR,1,0,11.0,52.0,15.0,48.0
-2024,7,Corinthians,Botafogo-RJ,0,1,16.0,53.0,9.0,47.0
-2024,7,Vasco,Flamengo,1,6,2.0,27.0,30.0,73.0
-2024,8,Juventude,Vitoria,1,1,12.0,60.0,18.0,40.0
-2024,8,Atletico-GO,Corinthians,2,2,22.0,73.0,7.0,27.0
-2024,8,Botafogo-RJ,Fluminense,1,0,19.0,44.0,6.0,56.0
-2024,8,Bragantino,Atletico-MG,1,2,15.0,55.0,10.0,45.0
-2024,8,Cruzeiro,Cuiaba,2,1,12.0,51.0,16.0,49.0
-2024,8,Internacional,Sao Paulo,0,0,7.0,54.0,9.0,46.0
-2024,8,Athletico-PR,Criciuma,3,1,23.0,57.0,12.0,43.0
-2024,8,Flamengo,Gremio,2,1,16.0,42.0,15.0,58.0
-2024,8,Bahia,Fortaleza,1,0,12.0,54.0,21.0,46.0
-2024,8,Palmeiras,Vasco,2,0,28.0,57.0,9.0,43.0
-2024,9,Bragantino,Juventude,2,1,6.0,36.0,14.0,64.0
-2024,9,Gremio,Botafogo-RJ,1,2,15.0,45.0,14.0,55.0
-2024,9,Athletico-PR,Flamengo,1,1,14.0,48.0,9.0,52.0
-2024,9,Cuiaba,Fortaleza,5,0,21.0,55.0,2.0,45.0
-2024,9,Criciuma,Bahia,2,2,17.0,32.0,22.0,68.0
-2024,9,Vitoria,Internacional,2,1,11.0,39.0,15.0,61.0
-2024,9,Fluminense,Atletico-GO,1,2,9.0,56.0,17.0,44.0
-2024,9,Vasco,Cruzeiro,0,0,14.0,50.0,8.0,50.0
-2024,9,Corinthians,Sao Paulo,2,2,16.0,40.0,12.0,60.0
-2024,9,Atletico-MG,Palmeiras,0,4,11.0,52.0,22.0,48.0
-2024,10,Sao Paulo,Cuiaba,0,1,15.0,66.0,11.0,34.0
-2024,10,Fortaleza,Gremio,1,0,13.0,52.0,8.0,48.0
-2024,10,Atletico-GO,Criciuma,1,2,12.0,50.0,19.0,50.0
-2024,10,Juventude,Vasco,2,0,14.0,55.0,6.0,45.0
-2024,10,Botafogo-RJ,Athletico-PR,1,1,8.0,62.0,16.0,38.0
-2024,10,Internacional,Corinthians,1,0,11.0,47.0,13.0,53.0
-2024,10,Cruzeiro,Fluminense,2,0,17.0,35.0,9.0,65.0
-2024,10,Vitoria,Atletico-MG,4,2,12.0,39.0,19.0,61.0
-2024,10,Flamengo,Bahia,2,1,14.0,35.0,8.0,65.0
-2024,10,Palmeiras,Bragantino,2,1,24.0,41.0,13.0,59.0
-2024,11,Cuiaba,Atletico-GO,0,0,10.0,53.0,18.0,47.0
-2024,11,Criciuma,Botafogo-RJ,2,1,16.0,38.0,11.0,62.0
-2024,11,Gremio,Internacional,0,1,10.0,58.0,16.0,42.0
-2024,11,Bragantino,Vitoria,2,1,16.0,64.0,10.0,36.0
-2024,11,Athletico-PR,Corinthians,1,1,20.0,54.0,15.0,46.0
-2024,11,Atletico-MG,Fortaleza,1,1,21.0,67.0,13.0,33.0
-2024,11,Bahia,Cruzeiro,4,1,14.0,64.0,7.0,36.0
-2024,11,Fluminense,Flamengo,0,1,2.0,54.0,14.0,46.0
-2024,11,Vasco,Sao Paulo,4,1,14.0,41.0,10.0,59.0
-2024,11,Palmeiras,Juventude,3,1,28.0,57.0,16.0,43.0
-2024,12,Cruzeiro,Athletico-PR,2,0,22.0,49.0,14.0,51.0
-2024,12,Atletico-GO,Gremio,1,1,16.0,49.0,11.0,51.0
-2024,12,Juventude,Flamengo,2,1,15.0,53.0,9.0,47.0
-2024,12,Botafogo-RJ,Bragantino,2,1,12.0,49.0,13.0,51.0
-2024,12,Corinthians,Cuiaba,1,1,24.0,66.0,13.0,34.0
-2024,12,Internacional,Atletico-MG,1,2,13.0,46.0,15.0,54.0
-2024,12,Bahia,Vasco,2,1,17.0,63.0,9.0,37.0
-2024,12,Fluminense,Vitoria,0,1,12.0,64.0,9.0,36.0
-2024,12,Sao Paulo,Criciuma,2,1,13.0,62.0,10.0,38.0
-2024,12,Fortaleza,Palmeiras,3,0,12.0,32.0,17.0,68.0
-2024,13,Cuiaba,Bragantino,1,1,5.0,34.0,14.0,66.0
-2024,13,Vasco,Botafogo-RJ,1,1,10.0,54.0,13.0,46.0
-2024,13,Sao Paulo,Bahia,3,1,10.0,41.0,15.0,59.0
-2024,13,Fortaleza,Juventude,2,1,19.0,38.0,12.0,62.0
-2024,13,Criciuma,Internacional,1,1,17.0,46.0,12.0,54.0
-2024,13,Gremio,Fluminense,1,0,16.0,47.0,8.0,53.0
-2024,13,Atletico-MG,Atletico-GO,1,1,15.0,68.0,12.0,32.0
-2024,13,Vitoria,Athletico-PR,0,1,16.0,59.0,7.0,41.0
-2024,13,Flamengo,Cruzeiro,2,1,7.0,46.0,14.0,54.0
-2024,13,Palmeiras,Corinthians,2,0,20.0,49.0,13.0,51.0
-2024,14,Cuiaba,Botafogo-RJ,1,2,11.0,51.0,6.0,49.0
-2024,14,Criciuma,Cruzeiro,1,0,13.0,35.0,17.0,65.0
-2024,14,Vasco,Fortaleza,2,0,19.0,59.0,10.0,41.0
-2024,14,Bragantino,Atletico-GO,3,1,13.0,52.0,13.0,48.0
-2024,14,Athletico-PR,Sao Paulo,1,2,12.0,45.0,13.0,55.0
-2024,14,Gremio,Palmeiras,2,2,14.0,40.0,21.0,60.0
-2024,14,Atletico-MG,Flamengo,2,4,11.0,52.0,14.0,48.0
-2024,14,Bahia,Juventude,2,0,22.0,57.0,10.0,43.0
-2024,14,Fluminense,Internacional,1,1,8.0,55.0,12.0,45.0
-2024,14,Corinthians,Vitoria,3,2,14.0,44.0,18.0,56.0
-2024,15,Sao Paulo,Bragantino,2,0,14.0,60.0,10.0,40.0
-2024,15,Flamengo,Cuiaba,1,1,20.0,66.0,7.0,34.0
-2024,15,Fortaleza,Fluminense,1,0,19.0,42.0,11.0,58.0
-2024,15,Atletico-GO,Athletico-PR,1,2,12.0,43.0,17.0,57.0
-2024,15,Juventude,Gremio,3,0,14.0,49.0,13.0,51.0
-2024,15,Internacional,Vasco,1,2,14.0,65.0,8.0,35.0
-2024,15,Cruzeiro,Corinthians,3,0,12.0,47.0,15.0,53.0
-2024,15,Vitoria,Criciuma,2,1,9.0,45.0,13.0,55.0
-2024,15,Botafogo-RJ,Atletico-MG,3,0,19.0,57.0,6.0,43.0
-2024,15,Palmeiras,Bahia,2,0,12.0,44.0,13.0,56.0
-2024,16,Athletico-PR,Bahia,1,3,22.0,52.0,7.0,48.0
-2024,16,Gremio,Cruzeiro,0,2,8.0,45.0,14.0,55.0
-2024,16,Vasco,Corinthians,2,0,14.0,50.0,11.0,50.0
-2024,16,Criciuma,Fluminense,1,1,13.0,40.0,18.0,60.0
-2024,16,Flamengo,Fortaleza,1,2,21.0,70.0,7.0,30.0
-2024,16,Palmeiras,Atletico-GO,3,1,23.0,64.0,11.0,36.0
-2024,16,Atletico-MG,Sao Paulo,2,1,14.0,62.0,11.0,38.0
-2024,16,Vitoria,Botafogo-RJ,0,1,11.0,46.0,15.0,54.0
-2024,16,Cuiaba,Juventude,0,0,12.0,52.0,9.0,48.0
-2024,16,Bragantino,Internacional,2,2,11.0,45.0,24.0,55.0
-2024,17,Cruzeiro,Bragantino,2,1,10.0,53.0,15.0,47.0
-2024,17,Bahia,Cuiaba,1,2,14.0,64.0,14.0,36.0
-2024,17,Juventude,Atletico-MG,1,1,8.0,27.0,20.0,73.0
-2024,17,Atletico-GO,Vasco,0,1,19.0,52.0,14.0,48.0
-2024,17,Corinthians,Criciuma,2,1,14.0,54.0,16.0,46.0
-2024,17,Sao Paulo,Gremio,1,0,14.0,55.0,19.0,45.0
-2024,17,Botafogo-RJ,Palmeiras,1,0,16.0,43.0,18.0,57.0
-2024,17,Fortaleza,Vitoria,3,1,12.0,48.0,11.0,52.0
-2024,17,Fluminense,Athletico-PR,1,0,14.0,76.0,6.0,24.0
-2024,17,Internacional,Flamengo,1,1,18.0,47.0,12.0,53.0
-2024,18,Flamengo,Criciuma,2,1,15.0,63.0,16.0,37.0
-2024,18,Botafogo-RJ,Internacional,1,0,10.0,48.0,10.0,52.0
-2024,18,Bragantino,Athletico-PR,1,0,12.0,35.0,19.0,65.0
-2024,18,Fortaleza,Atletico-GO,3,1,12.0,60.0,10.0,40.0
-2024,18,Cuiaba,Fluminense,0,1,16.0,47.0,10.0,53.0
-2024,18,Juventude,Sao Paulo,0,0,10.0,37.0,11.0,63.0
-2024,18,Gremio,Vitoria,2,0,13.0,59.0,5.0,41.0
-2024,18,Atletico-MG,Vasco,2,0,15.0,54.0,8.0,46.0
-2024,18,Bahia,Corinthians,0,1,17.0,65.0,7.0,35.0
-2024,18,Palmeiras,Cruzeiro,2,0,15.0,43.0,8.0,57.0
-2024,19,Cruzeiro,Juventude,2,0,12.0,55.0,7.0,45.0
-2024,19,Vitoria,Flamengo,1,2,10.0,43.0,8.0,57.0
-2024,19,Sao Paulo,Botafogo-RJ,2,2,15.0,69.0,12.0,31.0
-2024,19,Fluminense,Palmeiras,1,0,14.0,50.0,7.0,50.0
-2024,19,Corinthians,Gremio,2,2,14.0,64.0,18.0,36.0
-2024,19,Atletico-GO,Bahia,1,1,15.0,29.0,7.0,71.0
-2024,19,Criciuma,Bragantino,1,0,13.0,49.0,15.0,51.0
-2024,19,Internacional,Fortaleza,2,1,16.0,61.0,12.0,39.0
-2024,19,Vasco,Cuiaba,1,0,13.0,49.0,13.0,51.0
-2024,19,Athletico-PR,Atletico-MG,1,0,17.0,30.0,13.0,70.0
-2024,20,Juventude,Criciuma,1,2,12.0,58.0,14.0,42.0
-2024,20,Bahia,Internacional,1,1,9.0,51.0,12.0,49.0
-2024,20,Palmeiras,Vitoria,0,2,21.0,71.0,10.0,29.0
-2024,20,Bragantino,Fluminense,0,1,13.0,59.0,7.0,41.0
-2024,20,Fortaleza,Sao Paulo,1,0,11.0,37.0,12.0,63.0
-2024,20,Cuiaba,Athletico-PR,1,2,21.0,50.0,11.0,50.0
-2024,20,Gremio,Vasco,1,0,20.0,53.0,13.0,47.0
-2024,20,Atletico-MG,Corinthians,2,1,10.0,68.0,11.0,32.0
-2024,20,Flamengo,Atletico-GO,2,0,12.0,53.0,12.0,47.0
-2024,20,Botafogo-RJ,Cruzeiro,0,3,19.0,59.0,12.0,41.0
-2024,21,Atletico-GO,Botafogo-RJ,1,4,9.0,48.0,13.0,52.0
-2024,21,Criciuma,Atletico-MG,2,1,13.0,27.0,19.0,73.0
-2024,21,Vitoria,Cuiaba,1,0,17.0,47.0,9.0,53.0
-2024,21,Vasco,Bragantino,2,2,11.0,64.0,7.0,36.0
-2024,21,Sao Paulo,Flamengo,1,0,15.0,59.0,8.0,41.0
-2024,21,Athletico-PR,Gremio,0,2,18.0,75.0,9.0,25.0
-2024,21,Internacional,Palmeiras,1,1,16.0,41.0,17.0,59.0
-2024,21,Fluminense,Bahia,1,0,12.0,49.0,11.0,51.0
-2024,21,Corinthians,Juventude,1,1,34.0,64.0,6.0,36.0
-2024,21,Cruzeiro,Fortaleza,1,2,15.0,68.0,11.0,32.0
-2024,22,Fortaleza,Criciuma,1,0,16.0,50.0,12.0,50.0
-2024,22,Cuiaba,Gremio,1,3,15.0,61.0,10.0,39.0
-2024,22,Sao Paulo,Atletico-GO,1,0,12.0,45.0,13.0,55.0
-2024,22,Juventude,Botafogo-RJ,3,2,16.0,37.0,24.0,63.0
-2024,22,Internacional,Athletico-PR,2,2,23.0,54.0,12.0,46.0
-2024,22,Cruzeiro,Atletico-MG,0,0,6.0,35.0,12.0,65.0
-2024,22,Bahia,Vitoria,2,0,7.0,57.0,14.0,43.0
-2024,22,Flamengo,Palmeiras,1,1,11.0,52.0,9.0,48.0
-2024,22,Vasco,Fluminense,2,0,8.0,43.0,12.0,57.0
-2024,22,Corinthians,Bragantino,1,1,19.0,63.0,11.0,37.0
-2024,23,Bragantino,Fortaleza,1,2,13.0,61.0,14.0,39.0
-2024,23,Gremio,Bahia,0,2,13.0,40.0,12.0,60.0
-2024,23,Atletico-MG,Cuiaba,1,1,13.0,60.0,11.0,40.0
-2024,23,Athletico-PR,Juventude,1,2,23.0,60.0,8.0,40.0
-2024,23,Atletico-GO,Internacional,1,0,13.0,42.0,19.0,58.0
-2024,23,Criciuma,Vasco,2,2,19.0,51.0,13.0,49.0
-2024,23,Fluminense,Corinthians,0,0,16.0,56.0,8.0,44.0
-2024,23,Botafogo-RJ,Flamengo,4,1,19.0,54.0,10.0,46.0
-2024,23,Palmeiras,Sao Paulo,2,1,24.0,53.0,8.0,47.0
-2024,23,Vitoria,Cruzeiro,2,2,14.0,30.0,25.0,70.0
-2024,24,Atletico-GO,Juventude,2,1,19.0,40.0,13.0,60.0
-2024,24,Palmeiras,Cuiaba,5,0,14.0,58.0,10.0,42.0
-2024,24,Sao Paulo,Vitoria,2,1,12.0,58.0,10.0,42.0
-2024,24,Fortaleza,Corinthians,1,0,8.0,45.0,12.0,55.0
-2024,24,Criciuma,Gremio,0,1,19.0,46.0,14.0,54.0
-2024,24,Internacional,Cruzeiro,1,0,19.0,44.0,5.0,56.0
-2024,24,Atletico-MG,Fluminense,0,2,19.0,61.0,8.0,39.0
-2024,24,Bahia,Botafogo-RJ,0,0,17.0,53.0,14.0,47.0
-2024,24,Flamengo,Bragantino,2,1,13.0,56.0,12.0,44.0
-2024,24,Vasco,Athletico-PR,2,1,7.0,46.0,9.0,54.0
-2024,25,Cuiaba,Criciuma,2,1,22.0,45.0,12.0,55.0
-2024,25,Bragantino,Bahia,2,1,15.0,30.0,16.0,70.0
-2024,25,Athletico-PR,Palmeiras,0,2,15.0,47.0,19.0,53.0
-2024,25,Juventude,Internacional,1,3,14.0,37.0,18.0,63.0
-2024,25,Gremio,Atletico-MG,2,3,11.0,27.0,27.0,73.0
-2024,25,Cruzeiro,Atletico-GO,3,1,11.0,50.0,17.0,50.0
-2024,25,Vitoria,Vasco,0,1,21.0,47.0,9.0,53.0
-2024,25,Fluminense,Sao Paulo,2,0,10.0,44.0,14.0,56.0
-2024,25,Botafogo-RJ,Fortaleza,2,0,22.0,64.0,10.0,36.0
-2024,25,Corinthians,Flamengo,2,1,13.0,43.0,10.0,57.0
-2024,26,Athletico-PR,Fortaleza,1,1,30.0,55.0,10.0,45.0
-2024,26,Atletico-GO,Vitoria,0,2,13.0,64.0,7.0,36.0
-2024,26,Bragantino,Gremio,2,2,23.0,47.0,8.0,53.0
-2024,26,Juventude,Fluminense,2,1,12.0,53.0,8.0,47.0
-2024,26,Cruzeiro,Sao Paulo,0,1,14.0,61.0,14.0,39.0
-2024,26,Bahia,Atletico-MG,3,0,16.0,55.0,5.0,45.0
-2024,26,Flamengo,Vasco,1,1,17.0,61.0,9.0,39.0
-2024,26,Botafogo-RJ,Corinthians,2,1,21.0,57.0,12.0,43.0
-2024,26,Palmeiras,Criciuma,5,0,14.0,53.0,14.0,47.0
-2024,26,Internacional,Cuiaba,3,0,15.0,67.0,2.0,33.0
-2024,27,Vitoria,Juventude,1,0,13.0,36.0,11.0,64.0
-2024,27,Fluminense,Botafogo-RJ,0,1,13.0,50.0,9.0,50.0
-2024,27,Corinthians,Atletico-GO,3,0,17.0,61.0,14.0,39.0
-2024,27,Sao Paulo,Internacional,1,3,7.0,61.0,14.0,39.0
-2024,27,Fortaleza,Bahia,4,1,11.0,37.0,9.0,63.0
-2024,27,Cuiaba,Cruzeiro,0,0,9.0,48.0,13.0,52.0
-2024,27,Criciuma,Athletico-PR,0,0,25.0,62.0,10.0,38.0
-2024,27,Gremio,Flamengo,3,2,12.0,44.0,20.0,56.0
-2024,27,Atletico-MG,Bragantino,3,0,13.0,50.0,8.0,50.0
-2024,27,Vasco,Palmeiras,0,1,10.0,55.0,14.0,45.0
-2024,28,Palmeiras,Atletico-MG,2,1,15.0,43.0,6.0,57.0
-2024,28,Sao Paulo,Corinthians,3,1,19.0,53.0,11.0,47.0
-2024,28,Fortaleza,Cuiaba,1,0,15.0,54.0,2.0,46.0
-2024,28,Atletico-GO,Fluminense,1,0,16.0,40.0,13.0,60.0
-2024,28,Juventude,Bragantino,1,1,12.0,52.0,15.0,48.0
-2024,28,Internacional,Vitoria,3,1,10.0,54.0,7.0,46.0
-2024,28,Cruzeiro,Vasco,1,1,15.0,56.0,13.0,44.0
-2024,28,Bahia,Criciuma,1,0,21.0,54.0,2.0,46.0
-2024,28,Flamengo,Athletico-PR,1,0,17.0,70.0,7.0,30.0
-2024,28,Botafogo-RJ,Gremio,0,0,15.0,63.0,11.0,37.0
-2024,29,Criciuma,Atletico-GO,2,0,17.0,47.0,14.0,53.0
-2024,29,Fluminense,Cruzeiro,1,0,14.0,47.0,13.0,53.0
-2024,29,Bragantino,Palmeiras,0,0,17.0,41.0,14.0,59.0
-2024,29,Athletico-PR,Botafogo-RJ,0,1,26.0,53.0,11.0,47.0
-2024,29,Cuiaba,Sao Paulo,2,0,7.0,22.0,12.0,78.0
-2024,29,Gremio,Fortaleza,3,1,16.0,38.0,7.0,62.0
-2024,29,Atletico-MG,Vitoria,2,2,14.0,56.0,9.0,44.0
-2024,29,Bahia,Flamengo,0,2,9.0,47.0,14.0,53.0
-2024,29,Corinthians,Internacional,2,2,15.0,54.0,9.0,46.0
-2024,29,Vasco,Juventude,1,1,16.0,54.0,17.0,46.0
-2024,30,Sao Paulo,Vasco,3,0,14.0,48.0,9.0,52.0
-2024,30,Fortaleza,Atletico-MG,1,1,14.0,46.0,18.0,54.0
-2024,30,Flamengo,Fluminense,0,2,20.0,60.0,12.0,40.0
-2024,30,Corinthians,Athletico-PR,5,2,14.0,61.0,22.0,39.0
-2024,30,Atletico-GO,Cuiaba,0,0,16.0,60.0,6.0,40.0
-2024,30,Botafogo-RJ,Criciuma,1,1,25.0,73.0,6.0,27.0
-2024,30,Internacional,Gremio,1,0,18.0,64.0,9.0,36.0
-2024,30,Cruzeiro,Bahia,1,1,11.0,49.0,10.0,51.0
-2024,30,Vitoria,Bragantino,1,0,11.0,50.0,9.0,50.0
-2024,30,Juventude,Palmeiras,3,5,25.0,53.0,14.0,47.0
-2024,31,Bragantino,Botafogo-RJ,0,1,6.0,38.0,19.0,62.0
-2024,31,Athletico-PR,Cruzeiro,3,0,19.0,58.0,2.0,42.0
-2024,31,Gremio,Atletico-GO,3,1,11.0,48.0,13.0,52.0
-2024,31,Atletico-MG,Internacional,1,3,7.0,58.0,11.0,42.0
-2024,31,Vitoria,Fluminense,2,1,12.0,50.0,11.0,50.0
-2024,31,Flamengo,Juventude,4,2,20.0,74.0,5.0,26.0
-2024,31,Palmeiras,Fortaleza,2,2,16.0,60.0,11.0,40.0
-2024,31,Criciuma,Sao Paulo,1,1,10.0,30.0,16.0,70.0
-2024,31,Cuiaba,Corinthians,0,1,13.0,56.0,9.0,44.0
-2024,31,Vasco,Bahia,3,2,15.0,48.0,12.0,52.0
-2024,32,Bragantino,Cuiaba,0,0,18.0,68.0,7.0,32.0
-2024,32,Athletico-PR,Vitoria,1,2,25.0,64.0,11.0,36.0
-2024,32,Juventude,Fortaleza,0,3,17.0,60.0,11.0,40.0
-2024,32,Fluminense,Gremio,2,2,18.0,63.0,7.0,37.0
-2024,32,Corinthians,Palmeiras,2,0,6.0,41.0,17.0,59.0
-2024,32,Internacional,Criciuma,2,0,20.0,69.0,5.0,31.0
-2024,32,Bahia,Sao Paulo,0,3,24.0,52.0,10.0,48.0
-2024,32,Botafogo-RJ,Vasco,3,0,20.0,64.0,11.0,36.0
-2024,32,Atletico-GO,Atletico-MG,1,0,13.0,37.0,12.0,63.0
-2024,32,Cruzeiro,Flamengo,0,1,15.0,53.0,11.0,47.0
-2024,33,Internacional,Fluminense,2,0,17.0,51.0,9.0,49.0
-2024,33,Fortaleza,Vasco,3,0,14.0,40.0,4.0,60.0
-2024,33,Atletico-GO,Bragantino,0,0,10.0,41.0,17.0,59.0
-2024,33,Juventude,Bahia,2,1,20.0,38.0,8.0,62.0
-2024,33,Cruzeiro,Criciuma,2,1,26.0,63.0,12.0,37.0
-2024,33,Vitoria,Corinthians,1,2,9.0,42.0,13.0,58.0
-2024,33,Botafogo-RJ,Cuiaba,0,0,28.0,74.0,4.0,26.0
-2024,33,Palmeiras,Gremio,1,0,33.0,61.0,6.0,39.0
-2024,33,Sao Paulo,Athletico-PR,2,1,10.0,78.0,9.0,22.0
-2024,33,Flamengo,Atletico-MG,0,0,25.0,54.0,16.0,46.0
-2024,34,Bragantino,Sao Paulo,1,1,18.0,43.0,10.0,57.0
-2024,34,Athletico-PR,Atletico-GO,2,0,11.0,37.0,20.0,63.0
-2024,34,Cuiaba,Flamengo,1,2,5.0,37.0,19.0,63.0
-2024,34,Criciuma,Vitoria,0,1,13.0,49.0,14.0,51.0
-2024,34,Gremio,Juventude,2,2,11.0,57.0,11.0,43.0
-2024,34,Bahia,Palmeiras,1,2,17.0,58.0,11.0,42.0
-2024,34,Corinthians,Cruzeiro,2,1,13.0,45.0,8.0,55.0
-2024,34,Atletico-MG,Botafogo-RJ,0,0,3.0,29.0,27.0,71.0
-2024,34,Vasco,Internacional,0,1,12.0,49.0,16.0,51.0
-2024,34,Fluminense,Fortaleza,2,2,10.0,74.0,11.0,26.0
-2024,35,Atletico-GO,Palmeiras,0,1,9.0,55.0,10.0,45.0
-2024,35,Juventude,Cuiaba,1,1,19.0,60.0,7.0,40.0
-2024,35,Botafogo-RJ,Vitoria,1,1,26.0,73.0,10.0,27.0
-2024,35,Sao Paulo,Atletico-MG,2,2,13.0,54.0,3.0,46.0
-2024,35,Internacional,Bragantino,4,1,16.0,55.0,5.0,45.0
-2024,35,Bahia,Athletico-PR,1,1,25.0,74.0,6.0,26.0
-2024,35,Corinthians,Vasco,3,1,23.0,60.0,8.0,40.0
-2024,35,Fortaleza,Flamengo,0,0,7.0,39.0,16.0,61.0
-2024,35,Fluminense,Criciuma,0,0,19.0,64.0,10.0,36.0
-2024,35,Cruzeiro,Gremio,1,1,19.0,61.0,9.0,39.0
-2024,36,Atletico-MG,Juventude,2,3,21.0,64.0,13.0,36.0
-2024,36,Palmeiras,Botafogo-RJ,1,3,19.0,55.0,13.0,45.0
-2024,36,Cuiaba,Bahia,1,2,11.0,44.0,12.0,56.0
-2024,36,Criciuma,Corinthians,2,4,12.0,38.0,19.0,62.0
-2024,36,Bragantino,Cruzeiro,1,1,7.0,33.0,22.0,67.0
-2024,36,Athletico-PR,Fluminense,1,1,16.0,29.0,15.0,71.0
-2024,36,Gremio,Sao Paulo,2,1,16.0,39.0,7.0,61.0
-2024,36,Vitoria,Fortaleza,2,0,19.0,29.0,11.0,71.0
-2024,36,Flamengo,Internacional,3,2,17.0,56.0,12.0,44.0
-2024,36,Vasco,Atletico-GO,2,2,16.0,62.0,12.0,38.0
-2024,37,Corinthians,Bahia,3,0,18.0,52.0,12.0,48.0
-2024,37,Sao Paulo,Juventude,1,2,10.0,69.0,13.0,31.0
-2024,37,Criciuma,Flamengo,0,3,16.0,38.0,12.0,62.0
-2024,37,Vitoria,Gremio,1,1,25.0,49.0,7.0,51.0
-2024,37,Vasco,Atletico-MG,2,0,11.0,58.0,11.0,42.0
-2024,37,Athletico-PR,Bragantino,1,2,22.0,53.0,13.0,47.0
-2024,37,Atletico-GO,Fortaleza,3,1,27.0,56.0,12.0,44.0
-2024,37,Internacional,Botafogo-RJ,0,1,14.0,67.0,2.0,33.0
-2024,37,Cruzeiro,Palmeiras,1,2,9.0,46.0,31.0,54.0
-2024,37,Fluminense,Cuiaba,1,0,24.0,59.0,3.0,41.0
-2024,38,Bragantino,Criciuma,5,1,18.0,48.0,7.0,52.0
-2024,38,Fortaleza,Internacional,3,0,10.0,37.0,11.0,63.0
-2024,38,Cuiaba,Vasco,1,2,11.0,33.0,11.0,67.0
-2024,38,Juventude,Cruzeiro,0,1,21.0,50.0,8.0,50.0
-2024,38,Gremio,Corinthians,0,3,18.0,36.0,19.0,64.0
-2024,38,Atletico-MG,Athletico-PR,1,0,14.0,62.0,7.0,38.0
-2024,38,Bahia,Atletico-GO,2,0,17.0,48.0,13.0,52.0
-2024,38,Flamengo,Vitoria,2,2,23.0,67.0,12.0,33.0
-2024,38,Botafogo-RJ,Sao Paulo,2,1,17.0,46.0,5.0,54.0
-2024,38,Palmeiras,Fluminense,0,1,11.0,58.0,7.0,42.0
+temporada,rodada,mandante,visitante,gols_mandante,gols_visitante,mandante_chutes,mandante_posse_de_bola,mandante_faltas,mandante_cartao_amarelo,mandante_cartao_vermelho,mandante_impedimentos,mandante_escanteios,visitante_chutes,visitante_posse_de_bola,visitante_faltas,visitante_cartao_amarelo,visitante_cartao_vermelho,visitante_impedimentos,visitante_escanteios
+2026,1,Fluminense,Gremio,2,1,10.0,51.0,13.0,1.0,0.0,1.0,3.0,12.0,49.0,13.0,2.0,0.0,2.0,6.0
+2026,1,Corinthians,Bahia,1,2,17.0,59.0,14.0,3.0,0.0,3.0,4.0,11.0,41.0,14.0,5.0,1.0,0.0,6.0
+2026,1,Atletico-MG,Palmeiras,2,2,14.0,52.0,14.0,4.0,0.0,4.0,5.0,13.0,48.0,20.0,2.0,0.0,2.0,7.0
+2026,1,Internacional,Athletico-PR,0,1,19.0,71.0,13.0,2.0,0.0,4.0,13.0,6.0,29.0,11.0,1.0,0.0,1.0,1.0
+2026,1,Coritiba,Bragantino,0,1,8.0,29.0,9.0,1.0,1.0,3.0,1.0,30.0,71.0,19.0,6.0,1.0,1.0,5.0
+2026,1,Vitoria,Remo,2,0,20.0,42.0,13.0,2.0,0.0,2.0,4.0,14.0,58.0,17.0,4.0,0.0,2.0,1.0
+2026,1,Chapecoense,Santos,4,2,8.0,34.0,10.0,3.0,0.0,2.0,1.0,25.0,66.0,5.0,3.0,0.0,1.0,14.0
+2026,1,Sao Paulo,Flamengo,2,1,10.0,41.0,14.0,,0.0,1.0,2.0,15.0,59.0,11.0,,1.0,0.0,6.0
+2026,1,Mirassol,Vasco,2,1,13.0,47.0,16.0,2.0,0.0,1.0,5.0,13.0,53.0,10.0,1.0,0.0,2.0,5.0
+2026,1,Botafogo-RJ,Cruzeiro,4,0,10.0,46.0,10.0,1.0,0.0,0.0,3.0,17.0,54.0,12.0,2.0,0.0,5.0,7.0
+2026,2,Flamengo,Internacional,1,1,18.0,65.0,20.0,4.0,0.0,1.0,4.0,9.0,35.0,18.0,3.0,0.0,2.0,3.0
+2026,2,Santos,Sao Paulo,1,1,12.0,50.0,15.0,5.0,0.0,2.0,7.0,8.0,50.0,21.0,1.0,0.0,0.0,4.0
+2026,2,Bragantino,Atletico-MG,1,0,19.0,48.0,14.0,3.0,0.0,1.0,6.0,12.0,52.0,8.0,2.0,0.0,5.0,12.0
+2026,2,Remo,Mirassol,2,2,18.0,37.0,15.0,2.0,0.0,1.0,4.0,8.0,63.0,9.0,2.0,0.0,2.0,4.0
+2026,2,Vasco,Chapecoense,1,1,30.0,67.0,15.0,,,0.0,14.0,7.0,33.0,11.0,,,1.0,0.0
+2026,2,Palmeiras,Vitoria,5,1,17.0,60.0,13.0,1.0,0.0,2.0,6.0,9.0,40.0,16.0,4.0,0.0,1.0,4.0
+2026,2,Gremio,Botafogo-RJ,5,3,14.0,43.0,13.0,0.0,0.0,1.0,4.0,9.0,57.0,16.0,3.0,0.0,0.0,2.0
+2026,2,Bahia,Fluminense,1,1,19.0,42.0,12.0,0.0,1.0,4.0,6.0,13.0,58.0,13.0,3.0,0.0,0.0,4.0
+2026,2,Cruzeiro,Coritiba,1,2,19.0,68.0,9.0,3.0,0.0,1.0,12.0,10.0,32.0,17.0,2.0,0.0,2.0,2.0
+2026,2,Athletico-PR,Corinthians,0,1,19.0,56.0,15.0,3.0,0.0,3.0,8.0,4.0,44.0,10.0,4.0,0.0,1.0,0.0
+2026,3,Mirassol,Cruzeiro,2,2,20.0,56.0,12.0,3.0,1.0,2.0,9.0,9.0,44.0,10.0,2.0,0.0,0.0,0.0
+2026,3,Atletico-MG,Remo,3,3,18.0,59.0,11.0,0.0,0.0,2.0,6.0,18.0,41.0,14.0,2.0,0.0,5.0,5.0
+2026,3,Vitoria,Flamengo,1,2,10.0,44.0,12.0,3.0,0.0,2.0,7.0,6.0,56.0,21.0,4.0,0.0,3.0,2.0
+2026,3,Chapecoense,Coritiba,3,3,21.0,51.0,4.0,2.0,0.0,,6.0,13.0,49.0,8.0,1.0,0.0,,5.0
+2026,3,Fluminense,Botafogo-RJ,1,0,10.0,48.0,18.0,5.0,1.0,1.0,4.0,5.0,52.0,11.0,3.0,0.0,0.0,0.0
+2026,3,Vasco,Bahia,0,1,26.0,62.0,15.0,5.0,0.0,0.0,8.0,8.0,38.0,14.0,5.0,0.0,3.0,4.0
+2026,3,Sao Paulo,Gremio,2,0,18.0,58.0,11.0,3.0,0.0,2.0,3.0,5.0,42.0,16.0,4.0,1.0,0.0,3.0
+2026,3,Corinthians,Bragantino,2,0,13.0,60.0,17.0,4.0,0.0,4.0,3.0,9.0,40.0,24.0,4.0,0.0,1.0,3.0
+2026,3,Athletico-PR,Santos,2,1,13.0,56.0,15.0,1.0,0.0,1.0,8.0,10.0,44.0,15.0,3.0,0.0,3.0,2.0
+2026,3,Internacional,Palmeiras,1,3,26.0,62.0,13.0,1.0,0.0,1.0,16.0,11.0,38.0,8.0,1.0,0.0,3.0,4.0
+2026,4,Bragantino,Athletico-PR,1,1,7.0,39.0,18.0,5.0,2.0,2.0,2.0,18.0,61.0,16.0,2.0,0.0,2.0,7.0
+2026,4,Cruzeiro,Corinthians,1,1,11.0,48.0,15.0,3.0,1.0,1.0,5.0,4.0,52.0,14.0,3.0,0.0,3.0,3.0
+2026,4,Coritiba,Sao Paulo,0,1,18.0,42.0,5.0,4.0,0.0,,3.0,9.0,58.0,19.0,3.0,0.0,,7.0
+2026,4,Remo,Internacional,1,1,11.0,41.0,16.0,5.0,0.0,1.0,7.0,18.0,59.0,14.0,1.0,0.0,4.0,12.0
+2026,4,Santos,Vasco,2,1,8.0,40.0,19.0,2.0,0.0,2.0,5.0,16.0,60.0,17.0,1.0,0.0,2.0,2.0
+2026,4,Palmeiras,Fluminense,2,1,14.0,35.0,16.0,3.0,1.0,3.0,5.0,18.0,65.0,16.0,4.0,0.0,2.0,11.0
+2026,4,Gremio,Atletico-MG,2,1,18.0,63.0,14.0,4.0,0.0,2.0,6.0,8.0,37.0,5.0,1.0,1.0,0.0,3.0
+2026,4,Bahia,Chapecoense,2,0,17.0,65.0,17.0,2.0,0.0,0.0,10.0,10.0,35.0,17.0,0.0,0.0,2.0,6.0
+2026,4,Botafogo-RJ,Vitoria,0,0,,,,,,,,,,,,,,
+2026,4,Flamengo,Mirassol,2,0,14.0,56.0,8.0,0.0,0.0,0.0,9.0,8.0,44.0,11.0,2.0,0.0,3.0,7.0
+2026,5,Mirassol,Santos,2,2,20.0,54.0,9.0,2.0,1.0,0.0,6.0,16.0,46.0,7.0,2.0,1.0,1.0,7.0
+2026,5,Atletico-MG,Internacional,1,0,7.0,35.0,16.0,2.0,0.0,2.0,2.0,19.0,65.0,20.0,2.0,0.0,4.0,14.0
+2026,5,Bahia,Vitoria,1,1,13.0,63.0,17.0,1.0,0.0,0.0,7.0,6.0,37.0,19.0,1.0,0.0,2.0,3.0
+2026,5,Flamengo,Cruzeiro,2,0,15.0,44.0,19.0,2.0,0.0,0.0,4.0,13.0,56.0,13.0,2.0,0.0,1.0,7.0
+2026,5,Vasco,Palmeiras,2,1,17.0,50.0,6.0,2.0,0.0,0.0,9.0,8.0,50.0,18.0,2.0,0.0,1.0,5.0
+2026,5,Sao Paulo,Chapecoense,2,0,18.0,63.0,13.0,0.0,0.0,3.0,11.0,7.0,37.0,12.0,1.0,0.0,0.0,6.0
+2026,5,Corinthians,Coritiba,0,2,11.0,73.0,15.0,2.0,0.0,0.0,8.0,4.0,27.0,18.0,2.0,0.0,3.0,6.0
+2026,5,Remo,Fluminense,0,2,10.0,33.0,11.0,2.0,0.0,2.0,6.0,15.0,67.0,14.0,1.0,0.0,5.0,4.0
+2026,5,Gremio,Bragantino,1,1,13.0,39.0,13.0,2.0,0.0,1.0,4.0,20.0,61.0,13.0,4.0,0.0,2.0,6.0
+2026,5,Athletico-PR,Botafogo-RJ,4,1,11.0,46.0,15.0,2.0,0.0,4.0,1.0,12.0,54.0,13.0,3.0,0.0,2.0,8.0
+2026,6,Botafogo-RJ,Flamengo,0,3,7.0,42.0,16.0,3.0,1.0,0.0,2.0,18.0,58.0,10.0,2.0,0.0,1.0,4.0
+2026,6,Vitoria,Atletico-MG,2,0,9.0,33.0,18.0,2.0,0.0,2.0,4.0,12.0,67.0,13.0,3.0,0.0,2.0,10.0
+2026,6,Fluminense,Athletico-PR,3,2,24.0,79.0,14.0,2.0,0.0,2.0,7.0,4.0,21.0,9.0,3.0,1.0,1.0,1.0
+2026,6,Santos,Corinthians,1,1,11.0,44.0,20.0,5.0,1.0,1.0,4.0,10.0,56.0,15.0,3.0,0.0,2.0,6.0
+2026,6,Palmeiras,Mirassol,1,0,11.0,43.0,14.0,1.0,0.0,,2.0,12.0,57.0,17.0,3.0,0.0,,4.0
+2026,6,Bragantino,Sao Paulo,1,2,13.0,50.0,18.0,4.0,0.0,1.0,6.0,4.0,50.0,13.0,4.0,0.0,1.0,4.0
+2026,6,Cruzeiro,Vasco,3,3,20.0,60.0,9.0,2.0,0.0,0.0,5.0,15.0,40.0,11.0,3.0,1.0,1.0,4.0
+2026,6,Internacional,Bahia,0,1,14.0,53.0,20.0,3.0,0.0,3.0,7.0,7.0,47.0,20.0,2.0,0.0,3.0,1.0
+2026,6,Coritiba,Remo,1,0,8.0,42.0,13.0,2.0,0.0,6.0,4.0,14.0,58.0,11.0,3.0,0.0,1.0,6.0
+2026,6,Chapecoense,Gremio,1,1,11.0,35.0,16.0,3.0,0.0,1.0,4.0,13.0,65.0,10.0,3.0,0.0,2.0,5.0
+2026,7,Palmeiras,Botafogo-RJ,2,1,19.0,52.0,13.0,1.0,0.0,5.0,6.0,6.0,48.0,13.0,3.0,1.0,0.0,1.0
+2026,7,Mirassol,Coritiba,0,1,21.0,69.0,8.0,2.0,0.0,3.0,7.0,14.0,31.0,11.0,2.0,0.0,3.0,2.0
+2026,7,Atletico-MG,Sao Paulo,1,0,13.0,29.0,16.0,1.0,0.0,2.0,4.0,12.0,71.0,17.0,1.0,0.0,0.0,1.0
+2026,7,Athletico-PR,Cruzeiro,2,1,8.0,48.0,26.0,2.0,0.0,1.0,4.0,11.0,52.0,20.0,3.0,0.0,2.0,6.0
+2026,7,Bahia,Bragantino,2,0,15.0,57.0,15.0,3.0,0.0,2.0,7.0,15.0,43.0,16.0,1.0,0.0,1.0,7.0
+2026,7,Flamengo,Remo,3,0,11.0,65.0,14.0,2.0,0.0,3.0,7.0,7.0,35.0,11.0,2.0,0.0,0.0,2.0
+2026,7,Vasco,Fluminense,3,2,16.0,52.0,9.0,2.0,0.0,2.0,5.0,14.0,48.0,10.0,0.0,0.0,2.0,5.0
+2026,7,Santos,Internacional,1,2,11.0,61.0,6.0,4.0,0.0,4.0,3.0,17.0,39.0,12.0,3.0,0.0,2.0,8.0
+2026,7,Gremio,Vitoria,2,0,14.0,43.0,15.0,1.0,0.0,1.0,4.0,8.0,57.0,17.0,3.0,0.0,1.0,5.0
+2026,7,Chapecoense,Corinthians,0,0,14.0,36.0,18.0,3.0,0.0,1.0,6.0,13.0,64.0,11.0,4.0,0.0,2.0,4.0
+2026,8,Fluminense,Atletico-MG,1,0,14.0,56.0,18.0,5.0,0.0,,3.0,14.0,44.0,15.0,5.0,0.0,,2.0
+2026,8,Bragantino,Botafogo-RJ,1,2,18.0,59.0,12.0,2.0,0.0,4.0,11.0,8.0,41.0,9.0,3.0,0.0,0.0,6.0
+2026,8,Vasco,Gremio,2,1,10.0,37.0,11.0,3.0,0.0,0.0,0.0,9.0,63.0,4.0,1.0,0.0,1.0,2.0
+2026,8,Sao Paulo,Palmeiras,0,1,3.0,63.0,13.0,3.0,0.0,5.0,10.0,6.0,37.0,21.0,5.0,0.0,1.0,1.0
+2026,8,Corinthians,Flamengo,1,1,13.0,54.0,21.0,2.0,0.0,3.0,6.0,10.0,46.0,13.0,3.0,1.0,2.0,2.0
+2026,8,Cruzeiro,Santos,0,0,8.0,60.0,18.0,2.0,0.0,5.0,6.0,5.0,40.0,16.0,4.0,0.0,4.0,0.0
+2026,8,Internacional,Chapecoense,2,0,14.0,48.0,16.0,2.0,0.0,0.0,4.0,10.0,52.0,9.0,3.0,1.0,3.0,4.0
+2026,8,Athletico-PR,Coritiba,2,0,6.0,53.0,11.0,0.0,0.0,0.0,7.0,4.0,47.0,10.0,2.0,1.0,1.0,4.0
+2026,8,Vitoria,Mirassol,1,0,13.0,40.0,18.0,3.0,0.0,3.0,4.0,14.0,60.0,8.0,3.0,0.0,1.0,5.0
+2026,8,Remo,Bahia,4,1,16.0,38.0,15.0,3.0,0.0,5.0,5.0,11.0,62.0,10.0,1.0,0.0,2.0,9.0
+2026,9,Botafogo-RJ,Mirassol,3,2,11.0,35.0,14.0,3.0,0.0,,2.0,19.0,65.0,14.0,3.0,0.0,,8.0
+2026,9,Cruzeiro,Vitoria,3,0,11.0,59.0,15.0,1.0,0.0,2.0,5.0,4.0,41.0,12.0,3.0,0.0,0.0,6.0
+2026,9,Internacional,Sao Paulo,1,1,6.0,34.0,18.0,1.0,0.0,0.0,2.0,15.0,66.0,15.0,1.0,0.0,2.0,11.0
+2026,9,Coritiba,Vasco,1,1,18.0,65.0,11.0,2.0,0.0,1.0,3.0,11.0,35.0,11.0,1.0,0.0,4.0,4.0
+2026,9,Bahia,Athletico-PR,3,0,7.0,52.0,15.0,2.0,0.0,3.0,3.0,12.0,48.0,19.0,2.0,0.0,3.0,1.0
+2026,9,Chapecoense,Atletico-MG,0,4,19.0,45.0,19.0,1.0,0.0,1.0,7.0,20.0,55.0,5.0,0.0,0.0,1.0,3.0
+2026,9,Fluminense,Corinthians,3,1,20.0,61.0,10.0,1.0,0.0,1.0,8.0,12.0,39.0,13.0,4.0,1.0,2.0,10.0
+2026,9,Santos,Remo,2,0,7.0,58.0,17.0,4.0,0.0,3.0,7.0,11.0,42.0,14.0,2.0,0.0,1.0,4.0
+2026,9,Palmeiras,Gremio,2,1,16.0,60.0,12.0,0.0,0.0,1.0,8.0,10.0,40.0,15.0,3.0,0.0,1.0,2.0
+2026,9,Bragantino,Flamengo,3,0,18.0,56.0,12.0,4.0,0.0,4.0,7.0,7.0,44.0,12.0,1.0,1.0,1.0,5.0
+2026,10,Sao Paulo,Cruzeiro,4,1,11.0,36.0,21.0,2.0,0.0,1.0,6.0,14.0,64.0,14.0,0.0,0.0,0.0,4.0
+2026,10,Coritiba,Fluminense,1,1,10.0,33.0,8.0,1.0,0.0,0.0,3.0,15.0,67.0,14.0,0.0,0.0,2.0,10.0
+2026,10,Atletico-MG,Athletico-PR,2,1,15.0,49.0,9.0,0.0,0.0,3.0,2.0,11.0,51.0,13.0,1.0,0.0,0.0,8.0
+2026,10,Gremio,Remo,0,0,20.0,63.0,8.0,2.0,0.0,2.0,8.0,11.0,37.0,9.0,3.0,1.0,0.0,3.0
+2026,10,Corinthians,Internacional,0,1,11.0,65.0,16.0,2.0,0.0,2.0,7.0,8.0,35.0,19.0,3.0,0.0,4.0,4.0
+2026,10,Bahia,Palmeiras,1,2,19.0,59.0,18.0,2.0,0.0,3.0,7.0,8.0,41.0,17.0,4.0,0.0,3.0,5.0
+2026,10,Chapecoense,Vitoria,1,1,25.0,58.0,16.0,2.0,0.0,,9.0,15.0,42.0,14.0,3.0,1.0,,1.0
+2026,10,Vasco,Botafogo-RJ,1,2,17.0,63.0,11.0,2.0,0.0,,3.0,18.0,37.0,16.0,4.0,0.0,,2.0
+2026,10,Mirassol,Bragantino,0,1,15.0,54.0,7.0,2.0,0.0,3.0,12.0,16.0,46.0,10.0,3.0,0.0,2.0,6.0
+2026,10,Flamengo,Santos,3,1,19.0,63.0,2.0,0.0,0.0,2.0,2.0,17.0,37.0,12.0,2.0,0.0,0.0,7.0
+2026,11,Santos,Atletico-MG,1,0,18.0,45.0,8.0,3.0,0.0,2.0,5.0,11.0,55.0,17.0,1.0,0.0,0.0,7.0
+2026,11,Mirassol,Bahia,1,2,16.0,42.0,20.0,5.0,1.0,0.0,8.0,14.0,58.0,14.0,1.0,0.0,2.0,4.0
+2026,11,Vitoria,Sao Paulo,2,0,15.0,41.0,11.0,2.0,0.0,2.0,1.0,16.0,59.0,11.0,3.0,1.0,1.0,6.0
+2026,11,Remo,Vasco,1,1,12.0,43.0,12.0,0.0,0.0,1.0,3.0,19.0,57.0,10.0,2.0,0.0,4.0,6.0
+2026,11,Internacional,Gremio,0,0,11.0,54.0,19.0,4.0,0.0,0.0,8.0,4.0,46.0,20.0,3.0,1.0,3.0,2.0
+2026,11,Fluminense,Flamengo,1,2,19.0,60.0,14.0,3.0,0.0,2.0,8.0,17.0,40.0,11.0,3.0,1.0,1.0,2.0
+2026,11,Botafogo-RJ,Coritiba,2,2,21.0,61.0,14.0,2.0,0.0,0.0,7.0,14.0,39.0,7.0,4.0,0.0,1.0,4.0
+2026,11,Corinthians,Palmeiras,0,0,6.0,32.0,17.0,2.0,2.0,,2.0,16.0,68.0,16.0,1.0,0.0,,7.0
+2026,11,Cruzeiro,Bragantino,2,1,16.0,49.0,16.0,0.0,0.0,0.0,2.0,16.0,51.0,21.0,2.0,0.0,2.0,7.0
+2026,11,Athletico-PR,Chapecoense,2,0,14.0,58.0,15.0,2.0,0.0,2.0,5.0,8.0,42.0,17.0,5.0,0.0,3.0,0.0
+2026,12,Vasco,Sao Paulo,2,1,20.0,62.0,14.0,1.0,0.0,,6.0,10.0,38.0,20.0,2.0,0.0,,5.0
+2026,12,Vitoria,Corinthians,0,0,13.0,54.0,13.0,1.0,0.0,3.0,4.0,7.0,46.0,14.0,2.0,0.0,0.0,2.0
+2026,12,Chapecoense,Botafogo-RJ,1,4,9.0,49.0,6.0,,,1.0,4.0,13.0,51.0,7.0,,,1.0,4.0
+2026,12,Cruzeiro,Gremio,2,0,18.0,41.0,16.0,4.0,0.0,1.0,4.0,9.0,59.0,13.0,3.0,0.0,2.0,1.0
+2026,12,Flamengo,Bahia,2,0,20.0,52.0,12.0,2.0,0.0,0.0,6.0,13.0,48.0,8.0,0.0,0.0,2.0,1.0
+2026,12,Bragantino,Remo,4,2,16.0,51.0,11.0,1.0,0.0,7.0,1.0,7.0,49.0,12.0,1.0,0.0,3.0,1.0
+2026,12,Santos,Fluminense,2,3,7.0,47.0,13.0,5.0,0.0,1.0,6.0,10.0,53.0,14.0,3.0,0.0,2.0,4.0
+2026,12,Internacional,Mirassol,1,2,25.0,72.0,6.0,0.0,0.0,2.0,11.0,10.0,28.0,15.0,4.0,0.0,2.0,2.0
+2026,12,Coritiba,Atletico-MG,2,0,2.0,23.0,18.0,2.0,1.0,3.0,2.0,23.0,77.0,10.0,1.0,1.0,1.0,8.0
+2026,12,Palmeiras,Athletico-PR,1,0,10.0,50.0,9.0,3.0,1.0,1.0,9.0,9.0,50.0,22.0,4.0,0.0,2.0,3.0
+2026,13,Botafogo-RJ,Internacional,2,2,16.0,53.0,16.0,2.0,0.0,2.0,3.0,8.0,47.0,14.0,3.0,0.0,3.0,5.0
+2026,13,Remo,Cruzeiro,0,1,14.0,47.0,15.0,1.0,0.0,0.0,4.0,6.0,53.0,22.0,3.0,0.0,4.0,1.0
+2026,13,Bahia,Santos,2,2,18.0,64.0,16.0,3.0,0.0,1.0,5.0,11.0,36.0,17.0,4.0,0.0,1.0,3.0
+2026,13,Fluminense,Chapecoense,2,1,30.0,71.0,6.0,1.0,0.0,1.0,7.0,8.0,29.0,16.0,4.0,1.0,0.0,1.0
+2026,13,Sao Paulo,Mirassol,1,0,17.0,53.0,11.0,1.0,0.0,0.0,12.0,10.0,47.0,14.0,2.0,0.0,1.0,4.0
+2026,13,Corinthians,Vasco,1,0,13.0,40.0,12.0,3.0,1.0,,5.0,21.0,60.0,17.0,4.0,0.0,,7.0
+2026,13,Bragantino,Palmeiras,0,1,19.0,61.0,12.0,1.0,0.0,1.0,9.0,6.0,39.0,17.0,2.0,0.0,2.0,4.0
+2026,13,Atletico-MG,Flamengo,0,4,18.0,51.0,10.0,1.0,0.0,1.0,8.0,9.0,49.0,13.0,2.0,0.0,2.0,1.0
+2026,13,Gremio,Coritiba,1,0,22.0,56.0,20.0,3.0,0.0,5.0,5.0,15.0,44.0,11.0,2.0,2.0,0.0,2.0
+2026,13,Athletico-PR,Vitoria,3,1,23.0,61.0,16.0,6.0,0.0,1.0,4.0,7.0,39.0,15.0,4.0,0.0,1.0,4.0
+2026,14,Palmeiras,Santos,1,1,22.0,54.0,9.0,1.0,0.0,5.0,9.0,14.0,46.0,5.0,1.0,0.0,2.0,4.0
+2026,14,Botafogo-RJ,Remo,1,2,16.0,58.0,14.0,2.0,0.0,2.0,9.0,18.0,42.0,10.0,2.0,0.0,2.0,6.0
+2026,14,Vitoria,Coritiba,4,1,11.0,61.0,13.0,3.0,0.0,,2.0,5.0,39.0,11.0,1.0,1.0,,4.0
+2026,14,Athletico-PR,Gremio,0,0,11.0,45.0,11.0,2.0,1.0,1.0,7.0,8.0,55.0,13.0,2.0,1.0,2.0,3.0
+2026,14,Flamengo,Vasco,2,2,12.0,49.0,15.0,3.0,0.0,0.0,5.0,20.0,51.0,12.0,3.0,0.0,3.0,6.0
+2026,14,Sao Paulo,Bahia,2,2,18.0,39.0,12.0,4.0,0.0,2.0,14.0,19.0,61.0,12.0,3.0,0.0,0.0,10.0
+2026,14,Mirassol,Corinthians,2,1,7.0,39.0,19.0,5.0,0.0,1.0,1.0,11.0,61.0,13.0,2.0,0.0,2.0,5.0
+2026,14,Internacional,Fluminense,2,0,18.0,33.0,25.0,4.0,0.0,,3.0,11.0,67.0,18.0,3.0,0.0,,3.0
+2026,14,Cruzeiro,Atletico-MG,1,3,14.0,69.0,15.0,4.0,2.0,,5.0,6.0,31.0,17.0,7.0,1.0,,1.0
+2026,14,Chapecoense,Bragantino,1,2,19.0,55.0,8.0,2.0,0.0,1.0,5.0,7.0,45.0,10.0,2.0,0.0,1.0,2.0
+2026,15,Fluminense,Vitoria,2,2,12.0,58.0,15.0,4.0,0.0,1.0,6.0,10.0,42.0,7.0,2.0,0.0,0.0,3.0
+2026,15,Coritiba,Internacional,2,2,8.0,36.0,11.0,1.0,0.0,0.0,3.0,22.0,64.0,10.0,3.0,0.0,1.0,8.0
+2026,15,Vasco,Athletico-PR,1,0,16.0,53.0,6.0,4.0,0.0,1.0,4.0,9.0,47.0,9.0,1.0,0.0,0.0,3.0
+2026,15,Corinthians,Sao Paulo,3,2,15.0,49.0,12.0,4.0,0.0,1.0,7.0,7.0,51.0,13.0,4.0,0.0,3.0,7.0
+2026,15,Gremio,Flamengo,0,1,6.0,32.0,10.0,1.0,0.0,,0.0,20.0,68.0,10.0,3.0,0.0,,6.0
+2026,15,Santos,Bragantino,2,0,9.0,53.0,13.0,1.0,0.0,3.0,7.0,10.0,47.0,18.0,4.0,0.0,2.0,3.0
+2026,15,Atletico-MG,Botafogo-RJ,1,1,17.0,43.0,9.0,0.0,0.0,3.0,6.0,18.0,57.0,12.0,2.0,0.0,1.0,4.0
+2026,15,Bahia,Cruzeiro,1,2,8.0,46.0,14.0,3.0,0.0,0.0,6.0,20.0,54.0,16.0,4.0,0.0,2.0,8.0
+2026,15,Mirassol,Chapecoense,1,1,23.0,59.0,10.0,1.0,0.0,1.0,8.0,11.0,41.0,20.0,5.0,0.0,1.0,1.0
+2026,15,Remo,Palmeiras,1,1,15.0,34.0,6.0,1.0,1.0,0.0,5.0,18.0,66.0,6.0,2.0,0.0,7.0,17.0
+2026,16,Fluminense,Sao Paulo,2,1,10.0,50.0,13.0,2.0,0.0,1.0,3.0,14.0,50.0,10.0,5.0,0.0,1.0,5.0
+2026,16,Atletico-MG,Mirassol,3,1,14.0,49.0,6.0,0.0,0.0,4.0,5.0,7.0,51.0,14.0,1.0,0.0,1.0,6.0
+2026,16,Internacional,Vasco,4,1,12.0,40.0,17.0,2.0,0.0,4.0,3.0,14.0,60.0,11.0,2.0,1.0,0.0,4.0
+2026,16,Botafogo-RJ,Corinthians,3,1,13.0,35.0,22.0,6.0,0.0,0.0,3.0,19.0,65.0,8.0,1.0,0.0,1.0,2.0
+2026,16,Santos,Coritiba,0,3,13.0,63.0,13.0,4.0,1.0,,3.0,9.0,37.0,15.0,2.0,0.0,,3.0
+2026,16,Palmeiras,Cruzeiro,1,1,16.0,47.0,19.0,2.0,0.0,3.0,6.0,11.0,53.0,14.0,4.0,0.0,1.0,5.0
+2026,16,Chapecoense,Remo,2,3,18.0,52.0,10.0,2.0,0.0,4.0,3.0,11.0,48.0,6.0,1.0,0.0,1.0,9.0
+2026,16,Bahia,Gremio,1,1,17.0,59.0,18.0,4.0,0.0,1.0,7.0,3.0,41.0,14.0,5.0,0.0,3.0,3.0
+2026,16,Bragantino,Vitoria,2,0,23.0,49.0,21.0,4.0,0.0,3.0,7.0,8.0,51.0,11.0,2.0,0.0,0.0,6.0
+2026,16,Athletico-PR,Flamengo,1,1,18.0,36.0,9.0,2.0,0.0,,9.0,12.0,64.0,12.0,3.0,1.0,,7.0
+2026,17,Sao Paulo,Botafogo-RJ,1,1,14.0,54.0,20.0,4.0,0.0,0.0,4.0,14.0,46.0,19.0,4.0,0.0,3.0,3.0
+2026,17,Gremio,Santos,3,2,14.0,50.0,12.0,1.0,0.0,2.0,8.0,13.0,50.0,13.0,3.0,1.0,2.0,5.0
+2026,17,Vitoria,Internacional,2,0,7.0,44.0,15.0,2.0,0.0,0.0,4.0,20.0,56.0,18.0,3.0,1.0,1.0,6.0
+2026,17,Mirassol,Fluminense,1,0,13.0,33.0,12.0,3.0,0.0,3.0,4.0,10.0,67.0,14.0,3.0,0.0,0.0,5.0
+2026,17,Vasco,Bragantino,0,3,14.0,60.0,13.0,1.0,0.0,1.0,6.0,21.0,40.0,14.0,4.0,0.0,0.0,6.0
+2026,17,Corinthians,Atletico-MG,1,0,10.0,58.0,15.0,1.0,0.0,3.0,3.0,11.0,42.0,14.0,2.0,0.0,2.0,0.0
+2026,17,Flamengo,Palmeiras,0,3,22.0,48.0,9.0,6.0,1.0,0.0,8.0,12.0,52.0,19.0,6.0,0.0,2.0,4.0
+2026,17,Cruzeiro,Chapecoense,2,1,18.0,66.0,13.0,1.0,0.0,0.0,9.0,8.0,34.0,15.0,3.0,0.0,2.0,2.0
+2026,17,Remo,Athletico-PR,1,2,3.0,44.0,9.0,1.0,1.0,2.0,3.0,16.0,56.0,14.0,4.0,0.0,4.0,10.0
+2026,17,Coritiba,Bahia,3,2,13.0,44.0,11.0,0.0,0.0,1.0,3.0,14.0,56.0,17.0,3.0,0.0,0.0,6.0
+2026,18,Flamengo,Coritiba,3,0,21.0,62.0,10.0,3.0,0.0,,6.0,10.0,38.0,2.0,0.0,1.0,,4.0
+2026,18,Santos,Vitoria,3,1,5.0,44.0,17.0,3.0,1.0,0.0,1.0,22.0,56.0,8.0,4.0,0.0,2.0,5.0
+2026,18,Gremio,Corinthians,1,3,10.0,41.0,23.0,3.0,1.0,2.0,4.0,24.0,59.0,20.0,2.0,0.0,1.0,8.0
+2026,18,Bahia,Botafogo-RJ,2,1,24.0,69.0,14.0,4.0,0.0,2.0,10.0,13.0,31.0,16.0,5.0,1.0,1.0,4.0
+2026,18,Athletico-PR,Mirassol,1,0,13.0,50.0,11.0,2.0,0.0,2.0,6.0,10.0,50.0,11.0,3.0,0.0,1.0,4.0
+2026,18,Palmeiras,Chapecoense,1,0,13.0,48.0,9.0,1.0,1.0,,3.0,15.0,52.0,9.0,1.0,0.0,,2.0
+2026,18,Bragantino,Internacional,3,1,18.0,52.0,19.0,2.0,0.0,3.0,6.0,8.0,48.0,17.0,4.0,0.0,1.0,1.0
+2026,18,Cruzeiro,Fluminense,1,1,19.0,61.0,12.0,2.0,0.0,0.0,5.0,10.0,39.0,15.0,2.0,0.0,2.0,4.0
+2026,18,Vasco,Atletico-MG,0,1,26.0,60.0,20.0,1.0,0.0,1.0,3.0,10.0,40.0,17.0,1.0,0.0,2.0,4.0
+2026,18,Remo,Sao Paulo,1,0,9.0,39.0,7.0,1.0,0.0,2.0,6.0,9.0,61.0,14.0,2.0,0.0,0.0,7.0
+2026,19,Botafogo-RJ,Santos,2,1,17.0,48.0,10.0,4.0,0.0,,5.0,22.0,52.0,13.0,2.0,0.0,,5.0
+2026,19,Vitoria,Vasco,1,0,14.0,49.0,12.0,,,1.0,3.0,13.0,51.0,15.0,,,1.0,2.0
+2026,19,Fluminense,Bragantino,1,1,24.0,67.0,6.0,2.0,1.0,3.0,11.0,6.0,33.0,9.0,4.0,2.0,2.0,4.0
+2026,19,Mirassol,Gremio,2,1,14.0,45.0,14.0,1.0,0.0,0.0,5.0,9.0,55.0,9.0,3.0,0.0,1.0,4.0
+2026,19,Atletico-MG,Bahia,1,1,16.0,50.0,4.0,0.0,0.0,2.0,6.0,21.0,50.0,12.0,2.0,0.0,1.0,4.0
+2026,19,Coritiba,Palmeiras,1,3,17.0,52.0,10.0,1.0,0.0,0.0,8.0,14.0,48.0,16.0,3.0,0.0,1.0,4.0
+2026,19,Sao Paulo,Athletico-PR,1,2,18.0,70.0,7.0,0.0,0.0,,7.0,11.0,30.0,15.0,1.0,0.0,,3.0
+2026,19,Corinthians,Remo,3,0,,,,,,,,,,,,,,
+2026,19,Internacional,Cruzeiro,1,2,21.0,47.0,18.0,1.0,1.0,3.0,5.0,13.0,53.0,14.0,6.0,0.0,5.0,7.0
+2026,19,Chapecoense,Flamengo,0,4,13.0,37.0,9.0,1.0,0.0,,5.0,10.0,63.0,8.0,0.0,0.0,,3.0
+2026,20,Athletico-PR,Internacional,2,0,,,,,,,,,,,,,,
+2026,20,Santos,Chapecoense,2,2,,,,,,,,,,,,,,
+2026,20,Vasco,Mirassol,1,1,,,,,,,,,,,,,,
+2026,20,Gremio,Fluminense,1,1,,,,,,,,,,,,,,
+2026,20,Palmeiras,Atletico-MG,1,2,,,,,,,,,,,,,,
+2026,20,Bahia,Corinthians,1,1,,,,,,,,,,,,,,
+2026,20,Bragantino,Coritiba,0,0,,,,,,,,,,,,,,
+2026,20,Cruzeiro,Botafogo-RJ,0,1,,,,,,,,,,,,,,
+2026,20,Remo,Vitoria,2,0,,,,,,,,,,,,,,
+2026,20,Flamengo,Sao Paulo,1,1,,,,,,,,,,,,,,
+2026,21,Mirassol,Remo,2,1,,,,,,,,,,,,,,
+2026,21,Internacional,Flamengo,1,1,,,,,,,,,,,,,,
+2026,21,Corinthians,Athletico-PR,0,0,,,,,,,,,,,,,,
+2026,21,Fluminense,Bahia,0,0,,,,,,,,,,,,,,
+2026,21,Vitoria,Palmeiras,0,4,,,,,,,,,,,,,,
+2026,21,Coritiba,Cruzeiro,0,1,,,,,,,,,,,,,,
+2026,21,Botafogo-RJ,Gremio,3,2,,,,,,,,,,,,,,
+2026,21,Sao Paulo,Santos,1,2,,,,,,,,,,,,,,
+2026,21,Atletico-MG,Bragantino,1,0,,,,,,,,,,,,,,
+2026,21,Chapecoense,Vasco,0,2,,,,,,,,,,,,,,
+2026,22,Gremio,Sao Paulo,2,1,,,,,,,,,,,,,,
+2026,22,Coritiba,Chapecoense,2,1,,,,,,,,,,,,,,
+2026,22,Remo,Atletico-MG,2,2,,,,,,,,,,,,,,
+2026,22,Bahia,Vasco,0,0,,,,,,,,,,,,,,
+2026,22,Botafogo-RJ,Fluminense,1,1,,,,,,,,,,,,,,
+2026,22,Flamengo,Vitoria,2,0,,,,,,,,,,,,,,
+2026,22,Cruzeiro,Mirassol,3,1,,,,,,,,,,,,,,
+2026,22,Santos,Athletico-PR,0,2,,,,,,,,,,,,,,
+2026,22,Palmeiras,Internacional,0,0,,,,,,,,,,,,,,
+2026,22,Bragantino,Corinthians,0,2,,,,,,,,,,,,,,
+2026,23,Athletico-PR,Bragantino,1,1,,,,,,,,,,,,,,
+2026,23,Fluminense,Palmeiras,3,2,,,,,,,,,,,,,,
+2026,23,Mirassol,Flamengo,1,5,,,,,,,,,,,,,,
+2026,23,Chapecoense,Bahia,3,3,,,,,,,,,,,,,,
+2026,23,Atletico-MG,Gremio,3,0,,,,,,,,,,,,,,
+2026,23,Vitoria,Botafogo-RJ,1,0,,,,,,,,,,,,,,
+2026,23,Vasco,Santos,0,3,,,,,,,,,,,,,,
+2026,23,Sao Paulo,Coritiba,1,1,,,,,,,,,,,,,,
+2026,23,Corinthians,Cruzeiro,1,2,,,,,,,,,,,,,,
+2026,23,Internacional,Remo,1,1,,,,,,,,,,,,,,
+2026,24,Cruzeiro,Flamengo,2,1,,,,,,,,,,,,,,
+2026,24,Internacional,Atletico-MG,0,0,,,,,,,,,,,,,,
+2026,24,Fluminense,Remo,2,1,,,,,,,,,,,,,,
+2026,24,Coritiba,Corinthians,2,1,,,,,,,,,,,,,,
+2026,24,Vitoria,Bahia,0,2,,,,,,,,,,,,,,
+2026,24,Chapecoense,Sao Paulo,1,0,,,,,,,,,,,,,,
+2026,24,Palmeiras,Vasco,4,1,,,,,,,,,,,,,,
+2026,24,Santos,Mirassol,1,1,,,,,,,,,,,,,,
+2026,24,Bragantino,Gremio,1,0,,,,,,,,,,,,,,
+2026,24,Botafogo-RJ,Athletico-PR,2,3,,,,,,,,,,,,,,
+2026,25,Sao Paulo,Bragantino,2,1,,,,,,,,,,,,,,
+2026,25,Atletico-MG,Vitoria,2,1,,,,,,,,,,,,,,
+2026,25,Corinthians,Santos,0,1,,,,,,,,,,,,,,
+2026,25,Flamengo,Botafogo-RJ,3,0,,,,,,,,,,,,,,
+2026,25,Athletico-PR,Fluminense,3,3,,,,,,,,,,,,,,
+2026,25,Bahia,Internacional,3,2,,,,,,,,,,,,,,
+2026,25,Mirassol,Palmeiras,1,1,,,,,,,,,,,,,,
+2026,25,Vasco,Cruzeiro,3,1,,,,,,,,,,,,,,
+2026,25,Gremio,Chapecoense,3,1,,,,,,,,,,,,,,
+2026,25,Remo,Coritiba,2,3,,,,,,,,,,,,,,
+2026,26,Bragantino,Bahia,2,3,,,,,,,,,,,,,,
+2026,26,Sao Paulo,Atletico-MG,2,0,,,,,,,,,,,,,,
+2026,26,Internacional,Santos,2,3,,,,,,,,,,,,,,
+2026,26,Remo,Flamengo,0,1,,,,,,,,,,,,,,
+2026,26,Coritiba,Mirassol,1,2,,,,,,,,,,,,,,
+2026,26,Botafogo-RJ,Palmeiras,0,0,,,,,,,,,,,,,,
+2026,26,Fluminense,Vasco,1,0,,,,,,,,,,,,,,
+2026,26,Corinthians,Chapecoense,1,2,,,,,,,,,,,,,,
+2026,26,Cruzeiro,Athletico-PR,3,1,,,,,,,,,,,,,,
+2026,26,Vitoria,Gremio,1,0,,,,,,,,,,,,,,
+2026,27,Coritiba,Athletico-PR,3,3,,,,,,,,,,,,,,
+2026,27,Gremio,Vasco,1,2,,,,,,,,,,,,,,
+2026,27,Chapecoense,Internacional,1,2,,,,,,,,,,,,,,
+2026,27,Botafogo-RJ,Bragantino,1,1,,,,,,,,,,,,,,
+2026,27,Palmeiras,Sao Paulo,2,0,,,,,,,,,,,,,,
+2026,27,Atletico-MG,Fluminense,3,1,,,,,,,,,,,,,,
+2026,27,Mirassol,Vitoria,2,2,,,,,,,,,,,,,,
+2026,27,Flamengo,Corinthians,2,1,,,,,,,,,,,,,,
+2026,27,Santos,Cruzeiro,2,1,,,,,,,,,,,,,,
+2026,27,Bahia,Remo,2,1,,,,,,,,,,,,,,
+2026,28,Atletico-MG,Chapecoense,1,1,,,,,,,,,,,,,,
+2026,28,Remo,Santos,1,2,,,,,,,,,,,,,,
+2026,28,Vasco,Coritiba,5,0,,,,,,,,,,,,,,
+2026,28,Mirassol,Botafogo-RJ,2,0,,,,,,,,,,,,,,
+2026,28,Athletico-PR,Bahia,2,1,,,,,,,,,,,,,,
+2026,28,Vitoria,Cruzeiro,1,3,,,,,,,,,,,,,,
+2026,28,Flamengo,Bragantino,2,1,,,,,,,,,,,,,,
+2026,28,Sao Paulo,Internacional,1,0,,,,,,,,,,,,,,
+2026,28,Gremio,Palmeiras,0,0,,,,,,,,,,,,,,
+2026,28,Corinthians,Fluminense,1,3,,,,,,,,,,,,,,
+2026,29,Internacional,Corinthians,2,1,,,,,,,,,,,,,,
+2026,29,Vitoria,Chapecoense,4,0,,,,,,,,,,,,,,
+2026,29,Remo,Gremio,1,1,,,,,,,,,,,,,,
+2026,29,Botafogo-RJ,Vasco,1,2,,,,,,,,,,,,,,
+2026,29,Bragantino,Mirassol,1,1,,,,,,,,,,,,,,
+2026,29,Athletico-PR,Atletico-MG,2,2,,,,,,,,,,,,,,
+2026,29,Santos,Flamengo,2,2,,,,,,,,,,,,,,
+2026,29,Cruzeiro,Sao Paulo,2,0,,,,,,,,,,,,,,
+2026,29,Fluminense,Coritiba,4,0,,,,,,,,,,,,,,
+2026,29,Palmeiras,Bahia,1,0,,,,,,,,,,,,,,
+2026,30,Vasco,Remo,0,0,,,,,,,,,,,,,,
+2026,30,Gremio,Internacional,1,1,,,,,,,,,,,,,,
+2026,30,Bahia,Mirassol,1,0,,,,,,,,,,,,,,
+2026,30,Flamengo,Fluminense,1,0,,,,,,,,,,,,,,
+2026,30,Sao Paulo,Vitoria,2,1,,,,,,,,,,,,,,
+2026,30,Palmeiras,Corinthians,4,1,,,,,,,,,,,,,,
+2026,30,Atletico-MG,Santos,2,1,,,,,,,,,,,,,,
+2026,30,Chapecoense,Athletico-PR,1,4,,,,,,,,,,,,,,
+2026,30,Coritiba,Botafogo-RJ,1,1,,,,,,,,,,,,,,
+2026,30,Bragantino,Cruzeiro,4,2,,,,,,,,,,,,,,
+2026,31,Mirassol,Internacional,2,0,,,,,,,,,,,,,,
+2026,31,Botafogo-RJ,Chapecoense,1,0,,,,,,,,,,,,,,
+2026,31,Atletico-MG,Coritiba,1,0,,,,,,,,,,,,,,
+2026,31,Athletico-PR,Palmeiras,0,2,,,,,,,,,,,,,,
+2026,31,Remo,Bragantino,1,1,,,,,,,,,,,,,,
+2026,31,Gremio,Cruzeiro,2,4,,,,,,,,,,,,,,
+2026,31,Sao Paulo,Vasco,1,0,,,,,,,,,,,,,,
+2026,31,Fluminense,Santos,1,2,,,,,,,,,,,,,,
+2026,31,Bahia,Flamengo,0,3,,,,,,,,,,,,,,
+2026,31,Corinthians,Vitoria,1,1,,,,,,,,,,,,,,
+2026,32,Cruzeiro,Remo,1,0,,,,,,,,,,,,,,
+2026,32,Mirassol,Sao Paulo,1,1,,,,,,,,,,,,,,
+2026,32,Internacional,Botafogo-RJ,3,0,,,,,,,,,,,,,,
+2026,32,Chapecoense,Fluminense,2,1,,,,,,,,,,,,,,
+2026,32,Vasco,Corinthians,3,2,,,,,,,,,,,,,,
+2026,32,Vitoria,Athletico-PR,1,1,,,,,,,,,,,,,,
+2026,32,Palmeiras,Bragantino,2,0,,,,,,,,,,,,,,
+2026,32,Santos,Bahia,1,1,,,,,,,,,,,,,,
+2026,32,Flamengo,Atletico-MG,3,2,,,,,,,,,,,,,,
+2026,32,Coritiba,Gremio,0,1,,,,,,,,,,,,,,
+2026,33,Fluminense,Internacional,2,1,,,,,,,,,,,,,,
+2026,33,Santos,Palmeiras,0,0,,,,,,,,,,,,,,
+2026,33,Bragantino,Chapecoense,3,0,,,,,,,,,,,,,,
+2026,33,Bahia,Sao Paulo,3,2,,,,,,,,,,,,,,
+2026,33,Remo,Botafogo-RJ,2,1,,,,,,,,,,,,,,
+2026,33,Vasco,Flamengo,1,4,,,,,,,,,,,,,,
+2026,33,Atletico-MG,Cruzeiro,0,1,,,,,,,,,,,,,,
+2026,33,Gremio,Athletico-PR,2,0,,,,,,,,,,,,,,
+2026,33,Corinthians,Mirassol,2,0,,,,,,,,,,,,,,
+2026,33,Coritiba,Vitoria,2,0,,,,,,,,,,,,,,
+2026,34,Bragantino,Santos,2,1,,,,,,,,,,,,,,
+2026,34,Chapecoense,Mirassol,1,2,,,,,,,,,,,,,,
+2026,34,Athletico-PR,Vasco,1,3,,,,,,,,,,,,,,
+2026,34,Flamengo,Gremio,3,1,,,,,,,,,,,,,,
+2026,34,Internacional,Coritiba,1,0,,,,,,,,,,,,,,
+2026,34,Sao Paulo,Corinthians,0,0,,,,,,,,,,,,,,
+2026,34,Botafogo-RJ,Atletico-MG,1,0,,,,,,,,,,,,,,
+2026,34,Palmeiras,Remo,6,1,,,,,,,,,,,,,,
+2026,34,Cruzeiro,Bahia,3,2,,,,,,,,,,,,,,
+2026,34,Vitoria,Fluminense,0,3,,,,,,,,,,,,,,
+2026,35,Mirassol,Atletico-MG,0,0,,,,,,,,,,,,,,
+2026,35,Cruzeiro,Palmeiras,2,1,,,,,,,,,,,,,,
+2026,35,Coritiba,Santos,0,1,,,,,,,,,,,,,,
+2026,35,Remo,Chapecoense,2,0,,,,,,,,,,,,,,
+2026,35,Flamengo,Athletico-PR,2,1,,,,,,,,,,,,,,
+2026,35,Vasco,Internacional,2,1,,,,,,,,,,,,,,
+2026,35,Corinthians,Botafogo-RJ,4,0,,,,,,,,,,,,,,
+2026,35,Gremio,Bahia,0,0,,,,,,,,,,,,,,
+2026,35,Vitoria,Bragantino,2,1,,,,,,,,,,,,,,
+2026,35,Sao Paulo,Fluminense,0,1,,,,,,,,,,,,,,
+2026,36,Bahia,Coritiba,0,1,,,,,,,,,,,,,,
+2026,36,Palmeiras,Flamengo,1,1,,,,,,,,,,,,,,
+2026,36,Chapecoense,Cruzeiro,1,2,,,,,,,,,,,,,,
+2026,36,Athletico-PR,Remo,4,2,,,,,,,,,,,,,,
+2026,36,Fluminense,Mirassol,1,0,,,,,,,,,,,,,,
+2026,36,Bragantino,Vasco,1,0,,,,,,,,,,,,,,
+2026,36,Internacional,Vitoria,2,5,,,,,,,,,,,,,,
+2026,36,Botafogo-RJ,Sao Paulo,1,1,,,,,,,,,,,,,,
+2026,36,Santos,Gremio,0,2,,,,,,,,,,,,,,
+2026,36,Atletico-MG,Corinthians,1,1,,,,,,,,,,,,,,
+2026,37,Chapecoense,Palmeiras,3,0,,,,,,,,,,,,,,
+2026,37,Sao Paulo,Remo,3,1,,,,,,,,,,,,,,
+2026,37,Fluminense,Cruzeiro,0,1,,,,,,,,,,,,,,
+2026,37,Mirassol,Athletico-PR,3,0,,,,,,,,,,,,,,
+2026,37,Botafogo-RJ,Bahia,1,2,,,,,,,,,,,,,,
+2026,37,Internacional,Bragantino,1,0,,,,,,,,,,,,,,
+2026,37,Atletico-MG,Vasco,0,2,,,,,,,,,,,,,,
+2026,37,Corinthians,Gremio,3,1,,,,,,,,,,,,,,
+2026,37,Vitoria,Santos,2,3,,,,,,,,,,,,,,
+2026,37,Coritiba,Flamengo,2,2,,,,,,,,,,,,,,
+2026,38,Gremio,Mirassol,1,0,,,,,,,,,,,,,,
+2026,38,Athletico-PR,Sao Paulo,1,1,,,,,,,,,,,,,,
+2026,38,Bahia,Atletico-MG,2,1,,,,,,,,,,,,,,
+2026,38,Remo,Corinthians,0,3,,,,,,,,,,,,,,
+2026,38,Vasco,Vitoria,3,0,,,,,,,,,,,,,,
+2026,38,Flamengo,Chapecoense,0,0,,,,,,,,,,,,,,
+2026,38,Santos,Botafogo-RJ,4,0,,,,,,,,,,,,,,
+2026,38,Palmeiras,Coritiba,1,1,,,,,,,,,,,,,,
+2026,38,Bragantino,Fluminense,2,1,,,,,,,,,,,,,,
+2026,38,Cruzeiro,Internacional,3,2,,,,,,,,,,,,,,
+2024,1,Criciuma,Juventude,1,1,10.0,47.0,11.0,4.0,0.0,3.0,0.0,15.0,53.0,15.0,6.0,0.0,4.0,4.0
+2024,1,Internacional,Bahia,2,1,17.0,53.0,21.0,5.0,0.0,3.0,6.0,9.0,47.0,13.0,3.0,0.0,2.0,3.0
+2024,1,Sao Paulo,Fortaleza,1,2,14.0,72.0,10.0,2.0,0.0,2.0,11.0,6.0,28.0,14.0,3.0,0.0,1.0,4.0
+2024,1,Athletico-PR,Cuiaba,4,0,20.0,62.0,16.0,0.0,0.0,2.0,7.0,1.0,38.0,9.0,3.0,0.0,1.0,0.0
+2024,1,Atletico-GO,Flamengo,1,2,11.0,32.0,12.0,5.0,2.0,2.0,4.0,15.0,68.0,12.0,3.0,0.0,1.0,4.0
+2024,1,Cruzeiro,Botafogo-RJ,3,2,15.0,56.0,12.0,4.0,0.0,2.0,6.0,6.0,44.0,11.0,3.0,1.0,0.0,3.0
+2024,1,Vitoria,Palmeiras,0,1,13.0,56.0,12.0,3.0,0.0,2.0,3.0,15.0,44.0,15.0,5.0,0.0,3.0,9.0
+2024,1,Fluminense,Bragantino,2,2,26.0,69.0,8.0,3.0,0.0,,13.0,16.0,31.0,19.0,4.0,0.0,,6.0
+2024,1,Vasco,Gremio,2,1,15.0,47.0,19.0,4.0,0.0,1.0,3.0,9.0,53.0,10.0,1.0,0.0,1.0,5.0
+2024,1,Corinthians,Atletico-MG,0,0,14.0,48.0,16.0,8.0,0.0,0.0,3.0,8.0,52.0,14.0,6.0,1.0,2.0,3.0
+2024,2,Bragantino,Vasco,2,1,17.0,40.0,14.0,2.0,0.0,0.0,4.0,13.0,60.0,15.0,1.0,0.0,3.0,6.0
+2024,2,Fortaleza,Cruzeiro,1,1,14.0,39.0,13.0,2.0,0.0,0.0,7.0,14.0,61.0,10.0,3.0,1.0,2.0,5.0
+2024,2,Juventude,Corinthians,2,0,16.0,45.0,16.0,3.0,1.0,1.0,6.0,17.0,55.0,10.0,1.0,0.0,2.0,7.0
+2024,2,Gremio,Athletico-PR,2,0,14.0,48.0,7.0,1.0,0.0,0.0,9.0,4.0,52.0,13.0,3.0,0.0,1.0,2.0
+2024,2,Atletico-MG,Criciuma,1,1,22.0,68.0,12.0,2.0,0.0,2.0,9.0,5.0,32.0,10.0,4.0,0.0,0.0,2.0
+2024,2,Bahia,Fluminense,2,1,12.0,40.0,15.0,4.0,0.0,3.0,4.0,9.0,60.0,23.0,5.0,0.0,2.0,3.0
+2024,2,Palmeiras,Internacional,0,1,18.0,64.0,17.0,2.0,0.0,4.0,6.0,5.0,36.0,21.0,4.0,0.0,1.0,2.0
+2024,2,Flamengo,Sao Paulo,2,1,12.0,47.0,19.0,1.0,0.0,1.0,9.0,10.0,53.0,19.0,3.0,0.0,2.0,1.0
+2024,2,Botafogo-RJ,Atletico-GO,1,0,13.0,53.0,13.0,3.0,0.0,1.0,8.0,12.0,47.0,11.0,4.0,0.0,2.0,8.0
+2024,2,Cuiaba,Vitoria,0,0,11.0,54.0,19.0,3.0,0.0,1.0,4.0,13.0,46.0,14.0,4.0,0.0,1.0,3.0
+2024,3,Gremio,Cuiaba,1,0,7.0,57.0,10.0,4.0,0.0,,3.0,14.0,43.0,5.0,2.0,0.0,,4.0
+2024,3,Bragantino,Corinthians,1,0,10.0,35.0,21.0,4.0,0.0,0.0,3.0,15.0,65.0,10.0,2.0,0.0,4.0,4.0
+2024,3,Fluminense,Vasco,2,1,11.0,58.0,16.0,4.0,0.0,1.0,2.0,21.0,42.0,17.0,5.0,0.0,4.0,7.0
+2024,3,Athletico-PR,Internacional,1,0,,,,,,,,,,,,,,
+2024,3,Atletico-GO,Sao Paulo,0,3,9.0,35.0,13.0,5.0,2.0,0.0,4.0,19.0,65.0,9.0,0.0,0.0,2.0,3.0
+2024,3,Atletico-MG,Cruzeiro,3,0,9.0,56.0,15.0,2.0,0.0,1.0,4.0,10.0,44.0,17.0,2.0,0.0,2.0,4.0
+2024,3,Vitoria,Bahia,2,2,13.0,42.0,12.0,3.0,0.0,6.0,2.0,20.0,58.0,13.0,3.0,0.0,2.0,7.0
+2024,3,Botafogo-RJ,Juventude,5,1,13.0,56.0,22.0,3.0,0.0,1.0,5.0,12.0,44.0,10.0,4.0,1.0,1.0,4.0
+2024,3,Palmeiras,Flamengo,0,0,12.0,49.0,23.0,5.0,0.0,3.0,6.0,8.0,51.0,14.0,4.0,0.0,0.0,5.0
+2024,3,Criciuma,Fortaleza,1,1,13.0,48.0,11.0,0.0,0.0,2.0,4.0,15.0,52.0,8.0,1.0,0.0,2.0,5.0
+2024,4,Vasco,Criciuma,0,4,21.0,58.0,13.0,1.0,0.0,0.0,5.0,17.0,42.0,7.0,0.0,0.0,2.0,4.0
+2024,4,Cuiaba,Atletico-MG,0,3,4.0,33.0,11.0,4.0,0.0,2.0,3.0,12.0,67.0,17.0,5.0,1.0,1.0,10.0
+2024,4,Bahia,Gremio,1,0,14.0,60.0,10.0,2.0,0.0,1.0,4.0,3.0,40.0,15.0,4.0,2.0,2.0,0.0
+2024,4,Flamengo,Botafogo-RJ,0,2,15.0,60.0,12.0,1.0,0.0,2.0,8.0,9.0,40.0,15.0,4.0,0.0,1.0,3.0
+2024,4,Corinthians,Fluminense,3,0,17.0,31.0,15.0,4.0,0.0,1.0,6.0,13.0,69.0,15.0,2.0,0.0,2.0,8.0
+2024,4,Fortaleza,Bragantino,1,1,22.0,44.0,9.0,1.0,0.0,1.0,12.0,10.0,56.0,6.0,1.0,0.0,2.0,6.0
+2024,4,Juventude,Athletico-PR,1,1,15.0,55.0,12.0,2.0,0.0,1.0,4.0,15.0,45.0,17.0,2.0,0.0,3.0,6.0
+2024,4,Internacional,Atletico-GO,1,1,22.0,72.0,13.0,0.0,0.0,1.0,13.0,4.0,28.0,12.0,4.0,0.0,5.0,0.0
+2024,4,Cruzeiro,Vitoria,3,1,15.0,54.0,12.0,2.0,0.0,,10.0,8.0,46.0,6.0,0.0,0.0,,4.0
+2024,4,Sao Paulo,Palmeiras,0,0,16.0,57.0,10.0,4.0,0.0,2.0,6.0,9.0,43.0,20.0,3.0,0.0,3.0,4.0
+2024,5,Fluminense,Atletico-MG,2,2,11.0,43.0,11.0,5.0,0.0,0.0,4.0,19.0,57.0,18.0,2.0,0.0,3.0,10.0
+2024,5,Bragantino,Flamengo,1,1,18.0,43.0,17.0,2.0,0.0,0.0,8.0,19.0,57.0,10.0,2.0,0.0,1.0,4.0
+2024,5,Cuiaba,Palmeiras,0,2,9.0,45.0,10.0,2.0,0.0,2.0,6.0,15.0,55.0,11.0,3.0,0.0,1.0,6.0
+2024,5,Vitoria,Sao Paulo,1,3,6.0,33.0,10.0,3.0,1.0,0.0,3.0,20.0,67.0,13.0,4.0,0.0,2.0,8.0
+2024,5,Botafogo-RJ,Bahia,1,2,16.0,55.0,10.0,2.0,0.0,6.0,5.0,10.0,45.0,5.0,2.0,0.0,0.0,1.0
+2024,5,Corinthians,Fortaleza,0,0,18.0,65.0,14.0,1.0,0.0,0.0,9.0,12.0,35.0,17.0,7.0,0.0,3.0,5.0
+2024,5,Athletico-PR,Vasco,1,0,26.0,56.0,11.0,1.0,0.0,3.0,6.0,7.0,44.0,9.0,0.0,1.0,3.0,5.0
+2024,5,Juventude,Atletico-GO,1,0,8.0,42.0,13.0,3.0,1.0,1.0,4.0,22.0,58.0,12.0,4.0,0.0,1.0,7.0
+2024,5,Cruzeiro,Internacional,0,0,19.0,69.0,12.0,2.0,0.0,1.0,10.0,1.0,31.0,13.0,7.0,1.0,1.0,3.0
+2024,5,Gremio,Criciuma,1,2,15.0,65.0,8.0,2.0,0.0,0.0,6.0,11.0,35.0,12.0,5.0,0.0,1.0,3.0
+2024,6,Flamengo,Corinthians,2,0,18.0,58.0,12.0,1.0,0.0,1.0,13.0,13.0,42.0,16.0,1.0,0.0,1.0,6.0
+2024,6,Bahia,Bragantino,1,0,8.0,50.0,12.0,2.0,0.0,4.0,6.0,15.0,50.0,15.0,3.0,0.0,3.0,7.0
+2024,6,Vasco,Vitoria,2,1,17.0,57.0,12.0,5.0,0.0,1.0,4.0,13.0,43.0,12.0,2.0,1.0,0.0,4.0
+2024,6,Palmeiras,Athletico-PR,0,2,23.0,63.0,11.0,4.0,0.0,1.0,9.0,11.0,37.0,17.0,6.0,1.0,1.0,6.0
+2024,6,Atletico-GO,Cruzeiro,0,1,17.0,46.0,13.0,1.0,0.0,0.0,5.0,12.0,54.0,10.0,2.0,0.0,2.0,5.0
+2024,6,Fortaleza,Botafogo-RJ,1,1,10.0,43.0,12.0,4.0,0.0,5.0,6.0,11.0,57.0,19.0,6.0,0.0,0.0,5.0
+2024,6,Sao Paulo,Fluminense,2,1,15.0,49.0,15.0,5.0,0.0,4.0,7.0,7.0,51.0,12.0,3.0,1.0,0.0,4.0
+2024,6,Criciuma,Cuiaba,2,5,23.0,62.0,10.0,5.0,1.0,5.0,6.0,13.0,38.0,13.0,6.0,0.0,0.0,2.0
+2024,6,Internacional,Juventude,2,1,21.0,48.0,19.0,2.0,0.0,1.0,8.0,8.0,52.0,17.0,4.0,0.0,0.0,1.0
+2024,6,Atletico-MG,Gremio,2,1,14.0,44.0,15.0,4.0,0.0,0.0,4.0,14.0,56.0,7.0,3.0,0.0,1.0,10.0
+2024,7,Gremio,Bragantino,0,2,9.0,44.0,16.0,4.0,0.0,0.0,6.0,14.0,56.0,19.0,2.0,0.0,1.0,0.0
+2024,7,Vitoria,Atletico-GO,0,2,12.0,33.0,7.0,3.0,2.0,0.0,3.0,12.0,67.0,9.0,2.0,0.0,1.0,4.0
+2024,7,Cuiaba,Internacional,0,1,8.0,36.0,12.0,4.0,0.0,4.0,0.0,9.0,64.0,21.0,4.0,0.0,1.0,2.0
+2024,7,Fluminense,Juventude,1,1,17.0,62.0,13.0,2.0,0.0,1.0,5.0,12.0,38.0,19.0,4.0,1.0,3.0,3.0
+2024,7,Atletico-MG,Bahia,1,1,21.0,64.0,13.0,6.0,0.0,6.0,5.0,9.0,36.0,9.0,4.0,0.0,0.0,4.0
+2024,7,Sao Paulo,Cruzeiro,2,0,11.0,56.0,18.0,2.0,0.0,0.0,4.0,10.0,44.0,11.0,2.0,1.0,1.0,2.0
+2024,7,Criciuma,Palmeiras,1,2,12.0,39.0,17.0,7.0,0.0,0.0,4.0,23.0,61.0,9.0,3.0,0.0,1.0,6.0
+2024,7,Fortaleza,Athletico-PR,1,0,11.0,52.0,12.0,3.0,0.0,0.0,2.0,15.0,48.0,17.0,4.0,0.0,2.0,4.0
+2024,7,Corinthians,Botafogo-RJ,0,1,16.0,53.0,7.0,2.0,0.0,3.0,2.0,9.0,47.0,16.0,4.0,0.0,2.0,5.0
+2024,7,Vasco,Flamengo,1,6,2.0,27.0,18.0,2.0,1.0,1.0,1.0,30.0,73.0,6.0,0.0,0.0,1.0,8.0
+2024,8,Juventude,Vitoria,1,1,12.0,60.0,16.0,3.0,0.0,1.0,5.0,18.0,40.0,8.0,4.0,0.0,1.0,4.0
+2024,8,Atletico-GO,Corinthians,2,2,22.0,73.0,12.0,3.0,0.0,1.0,3.0,7.0,27.0,13.0,5.0,1.0,0.0,4.0
+2024,8,Botafogo-RJ,Fluminense,1,0,19.0,44.0,22.0,3.0,0.0,4.0,14.0,6.0,56.0,13.0,3.0,0.0,0.0,2.0
+2024,8,Bragantino,Atletico-MG,1,2,15.0,55.0,17.0,5.0,1.0,1.0,8.0,10.0,45.0,18.0,6.0,1.0,2.0,5.0
+2024,8,Cruzeiro,Cuiaba,2,1,12.0,51.0,9.0,3.0,0.0,0.0,6.0,16.0,49.0,12.0,2.0,0.0,1.0,4.0
+2024,8,Internacional,Sao Paulo,0,0,7.0,54.0,15.0,5.0,0.0,1.0,5.0,9.0,46.0,18.0,4.0,0.0,3.0,3.0
+2024,8,Athletico-PR,Criciuma,3,1,23.0,57.0,9.0,0.0,0.0,2.0,5.0,12.0,43.0,12.0,1.0,0.0,3.0,3.0
+2024,8,Flamengo,Gremio,2,1,16.0,42.0,9.0,2.0,0.0,,4.0,15.0,58.0,10.0,4.0,0.0,,6.0
+2024,8,Bahia,Fortaleza,1,0,12.0,54.0,14.0,6.0,0.0,0.0,5.0,21.0,46.0,9.0,1.0,0.0,6.0,9.0
+2024,8,Palmeiras,Vasco,2,0,28.0,57.0,10.0,1.0,0.0,1.0,10.0,9.0,43.0,14.0,2.0,0.0,1.0,6.0
+2024,9,Bragantino,Juventude,2,1,6.0,36.0,12.0,4.0,1.0,0.0,1.0,14.0,64.0,12.0,4.0,0.0,5.0,1.0
+2024,9,Gremio,Botafogo-RJ,1,2,15.0,45.0,12.0,3.0,0.0,,7.0,14.0,55.0,11.0,3.0,0.0,,4.0
+2024,9,Athletico-PR,Flamengo,1,1,14.0,48.0,11.0,4.0,1.0,0.0,5.0,9.0,52.0,11.0,3.0,0.0,2.0,9.0
+2024,9,Cuiaba,Fortaleza,5,0,21.0,55.0,9.0,1.0,0.0,1.0,5.0,2.0,45.0,6.0,3.0,2.0,1.0,1.0
+2024,9,Criciuma,Bahia,2,2,17.0,32.0,14.0,4.0,1.0,4.0,6.0,22.0,68.0,13.0,1.0,0.0,1.0,7.0
+2024,9,Vitoria,Internacional,2,1,11.0,39.0,6.0,1.0,0.0,3.0,4.0,15.0,61.0,16.0,5.0,0.0,2.0,2.0
+2024,9,Fluminense,Atletico-GO,1,2,9.0,56.0,10.0,4.0,1.0,1.0,3.0,17.0,44.0,12.0,1.0,0.0,1.0,3.0
+2024,9,Vasco,Cruzeiro,0,0,14.0,50.0,11.0,2.0,0.0,0.0,5.0,8.0,50.0,11.0,4.0,0.0,3.0,5.0
+2024,9,Corinthians,Sao Paulo,2,2,16.0,40.0,15.0,4.0,1.0,1.0,9.0,12.0,60.0,10.0,5.0,0.0,1.0,5.0
+2024,9,Atletico-MG,Palmeiras,0,4,11.0,52.0,16.0,5.0,2.0,1.0,3.0,22.0,48.0,16.0,3.0,0.0,2.0,6.0
+2024,10,Sao Paulo,Cuiaba,0,1,15.0,66.0,5.0,2.0,0.0,3.0,4.0,11.0,34.0,16.0,3.0,0.0,0.0,6.0
+2024,10,Fortaleza,Gremio,1,0,13.0,52.0,15.0,3.0,0.0,1.0,8.0,8.0,48.0,7.0,4.0,1.0,3.0,3.0
+2024,10,Atletico-GO,Criciuma,1,2,12.0,50.0,10.0,1.0,1.0,1.0,5.0,19.0,50.0,11.0,1.0,0.0,4.0,1.0
+2024,10,Juventude,Vasco,2,0,14.0,55.0,13.0,2.0,0.0,1.0,5.0,6.0,45.0,18.0,3.0,1.0,5.0,4.0
+2024,10,Botafogo-RJ,Athletico-PR,1,1,8.0,62.0,13.0,0.0,0.0,1.0,5.0,16.0,38.0,14.0,5.0,0.0,2.0,9.0
+2024,10,Internacional,Corinthians,1,0,11.0,47.0,17.0,1.0,0.0,4.0,3.0,13.0,53.0,13.0,2.0,0.0,1.0,7.0
+2024,10,Cruzeiro,Fluminense,2,0,17.0,35.0,16.0,3.0,0.0,3.0,6.0,9.0,65.0,11.0,2.0,0.0,0.0,5.0
+2024,10,Vitoria,Atletico-MG,4,2,12.0,39.0,15.0,2.0,0.0,0.0,2.0,19.0,61.0,13.0,2.0,0.0,1.0,4.0
+2024,10,Flamengo,Bahia,2,1,14.0,35.0,8.0,1.0,0.0,1.0,6.0,8.0,65.0,10.0,1.0,0.0,3.0,2.0
+2024,10,Palmeiras,Bragantino,2,1,24.0,41.0,10.0,0.0,0.0,5.0,10.0,13.0,59.0,9.0,2.0,0.0,2.0,3.0
+2024,11,Cuiaba,Atletico-GO,0,0,10.0,53.0,9.0,3.0,0.0,0.0,5.0,18.0,47.0,12.0,1.0,0.0,1.0,4.0
+2024,11,Criciuma,Botafogo-RJ,2,1,16.0,38.0,16.0,4.0,0.0,2.0,4.0,11.0,62.0,14.0,3.0,0.0,1.0,7.0
+2024,11,Gremio,Internacional,0,1,10.0,58.0,12.0,3.0,0.0,1.0,5.0,16.0,42.0,11.0,2.0,0.0,0.0,4.0
+2024,11,Bragantino,Vitoria,2,1,16.0,64.0,10.0,3.0,0.0,2.0,6.0,10.0,36.0,11.0,2.0,0.0,4.0,7.0
+2024,11,Athletico-PR,Corinthians,1,1,20.0,54.0,19.0,2.0,0.0,1.0,11.0,15.0,46.0,12.0,1.0,0.0,1.0,2.0
+2024,11,Atletico-MG,Fortaleza,1,1,21.0,67.0,15.0,3.0,0.0,1.0,3.0,13.0,33.0,17.0,2.0,0.0,0.0,4.0
+2024,11,Bahia,Cruzeiro,4,1,14.0,64.0,6.0,0.0,0.0,4.0,3.0,7.0,36.0,13.0,3.0,1.0,4.0,1.0
+2024,11,Fluminense,Flamengo,0,1,2.0,54.0,16.0,4.0,1.0,4.0,2.0,14.0,46.0,13.0,3.0,0.0,0.0,6.0
+2024,11,Vasco,Sao Paulo,4,1,14.0,41.0,13.0,3.0,0.0,0.0,2.0,10.0,59.0,14.0,1.0,0.0,1.0,8.0
+2024,11,Palmeiras,Juventude,3,1,28.0,57.0,14.0,2.0,0.0,3.0,10.0,16.0,43.0,7.0,3.0,0.0,0.0,4.0
+2024,12,Cruzeiro,Athletico-PR,2,0,22.0,49.0,8.0,2.0,0.0,1.0,7.0,14.0,51.0,6.0,2.0,0.0,0.0,12.0
+2024,12,Atletico-GO,Gremio,1,1,16.0,49.0,13.0,7.0,0.0,2.0,5.0,11.0,51.0,11.0,4.0,0.0,0.0,8.0
+2024,12,Juventude,Flamengo,2,1,15.0,53.0,9.0,2.0,0.0,4.0,7.0,9.0,47.0,10.0,1.0,0.0,2.0,8.0
+2024,12,Botafogo-RJ,Bragantino,2,1,12.0,49.0,13.0,2.0,0.0,1.0,7.0,13.0,51.0,12.0,3.0,0.0,1.0,4.0
+2024,12,Corinthians,Cuiaba,1,1,24.0,66.0,10.0,3.0,0.0,2.0,13.0,13.0,34.0,13.0,4.0,0.0,1.0,1.0
+2024,12,Internacional,Atletico-MG,1,2,13.0,46.0,17.0,4.0,0.0,3.0,5.0,15.0,54.0,10.0,4.0,0.0,0.0,9.0
+2024,12,Bahia,Vasco,2,1,17.0,63.0,14.0,0.0,0.0,4.0,7.0,9.0,37.0,15.0,5.0,1.0,1.0,0.0
+2024,12,Fluminense,Vitoria,0,1,12.0,64.0,14.0,3.0,0.0,2.0,6.0,9.0,36.0,12.0,1.0,0.0,0.0,2.0
+2024,12,Sao Paulo,Criciuma,2,1,13.0,62.0,10.0,2.0,0.0,1.0,2.0,10.0,38.0,22.0,4.0,0.0,0.0,2.0
+2024,12,Fortaleza,Palmeiras,3,0,12.0,32.0,17.0,2.0,0.0,0.0,3.0,17.0,68.0,11.0,2.0,0.0,2.0,8.0
+2024,13,Cuiaba,Bragantino,1,1,5.0,34.0,13.0,4.0,1.0,2.0,3.0,14.0,66.0,16.0,2.0,0.0,2.0,11.0
+2024,13,Vasco,Botafogo-RJ,1,1,10.0,54.0,13.0,4.0,0.0,,0.0,13.0,46.0,23.0,5.0,0.0,,5.0
+2024,13,Sao Paulo,Bahia,3,1,10.0,41.0,15.0,4.0,0.0,2.0,4.0,15.0,59.0,9.0,1.0,0.0,0.0,4.0
+2024,13,Fortaleza,Juventude,2,1,19.0,38.0,22.0,2.0,0.0,,7.0,12.0,62.0,16.0,0.0,0.0,,5.0
+2024,13,Criciuma,Internacional,1,1,17.0,46.0,10.0,2.0,0.0,2.0,5.0,12.0,54.0,14.0,3.0,0.0,1.0,5.0
+2024,13,Gremio,Fluminense,1,0,16.0,47.0,13.0,2.0,0.0,0.0,6.0,8.0,53.0,14.0,3.0,1.0,1.0,1.0
+2024,13,Atletico-MG,Atletico-GO,1,1,15.0,68.0,10.0,0.0,0.0,0.0,5.0,12.0,32.0,11.0,1.0,0.0,2.0,8.0
+2024,13,Vitoria,Athletico-PR,0,1,16.0,59.0,12.0,3.0,0.0,1.0,7.0,7.0,41.0,16.0,2.0,0.0,1.0,6.0
+2024,13,Flamengo,Cruzeiro,2,1,7.0,46.0,5.0,1.0,0.0,0.0,2.0,14.0,54.0,17.0,3.0,0.0,2.0,5.0
+2024,13,Palmeiras,Corinthians,2,0,20.0,49.0,18.0,3.0,1.0,2.0,7.0,13.0,51.0,10.0,4.0,0.0,0.0,3.0
+2024,14,Cuiaba,Botafogo-RJ,1,2,11.0,51.0,8.0,4.0,0.0,2.0,7.0,6.0,49.0,15.0,1.0,0.0,7.0,5.0
+2024,14,Criciuma,Cruzeiro,1,0,13.0,35.0,11.0,4.0,1.0,2.0,7.0,17.0,65.0,7.0,2.0,0.0,1.0,10.0
+2024,14,Vasco,Fortaleza,2,0,19.0,59.0,21.0,4.0,0.0,2.0,7.0,10.0,41.0,12.0,3.0,1.0,1.0,3.0
+2024,14,Bragantino,Atletico-GO,3,1,13.0,52.0,15.0,2.0,0.0,1.0,3.0,13.0,48.0,9.0,3.0,0.0,3.0,8.0
+2024,14,Athletico-PR,Sao Paulo,1,2,12.0,45.0,19.0,1.0,1.0,1.0,6.0,13.0,55.0,8.0,3.0,0.0,2.0,2.0
+2024,14,Gremio,Palmeiras,2,2,14.0,40.0,9.0,2.0,0.0,,5.0,21.0,60.0,13.0,3.0,0.0,,10.0
+2024,14,Atletico-MG,Flamengo,2,4,11.0,52.0,12.0,4.0,1.0,1.0,4.0,14.0,48.0,11.0,2.0,0.0,2.0,4.0
+2024,14,Bahia,Juventude,2,0,22.0,57.0,15.0,0.0,0.0,1.0,6.0,10.0,43.0,9.0,4.0,0.0,1.0,7.0
+2024,14,Fluminense,Internacional,1,1,8.0,55.0,17.0,6.0,0.0,1.0,3.0,12.0,45.0,17.0,5.0,0.0,4.0,4.0
+2024,14,Corinthians,Vitoria,3,2,14.0,44.0,15.0,4.0,0.0,0.0,9.0,18.0,56.0,10.0,3.0,0.0,2.0,9.0
+2024,15,Sao Paulo,Bragantino,2,0,14.0,60.0,10.0,2.0,0.0,2.0,6.0,10.0,40.0,9.0,2.0,0.0,1.0,3.0
+2024,15,Flamengo,Cuiaba,1,1,20.0,66.0,14.0,1.0,0.0,3.0,7.0,7.0,34.0,12.0,3.0,0.0,3.0,0.0
+2024,15,Fortaleza,Fluminense,1,0,19.0,42.0,13.0,1.0,0.0,1.0,12.0,11.0,58.0,14.0,2.0,0.0,0.0,3.0
+2024,15,Atletico-GO,Athletico-PR,1,2,12.0,43.0,11.0,1.0,1.0,,4.0,17.0,57.0,11.0,3.0,0.0,,11.0
+2024,15,Juventude,Gremio,3,0,14.0,49.0,14.0,1.0,0.0,0.0,3.0,13.0,51.0,10.0,3.0,0.0,2.0,8.0
+2024,15,Internacional,Vasco,1,2,14.0,65.0,16.0,2.0,0.0,2.0,4.0,8.0,35.0,12.0,2.0,0.0,0.0,4.0
+2024,15,Cruzeiro,Corinthians,3,0,12.0,47.0,22.0,2.0,0.0,3.0,8.0,15.0,53.0,12.0,1.0,0.0,3.0,8.0
+2024,15,Vitoria,Criciuma,2,1,9.0,45.0,12.0,1.0,0.0,1.0,6.0,13.0,55.0,18.0,2.0,0.0,2.0,3.0
+2024,15,Botafogo-RJ,Atletico-MG,3,0,19.0,57.0,19.0,2.0,0.0,,3.0,6.0,43.0,12.0,1.0,1.0,,2.0
+2024,15,Palmeiras,Bahia,2,0,12.0,44.0,15.0,1.0,0.0,5.0,4.0,13.0,56.0,10.0,1.0,0.0,3.0,3.0
+2024,16,Athletico-PR,Bahia,1,3,22.0,52.0,13.0,2.0,0.0,3.0,9.0,7.0,48.0,13.0,4.0,0.0,2.0,2.0
+2024,16,Gremio,Cruzeiro,0,2,8.0,45.0,9.0,1.0,1.0,1.0,1.0,14.0,55.0,10.0,1.0,0.0,1.0,5.0
+2024,16,Vasco,Corinthians,2,0,14.0,50.0,15.0,3.0,0.0,3.0,7.0,11.0,50.0,10.0,5.0,0.0,1.0,5.0
+2024,16,Criciuma,Fluminense,1,1,13.0,40.0,15.0,2.0,0.0,2.0,2.0,18.0,60.0,7.0,1.0,0.0,1.0,5.0
+2024,16,Flamengo,Fortaleza,1,2,21.0,70.0,9.0,1.0,0.0,2.0,9.0,7.0,30.0,11.0,1.0,0.0,4.0,4.0
+2024,16,Palmeiras,Atletico-GO,3,1,23.0,64.0,9.0,2.0,0.0,0.0,9.0,11.0,36.0,19.0,2.0,0.0,1.0,2.0
+2024,16,Atletico-MG,Sao Paulo,2,1,14.0,62.0,9.0,2.0,0.0,,2.0,11.0,38.0,13.0,1.0,1.0,,6.0
+2024,16,Vitoria,Botafogo-RJ,0,1,11.0,46.0,16.0,2.0,0.0,2.0,4.0,15.0,54.0,24.0,3.0,0.0,2.0,5.0
+2024,16,Cuiaba,Juventude,0,0,12.0,52.0,17.0,3.0,0.0,0.0,3.0,9.0,48.0,11.0,1.0,0.0,2.0,3.0
+2024,16,Bragantino,Internacional,2,2,11.0,45.0,13.0,3.0,0.0,1.0,1.0,24.0,55.0,13.0,2.0,0.0,2.0,9.0
+2024,17,Cruzeiro,Bragantino,2,1,10.0,53.0,11.0,2.0,0.0,5.0,1.0,15.0,47.0,14.0,2.0,0.0,2.0,8.0
+2024,17,Bahia,Cuiaba,1,2,14.0,64.0,4.0,2.0,0.0,1.0,8.0,14.0,36.0,8.0,3.0,0.0,1.0,4.0
+2024,17,Juventude,Atletico-MG,1,1,8.0,27.0,8.0,2.0,0.0,1.0,1.0,20.0,73.0,12.0,1.0,0.0,3.0,8.0
+2024,17,Atletico-GO,Vasco,0,1,19.0,52.0,13.0,2.0,0.0,0.0,4.0,14.0,48.0,11.0,3.0,0.0,3.0,6.0
+2024,17,Corinthians,Criciuma,2,1,14.0,54.0,10.0,1.0,0.0,,5.0,16.0,46.0,17.0,0.0,0.0,,5.0
+2024,17,Sao Paulo,Gremio,1,0,14.0,55.0,16.0,6.0,1.0,,8.0,19.0,45.0,8.0,3.0,0.0,,9.0
+2024,17,Botafogo-RJ,Palmeiras,1,0,16.0,43.0,20.0,2.0,0.0,2.0,5.0,18.0,57.0,10.0,0.0,0.0,1.0,4.0
+2024,17,Fortaleza,Vitoria,3,1,12.0,48.0,19.0,4.0,0.0,1.0,1.0,11.0,52.0,19.0,3.0,0.0,0.0,6.0
+2024,17,Fluminense,Athletico-PR,1,0,14.0,76.0,9.0,3.0,0.0,1.0,5.0,6.0,24.0,15.0,4.0,0.0,1.0,3.0
+2024,17,Internacional,Flamengo,1,1,18.0,47.0,14.0,1.0,0.0,1.0,5.0,12.0,53.0,10.0,4.0,0.0,5.0,5.0
+2024,18,Flamengo,Criciuma,2,1,15.0,63.0,12.0,4.0,0.0,0.0,7.0,16.0,37.0,21.0,9.0,1.0,1.0,4.0
+2024,18,Botafogo-RJ,Internacional,1,0,10.0,48.0,16.0,4.0,0.0,2.0,2.0,10.0,52.0,14.0,2.0,0.0,3.0,1.0
+2024,18,Bragantino,Athletico-PR,1,0,12.0,35.0,6.0,2.0,1.0,0.0,2.0,19.0,65.0,14.0,7.0,0.0,2.0,11.0
+2024,18,Fortaleza,Atletico-GO,3,1,12.0,60.0,12.0,5.0,1.0,2.0,5.0,10.0,40.0,12.0,3.0,1.0,1.0,6.0
+2024,18,Cuiaba,Fluminense,0,1,16.0,47.0,19.0,1.0,0.0,1.0,6.0,10.0,53.0,6.0,2.0,1.0,1.0,4.0
+2024,18,Juventude,Sao Paulo,0,0,10.0,37.0,13.0,4.0,0.0,2.0,1.0,11.0,63.0,17.0,2.0,0.0,1.0,4.0
+2024,18,Gremio,Vitoria,2,0,13.0,59.0,11.0,1.0,0.0,0.0,7.0,5.0,41.0,20.0,7.0,0.0,2.0,4.0
+2024,18,Atletico-MG,Vasco,2,0,15.0,54.0,13.0,1.0,0.0,1.0,6.0,8.0,46.0,6.0,1.0,0.0,0.0,1.0
+2024,18,Bahia,Corinthians,0,1,17.0,65.0,12.0,4.0,0.0,1.0,6.0,7.0,35.0,18.0,4.0,0.0,4.0,3.0
+2024,18,Palmeiras,Cruzeiro,2,0,15.0,43.0,16.0,4.0,0.0,0.0,6.0,8.0,57.0,16.0,4.0,0.0,3.0,4.0
+2024,19,Cruzeiro,Juventude,2,0,12.0,55.0,14.0,3.0,0.0,0.0,6.0,7.0,45.0,14.0,5.0,1.0,2.0,5.0
+2024,19,Vitoria,Flamengo,1,2,10.0,43.0,9.0,1.0,0.0,0.0,4.0,8.0,57.0,15.0,1.0,0.0,2.0,8.0
+2024,19,Sao Paulo,Botafogo-RJ,2,2,15.0,69.0,17.0,4.0,0.0,,7.0,12.0,31.0,22.0,3.0,0.0,,1.0
+2024,19,Fluminense,Palmeiras,1,0,14.0,50.0,14.0,2.0,0.0,1.0,4.0,7.0,50.0,19.0,3.0,0.0,1.0,2.0
+2024,19,Corinthians,Gremio,2,2,14.0,64.0,21.0,1.0,0.0,1.0,4.0,18.0,36.0,17.0,2.0,0.0,2.0,5.0
+2024,19,Atletico-GO,Bahia,1,1,15.0,29.0,18.0,5.0,3.0,4.0,8.0,7.0,71.0,12.0,4.0,0.0,3.0,4.0
+2024,19,Criciuma,Bragantino,1,0,13.0,49.0,17.0,3.0,0.0,0.0,6.0,15.0,51.0,15.0,5.0,0.0,1.0,8.0
+2024,19,Internacional,Fortaleza,2,1,16.0,61.0,19.0,2.0,0.0,4.0,8.0,12.0,39.0,9.0,6.0,1.0,2.0,3.0
+2024,19,Vasco,Cuiaba,1,0,13.0,49.0,16.0,2.0,0.0,0.0,3.0,13.0,51.0,14.0,1.0,0.0,1.0,2.0
+2024,19,Athletico-PR,Atletico-MG,1,0,17.0,30.0,11.0,2.0,0.0,1.0,4.0,13.0,70.0,10.0,2.0,0.0,1.0,3.0
+2024,20,Juventude,Criciuma,1,2,12.0,58.0,13.0,1.0,0.0,1.0,5.0,14.0,42.0,18.0,2.0,0.0,0.0,7.0
+2024,20,Bahia,Internacional,1,1,9.0,51.0,12.0,1.0,0.0,3.0,4.0,12.0,49.0,18.0,3.0,0.0,4.0,2.0
+2024,20,Palmeiras,Vitoria,0,2,21.0,71.0,14.0,2.0,0.0,1.0,13.0,10.0,29.0,9.0,6.0,1.0,1.0,2.0
+2024,20,Bragantino,Fluminense,0,1,13.0,59.0,12.0,1.0,0.0,0.0,5.0,7.0,41.0,13.0,2.0,0.0,1.0,6.0
+2024,20,Fortaleza,Sao Paulo,1,0,11.0,37.0,15.0,3.0,1.0,2.0,3.0,12.0,63.0,16.0,4.0,0.0,3.0,10.0
+2024,20,Cuiaba,Athletico-PR,1,2,21.0,50.0,8.0,0.0,0.0,4.0,12.0,11.0,50.0,12.0,2.0,0.0,0.0,2.0
+2024,20,Gremio,Vasco,1,0,20.0,53.0,13.0,3.0,0.0,2.0,8.0,13.0,47.0,13.0,4.0,0.0,3.0,3.0
+2024,20,Atletico-MG,Corinthians,2,1,10.0,68.0,17.0,3.0,1.0,3.0,4.0,11.0,32.0,16.0,3.0,0.0,1.0,4.0
+2024,20,Flamengo,Atletico-GO,2,0,12.0,53.0,9.0,3.0,0.0,2.0,6.0,12.0,47.0,12.0,2.0,0.0,0.0,3.0
+2024,20,Botafogo-RJ,Cruzeiro,0,3,19.0,59.0,14.0,2.0,0.0,2.0,8.0,12.0,41.0,15.0,4.0,0.0,1.0,1.0
+2024,21,Atletico-GO,Botafogo-RJ,1,4,9.0,48.0,17.0,3.0,1.0,1.0,3.0,13.0,52.0,14.0,3.0,1.0,1.0,7.0
+2024,21,Criciuma,Atletico-MG,2,1,13.0,27.0,14.0,1.0,0.0,2.0,5.0,19.0,73.0,7.0,2.0,0.0,3.0,1.0
+2024,21,Vitoria,Cuiaba,1,0,17.0,47.0,16.0,3.0,0.0,1.0,4.0,9.0,53.0,17.0,3.0,0.0,1.0,5.0
+2024,21,Vasco,Bragantino,2,2,11.0,64.0,8.0,4.0,0.0,1.0,4.0,7.0,36.0,18.0,1.0,0.0,1.0,3.0
+2024,21,Sao Paulo,Flamengo,1,0,15.0,59.0,11.0,1.0,0.0,3.0,8.0,8.0,41.0,13.0,3.0,0.0,0.0,3.0
+2024,21,Athletico-PR,Gremio,0,2,18.0,75.0,12.0,2.0,0.0,1.0,9.0,9.0,25.0,12.0,0.0,0.0,3.0,0.0
+2024,21,Internacional,Palmeiras,1,1,16.0,41.0,19.0,2.0,0.0,1.0,4.0,17.0,59.0,6.0,0.0,0.0,5.0,11.0
+2024,21,Fluminense,Bahia,1,0,12.0,49.0,12.0,3.0,0.0,2.0,3.0,11.0,51.0,10.0,2.0,0.0,0.0,3.0
+2024,21,Corinthians,Juventude,1,1,34.0,64.0,16.0,2.0,0.0,0.0,11.0,6.0,36.0,15.0,7.0,3.0,1.0,3.0
+2024,21,Cruzeiro,Fortaleza,1,2,15.0,68.0,18.0,4.0,0.0,1.0,5.0,11.0,32.0,17.0,4.0,0.0,2.0,1.0
+2024,22,Fortaleza,Criciuma,1,0,16.0,50.0,16.0,2.0,0.0,2.0,4.0,12.0,50.0,13.0,4.0,0.0,1.0,6.0
+2024,22,Cuiaba,Gremio,1,3,15.0,61.0,15.0,1.0,0.0,3.0,5.0,10.0,39.0,7.0,2.0,0.0,1.0,5.0
+2024,22,Sao Paulo,Atletico-GO,1,0,12.0,45.0,15.0,1.0,0.0,1.0,3.0,13.0,55.0,8.0,2.0,0.0,1.0,2.0
+2024,22,Juventude,Botafogo-RJ,3,2,16.0,37.0,10.0,3.0,0.0,1.0,6.0,24.0,63.0,14.0,5.0,0.0,0.0,12.0
+2024,22,Internacional,Athletico-PR,2,2,23.0,54.0,18.0,1.0,0.0,0.0,9.0,12.0,46.0,13.0,2.0,0.0,2.0,0.0
+2024,22,Cruzeiro,Atletico-MG,0,0,6.0,35.0,19.0,3.0,0.0,2.0,4.0,12.0,65.0,12.0,1.0,0.0,2.0,4.0
+2024,22,Bahia,Vitoria,2,0,7.0,57.0,10.0,3.0,0.0,2.0,3.0,14.0,43.0,12.0,4.0,0.0,0.0,7.0
+2024,22,Flamengo,Palmeiras,1,1,11.0,52.0,15.0,1.0,0.0,1.0,4.0,9.0,48.0,21.0,4.0,1.0,2.0,2.0
+2024,22,Vasco,Fluminense,2,0,8.0,43.0,23.0,3.0,0.0,2.0,6.0,12.0,57.0,12.0,3.0,0.0,1.0,3.0
+2024,22,Corinthians,Bragantino,1,1,19.0,63.0,11.0,4.0,0.0,3.0,6.0,11.0,37.0,18.0,6.0,0.0,1.0,6.0
+2024,23,Bragantino,Fortaleza,1,2,13.0,61.0,19.0,4.0,0.0,3.0,9.0,14.0,39.0,13.0,4.0,0.0,1.0,2.0
+2024,23,Gremio,Bahia,0,2,13.0,40.0,10.0,3.0,0.0,1.0,1.0,12.0,60.0,10.0,1.0,0.0,1.0,5.0
+2024,23,Atletico-MG,Cuiaba,1,1,13.0,60.0,13.0,3.0,0.0,3.0,8.0,11.0,40.0,14.0,6.0,0.0,0.0,6.0
+2024,23,Athletico-PR,Juventude,1,2,23.0,60.0,17.0,4.0,0.0,1.0,10.0,8.0,40.0,10.0,2.0,0.0,1.0,4.0
+2024,23,Atletico-GO,Internacional,1,0,13.0,42.0,11.0,3.0,0.0,1.0,4.0,19.0,58.0,6.0,0.0,0.0,0.0,7.0
+2024,23,Criciuma,Vasco,2,2,19.0,51.0,15.0,3.0,0.0,4.0,9.0,13.0,49.0,7.0,2.0,0.0,1.0,10.0
+2024,23,Fluminense,Corinthians,0,0,16.0,56.0,10.0,2.0,0.0,0.0,6.0,8.0,44.0,17.0,2.0,0.0,3.0,2.0
+2024,23,Botafogo-RJ,Flamengo,4,1,19.0,54.0,17.0,4.0,0.0,3.0,5.0,10.0,46.0,7.0,2.0,0.0,0.0,2.0
+2024,23,Palmeiras,Sao Paulo,2,1,24.0,53.0,17.0,4.0,1.0,2.0,6.0,8.0,47.0,12.0,3.0,2.0,1.0,1.0
+2024,23,Vitoria,Cruzeiro,2,2,14.0,30.0,10.0,1.0,1.0,,4.0,25.0,70.0,13.0,3.0,0.0,,7.0
+2024,24,Atletico-GO,Juventude,2,1,19.0,40.0,17.0,5.0,1.0,0.0,4.0,13.0,60.0,10.0,6.0,1.0,2.0,5.0
+2024,24,Palmeiras,Cuiaba,5,0,14.0,58.0,16.0,1.0,0.0,1.0,7.0,10.0,42.0,6.0,1.0,0.0,2.0,1.0
+2024,24,Sao Paulo,Vitoria,2,1,12.0,58.0,7.0,0.0,0.0,1.0,4.0,10.0,42.0,8.0,2.0,0.0,0.0,3.0
+2024,24,Fortaleza,Corinthians,1,0,8.0,45.0,14.0,3.0,0.0,2.0,3.0,12.0,55.0,16.0,3.0,0.0,2.0,9.0
+2024,24,Criciuma,Gremio,0,1,19.0,46.0,15.0,2.0,0.0,3.0,6.0,14.0,54.0,8.0,1.0,0.0,4.0,9.0
+2024,24,Internacional,Cruzeiro,1,0,19.0,44.0,12.0,3.0,0.0,,12.0,5.0,56.0,9.0,2.0,0.0,,3.0
+2024,24,Atletico-MG,Fluminense,0,2,19.0,61.0,19.0,5.0,0.0,1.0,5.0,8.0,39.0,7.0,3.0,0.0,0.0,2.0
+2024,24,Bahia,Botafogo-RJ,0,0,17.0,53.0,19.0,4.0,0.0,3.0,4.0,14.0,47.0,21.0,4.0,0.0,2.0,7.0
+2024,24,Flamengo,Bragantino,2,1,13.0,56.0,13.0,1.0,0.0,1.0,6.0,12.0,44.0,12.0,1.0,0.0,1.0,10.0
+2024,24,Vasco,Athletico-PR,2,1,7.0,46.0,10.0,1.0,0.0,4.0,4.0,9.0,54.0,11.0,2.0,1.0,1.0,5.0
+2024,25,Cuiaba,Criciuma,2,1,22.0,45.0,16.0,4.0,0.0,0.0,5.0,12.0,55.0,9.0,0.0,0.0,3.0,5.0
+2024,25,Bragantino,Bahia,2,1,15.0,30.0,8.0,2.0,0.0,3.0,5.0,16.0,70.0,13.0,3.0,0.0,1.0,10.0
+2024,25,Athletico-PR,Palmeiras,0,2,15.0,47.0,10.0,2.0,0.0,0.0,4.0,19.0,53.0,9.0,1.0,0.0,2.0,4.0
+2024,25,Juventude,Internacional,1,3,14.0,37.0,13.0,1.0,1.0,0.0,6.0,18.0,63.0,17.0,2.0,0.0,1.0,4.0
+2024,25,Gremio,Atletico-MG,2,3,11.0,27.0,11.0,2.0,1.0,0.0,5.0,27.0,73.0,17.0,3.0,0.0,3.0,9.0
+2024,25,Cruzeiro,Atletico-GO,3,1,11.0,50.0,13.0,2.0,0.0,0.0,8.0,17.0,50.0,7.0,5.0,0.0,3.0,3.0
+2024,25,Vitoria,Vasco,0,1,21.0,47.0,7.0,3.0,0.0,1.0,10.0,9.0,53.0,7.0,3.0,0.0,2.0,3.0
+2024,25,Fluminense,Sao Paulo,2,0,10.0,44.0,13.0,4.0,0.0,,5.0,14.0,56.0,16.0,4.0,0.0,,4.0
+2024,25,Botafogo-RJ,Fortaleza,2,0,22.0,64.0,13.0,3.0,0.0,2.0,9.0,10.0,36.0,8.0,4.0,0.0,0.0,6.0
+2024,25,Corinthians,Flamengo,2,1,13.0,43.0,18.0,5.0,2.0,3.0,5.0,10.0,57.0,18.0,4.0,1.0,0.0,2.0
+2024,26,Athletico-PR,Fortaleza,1,1,30.0,55.0,12.0,2.0,0.0,3.0,13.0,10.0,45.0,10.0,2.0,0.0,0.0,4.0
+2024,26,Atletico-GO,Vitoria,0,2,13.0,64.0,14.0,3.0,0.0,,9.0,7.0,36.0,14.0,6.0,0.0,,5.0
+2024,26,Bragantino,Gremio,2,2,23.0,47.0,12.0,5.0,0.0,2.0,6.0,8.0,53.0,7.0,1.0,0.0,1.0,7.0
+2024,26,Juventude,Fluminense,2,1,12.0,53.0,8.0,5.0,0.0,2.0,8.0,8.0,47.0,9.0,4.0,0.0,1.0,5.0
+2024,26,Cruzeiro,Sao Paulo,0,1,14.0,61.0,11.0,4.0,0.0,1.0,7.0,14.0,39.0,10.0,3.0,0.0,1.0,7.0
+2024,26,Bahia,Atletico-MG,3,0,16.0,55.0,17.0,1.0,0.0,1.0,6.0,5.0,45.0,16.0,3.0,0.0,3.0,1.0
+2024,26,Flamengo,Vasco,1,1,17.0,61.0,10.0,0.0,0.0,3.0,5.0,9.0,39.0,10.0,1.0,0.0,1.0,6.0
+2024,26,Botafogo-RJ,Corinthians,2,1,21.0,57.0,12.0,1.0,0.0,0.0,6.0,12.0,43.0,7.0,3.0,1.0,1.0,3.0
+2024,26,Palmeiras,Criciuma,5,0,14.0,53.0,12.0,0.0,1.0,3.0,4.0,14.0,47.0,11.0,3.0,0.0,2.0,6.0
+2024,26,Internacional,Cuiaba,3,0,15.0,67.0,8.0,1.0,0.0,3.0,2.0,2.0,33.0,10.0,2.0,0.0,2.0,3.0
+2024,27,Vitoria,Juventude,1,0,13.0,36.0,12.0,3.0,0.0,3.0,4.0,11.0,64.0,15.0,4.0,0.0,0.0,5.0
+2024,27,Fluminense,Botafogo-RJ,0,1,13.0,50.0,13.0,1.0,0.0,0.0,5.0,9.0,50.0,17.0,1.0,0.0,3.0,4.0
+2024,27,Corinthians,Atletico-GO,3,0,17.0,61.0,7.0,3.0,0.0,3.0,6.0,14.0,39.0,17.0,4.0,0.0,1.0,1.0
+2024,27,Sao Paulo,Internacional,1,3,7.0,61.0,18.0,5.0,0.0,6.0,2.0,14.0,39.0,16.0,1.0,0.0,2.0,4.0
+2024,27,Fortaleza,Bahia,4,1,11.0,37.0,13.0,2.0,1.0,3.0,2.0,9.0,63.0,9.0,1.0,0.0,4.0,1.0
+2024,27,Cuiaba,Cruzeiro,0,0,9.0,48.0,10.0,0.0,0.0,2.0,4.0,13.0,52.0,10.0,1.0,1.0,0.0,5.0
+2024,27,Criciuma,Athletico-PR,0,0,25.0,62.0,11.0,2.0,0.0,,12.0,10.0,38.0,12.0,2.0,0.0,,1.0
+2024,27,Gremio,Flamengo,3,2,12.0,44.0,6.0,1.0,0.0,1.0,4.0,20.0,56.0,13.0,0.0,1.0,1.0,6.0
+2024,27,Atletico-MG,Bragantino,3,0,13.0,50.0,14.0,2.0,0.0,2.0,4.0,8.0,50.0,9.0,3.0,0.0,1.0,2.0
+2024,27,Vasco,Palmeiras,0,1,10.0,55.0,8.0,1.0,0.0,0.0,5.0,14.0,45.0,14.0,3.0,0.0,2.0,5.0
+2024,28,Palmeiras,Atletico-MG,2,1,15.0,43.0,15.0,2.0,0.0,2.0,7.0,6.0,57.0,10.0,2.0,0.0,1.0,3.0
+2024,28,Sao Paulo,Corinthians,3,1,19.0,53.0,18.0,6.0,0.0,2.0,7.0,11.0,47.0,17.0,6.0,2.0,2.0,2.0
+2024,28,Fortaleza,Cuiaba,1,0,15.0,54.0,18.0,2.0,0.0,2.0,7.0,2.0,46.0,9.0,4.0,0.0,7.0,3.0
+2024,28,Atletico-GO,Fluminense,1,0,16.0,40.0,15.0,1.0,0.0,2.0,4.0,13.0,60.0,14.0,2.0,1.0,0.0,3.0
+2024,28,Juventude,Bragantino,1,1,12.0,52.0,9.0,1.0,0.0,1.0,4.0,15.0,48.0,19.0,6.0,0.0,0.0,5.0
+2024,28,Internacional,Vitoria,3,1,10.0,54.0,26.0,3.0,0.0,0.0,2.0,7.0,46.0,8.0,1.0,0.0,4.0,6.0
+2024,28,Cruzeiro,Vasco,1,1,15.0,56.0,7.0,0.0,0.0,1.0,11.0,13.0,44.0,6.0,3.0,1.0,0.0,4.0
+2024,28,Bahia,Criciuma,1,0,21.0,54.0,10.0,1.0,0.0,0.0,9.0,2.0,46.0,8.0,2.0,0.0,5.0,1.0
+2024,28,Flamengo,Athletico-PR,1,0,17.0,70.0,12.0,2.0,0.0,2.0,6.0,7.0,30.0,13.0,2.0,0.0,3.0,1.0
+2024,28,Botafogo-RJ,Gremio,0,0,15.0,63.0,10.0,4.0,0.0,2.0,5.0,11.0,37.0,14.0,3.0,1.0,0.0,3.0
+2024,29,Criciuma,Atletico-GO,2,0,17.0,47.0,16.0,1.0,0.0,1.0,7.0,14.0,53.0,8.0,4.0,0.0,1.0,6.0
+2024,29,Fluminense,Cruzeiro,1,0,14.0,47.0,19.0,8.0,0.0,1.0,2.0,13.0,53.0,16.0,3.0,0.0,1.0,2.0
+2024,29,Bragantino,Palmeiras,0,0,17.0,41.0,7.0,4.0,1.0,3.0,1.0,14.0,59.0,14.0,3.0,1.0,0.0,3.0
+2024,29,Athletico-PR,Botafogo-RJ,0,1,26.0,53.0,8.0,2.0,0.0,0.0,8.0,11.0,47.0,20.0,4.0,0.0,2.0,3.0
+2024,29,Cuiaba,Sao Paulo,2,0,7.0,22.0,12.0,2.0,0.0,1.0,3.0,12.0,78.0,8.0,2.0,0.0,1.0,7.0
+2024,29,Gremio,Fortaleza,3,1,16.0,38.0,11.0,2.0,1.0,2.0,10.0,7.0,62.0,9.0,4.0,1.0,1.0,2.0
+2024,29,Atletico-MG,Vitoria,2,2,14.0,56.0,13.0,1.0,1.0,1.0,2.0,9.0,44.0,14.0,0.0,0.0,3.0,5.0
+2024,29,Bahia,Flamengo,0,2,9.0,47.0,20.0,5.0,1.0,3.0,3.0,14.0,53.0,11.0,4.0,0.0,4.0,7.0
+2024,29,Corinthians,Internacional,2,2,15.0,54.0,11.0,6.0,0.0,3.0,9.0,9.0,46.0,14.0,4.0,0.0,0.0,9.0
+2024,29,Vasco,Juventude,1,1,16.0,54.0,14.0,1.0,1.0,3.0,3.0,17.0,46.0,13.0,3.0,0.0,1.0,6.0
+2024,30,Sao Paulo,Vasco,3,0,14.0,48.0,8.0,1.0,0.0,1.0,3.0,9.0,52.0,6.0,0.0,0.0,1.0,5.0
+2024,30,Fortaleza,Atletico-MG,1,1,14.0,46.0,9.0,2.0,2.0,0.0,7.0,18.0,54.0,10.0,3.0,0.0,3.0,3.0
+2024,30,Flamengo,Fluminense,0,2,20.0,60.0,15.0,1.0,0.0,3.0,5.0,12.0,40.0,15.0,3.0,0.0,1.0,1.0
+2024,30,Corinthians,Athletico-PR,5,2,14.0,61.0,9.0,4.0,0.0,0.0,3.0,22.0,39.0,7.0,3.0,0.0,2.0,8.0
+2024,30,Atletico-GO,Cuiaba,0,0,16.0,60.0,17.0,2.0,0.0,0.0,8.0,6.0,40.0,15.0,3.0,0.0,1.0,4.0
+2024,30,Botafogo-RJ,Criciuma,1,1,25.0,73.0,12.0,1.0,0.0,1.0,9.0,6.0,27.0,10.0,2.0,0.0,2.0,1.0
+2024,30,Internacional,Gremio,1,0,18.0,64.0,14.0,1.0,0.0,1.0,3.0,9.0,36.0,15.0,3.0,0.0,1.0,6.0
+2024,30,Cruzeiro,Bahia,1,1,11.0,49.0,10.0,1.0,0.0,2.0,5.0,10.0,51.0,8.0,2.0,0.0,5.0,7.0
+2024,30,Vitoria,Bragantino,1,0,11.0,50.0,15.0,2.0,0.0,2.0,5.0,9.0,50.0,8.0,1.0,0.0,0.0,5.0
+2024,30,Juventude,Palmeiras,3,5,25.0,53.0,15.0,2.0,0.0,1.0,7.0,14.0,47.0,19.0,5.0,0.0,5.0,5.0
+2024,31,Bragantino,Botafogo-RJ,0,1,6.0,38.0,13.0,1.0,0.0,1.0,3.0,19.0,62.0,17.0,1.0,0.0,3.0,6.0
+2024,31,Athletico-PR,Cruzeiro,3,0,19.0,58.0,14.0,0.0,0.0,,7.0,2.0,42.0,14.0,3.0,1.0,,1.0
+2024,31,Gremio,Atletico-GO,3,1,11.0,48.0,14.0,2.0,0.0,,4.0,13.0,52.0,18.0,5.0,0.0,,3.0
+2024,31,Atletico-MG,Internacional,1,3,7.0,58.0,,6.0,1.0,2.0,3.0,11.0,42.0,,2.0,0.0,1.0,3.0
+2024,31,Vitoria,Fluminense,2,1,12.0,50.0,15.0,4.0,0.0,2.0,7.0,11.0,50.0,7.0,2.0,0.0,2.0,5.0
+2024,31,Flamengo,Juventude,4,2,20.0,74.0,8.0,3.0,0.0,2.0,8.0,5.0,26.0,14.0,5.0,1.0,1.0,1.0
+2024,31,Palmeiras,Fortaleza,2,2,16.0,60.0,9.0,1.0,0.0,,3.0,11.0,40.0,17.0,5.0,0.0,,3.0
+2024,31,Criciuma,Sao Paulo,1,1,10.0,30.0,13.0,2.0,0.0,,6.0,16.0,70.0,10.0,0.0,0.0,,7.0
+2024,31,Cuiaba,Corinthians,0,1,13.0,56.0,14.0,5.0,0.0,1.0,5.0,9.0,44.0,16.0,2.0,0.0,5.0,2.0
+2024,31,Vasco,Bahia,3,2,15.0,48.0,11.0,3.0,0.0,2.0,2.0,12.0,52.0,9.0,2.0,0.0,0.0,4.0
+2024,32,Bragantino,Cuiaba,0,0,18.0,68.0,8.0,1.0,0.0,,11.0,7.0,32.0,11.0,3.0,0.0,,5.0
+2024,32,Athletico-PR,Vitoria,1,2,25.0,64.0,8.0,1.0,0.0,2.0,9.0,11.0,36.0,13.0,4.0,0.0,0.0,3.0
+2024,32,Juventude,Fortaleza,0,3,17.0,60.0,7.0,3.0,0.0,2.0,5.0,11.0,40.0,14.0,2.0,0.0,4.0,3.0
+2024,32,Fluminense,Gremio,2,2,18.0,63.0,15.0,6.0,1.0,4.0,8.0,7.0,37.0,14.0,4.0,0.0,0.0,2.0
+2024,32,Corinthians,Palmeiras,2,0,6.0,41.0,18.0,2.0,0.0,1.0,2.0,17.0,59.0,13.0,3.0,0.0,4.0,9.0
+2024,32,Internacional,Criciuma,2,0,20.0,69.0,15.0,1.0,0.0,2.0,7.0,5.0,31.0,13.0,2.0,1.0,4.0,3.0
+2024,32,Bahia,Sao Paulo,0,3,24.0,52.0,13.0,3.0,0.0,0.0,10.0,10.0,48.0,16.0,2.0,0.0,1.0,3.0
+2024,32,Botafogo-RJ,Vasco,3,0,20.0,64.0,13.0,0.0,0.0,3.0,7.0,11.0,36.0,8.0,3.0,1.0,0.0,4.0
+2024,32,Atletico-GO,Atletico-MG,1,0,13.0,37.0,11.0,2.0,0.0,0.0,4.0,12.0,63.0,13.0,2.0,0.0,1.0,7.0
+2024,32,Cruzeiro,Flamengo,0,1,15.0,53.0,8.0,2.0,0.0,1.0,7.0,11.0,47.0,13.0,7.0,1.0,3.0,4.0
+2024,33,Internacional,Fluminense,2,0,17.0,51.0,11.0,3.0,0.0,4.0,4.0,9.0,49.0,10.0,1.0,0.0,0.0,4.0
+2024,33,Fortaleza,Vasco,3,0,14.0,40.0,13.0,1.0,0.0,2.0,5.0,4.0,60.0,11.0,1.0,0.0,3.0,1.0
+2024,33,Atletico-GO,Bragantino,0,0,10.0,41.0,14.0,3.0,0.0,1.0,7.0,17.0,59.0,11.0,2.0,0.0,0.0,6.0
+2024,33,Juventude,Bahia,2,1,20.0,38.0,11.0,3.0,0.0,3.0,7.0,8.0,62.0,9.0,1.0,0.0,1.0,2.0
+2024,33,Cruzeiro,Criciuma,2,1,26.0,63.0,13.0,4.0,0.0,1.0,6.0,12.0,37.0,11.0,4.0,0.0,2.0,5.0
+2024,33,Vitoria,Corinthians,1,2,9.0,42.0,11.0,4.0,0.0,2.0,14.0,13.0,58.0,11.0,2.0,0.0,0.0,4.0
+2024,33,Botafogo-RJ,Cuiaba,0,0,28.0,74.0,8.0,0.0,0.0,5.0,8.0,4.0,26.0,14.0,6.0,0.0,0.0,1.0
+2024,33,Palmeiras,Gremio,1,0,33.0,61.0,14.0,5.0,0.0,5.0,14.0,6.0,39.0,9.0,3.0,0.0,3.0,1.0
+2024,33,Sao Paulo,Athletico-PR,2,1,10.0,78.0,5.0,2.0,0.0,3.0,5.0,9.0,22.0,20.0,5.0,0.0,2.0,6.0
+2024,33,Flamengo,Atletico-MG,0,0,25.0,54.0,14.0,1.0,0.0,0.0,7.0,16.0,46.0,7.0,1.0,0.0,1.0,4.0
+2024,34,Bragantino,Sao Paulo,1,1,18.0,43.0,16.0,3.0,0.0,,1.0,10.0,57.0,12.0,2.0,0.0,,1.0
+2024,34,Athletico-PR,Atletico-GO,2,0,11.0,37.0,9.0,1.0,1.0,1.0,6.0,20.0,63.0,8.0,2.0,0.0,1.0,9.0
+2024,34,Cuiaba,Flamengo,1,2,5.0,37.0,6.0,1.0,0.0,1.0,4.0,19.0,63.0,10.0,2.0,0.0,2.0,10.0
+2024,34,Criciuma,Vitoria,0,1,13.0,49.0,11.0,1.0,1.0,2.0,6.0,14.0,51.0,18.0,3.0,0.0,3.0,5.0
+2024,34,Gremio,Juventude,2,2,11.0,57.0,17.0,3.0,0.0,1.0,5.0,11.0,43.0,16.0,5.0,0.0,0.0,4.0
+2024,34,Bahia,Palmeiras,1,2,17.0,58.0,15.0,1.0,0.0,3.0,4.0,11.0,42.0,14.0,1.0,0.0,4.0,5.0
+2024,34,Corinthians,Cruzeiro,2,1,13.0,45.0,13.0,3.0,0.0,1.0,3.0,8.0,55.0,15.0,3.0,0.0,1.0,4.0
+2024,34,Atletico-MG,Botafogo-RJ,0,0,3.0,29.0,9.0,7.0,1.0,3.0,1.0,27.0,71.0,11.0,2.0,2.0,0.0,11.0
+2024,34,Vasco,Internacional,0,1,12.0,49.0,8.0,1.0,0.0,5.0,8.0,16.0,51.0,10.0,0.0,0.0,0.0,3.0
+2024,34,Fluminense,Fortaleza,2,2,10.0,74.0,9.0,1.0,0.0,1.0,8.0,11.0,26.0,11.0,3.0,0.0,2.0,3.0
+2024,35,Atletico-GO,Palmeiras,0,1,9.0,55.0,16.0,3.0,0.0,1.0,4.0,10.0,45.0,14.0,2.0,0.0,0.0,2.0
+2024,35,Juventude,Cuiaba,1,1,19.0,60.0,9.0,0.0,0.0,2.0,6.0,7.0,40.0,7.0,3.0,0.0,1.0,5.0
+2024,35,Botafogo-RJ,Vitoria,1,1,26.0,73.0,10.0,3.0,1.0,1.0,10.0,10.0,27.0,7.0,4.0,0.0,1.0,0.0
+2024,35,Sao Paulo,Atletico-MG,2,2,13.0,54.0,11.0,3.0,0.0,,7.0,3.0,46.0,11.0,4.0,1.0,,1.0
+2024,35,Internacional,Bragantino,4,1,16.0,55.0,16.0,2.0,0.0,1.0,8.0,5.0,45.0,12.0,2.0,0.0,1.0,4.0
+2024,35,Bahia,Athletico-PR,1,1,25.0,74.0,7.0,1.0,0.0,1.0,11.0,6.0,26.0,13.0,2.0,0.0,4.0,1.0
+2024,35,Corinthians,Vasco,3,1,23.0,60.0,8.0,1.0,0.0,1.0,7.0,8.0,40.0,14.0,4.0,0.0,0.0,6.0
+2024,35,Fortaleza,Flamengo,0,0,7.0,39.0,16.0,2.0,0.0,1.0,5.0,16.0,61.0,14.0,4.0,1.0,1.0,5.0
+2024,35,Fluminense,Criciuma,0,0,19.0,64.0,6.0,1.0,0.0,2.0,9.0,10.0,36.0,15.0,2.0,0.0,2.0,4.0
+2024,35,Cruzeiro,Gremio,1,1,19.0,61.0,16.0,2.0,0.0,2.0,5.0,9.0,39.0,6.0,1.0,0.0,2.0,1.0
+2024,36,Atletico-MG,Juventude,2,3,21.0,64.0,13.0,1.0,0.0,0.0,9.0,13.0,36.0,8.0,0.0,0.0,2.0,5.0
+2024,36,Palmeiras,Botafogo-RJ,1,3,19.0,55.0,9.0,2.0,1.0,0.0,5.0,13.0,45.0,16.0,4.0,0.0,1.0,7.0
+2024,36,Cuiaba,Bahia,1,2,11.0,44.0,9.0,4.0,0.0,5.0,3.0,12.0,56.0,8.0,1.0,0.0,1.0,4.0
+2024,36,Criciuma,Corinthians,2,4,12.0,38.0,10.0,2.0,0.0,1.0,3.0,19.0,62.0,8.0,3.0,0.0,3.0,7.0
+2024,36,Bragantino,Cruzeiro,1,1,7.0,33.0,11.0,2.0,0.0,,6.0,22.0,67.0,14.0,2.0,0.0,,10.0
+2024,36,Athletico-PR,Fluminense,1,1,16.0,29.0,10.0,1.0,1.0,0.0,3.0,15.0,71.0,10.0,2.0,1.0,2.0,8.0
+2024,36,Gremio,Sao Paulo,2,1,16.0,39.0,11.0,1.0,0.0,2.0,10.0,7.0,61.0,7.0,1.0,0.0,2.0,6.0
+2024,36,Vitoria,Fortaleza,2,0,19.0,29.0,13.0,4.0,0.0,1.0,7.0,11.0,71.0,10.0,3.0,0.0,0.0,8.0
+2024,36,Flamengo,Internacional,3,2,17.0,56.0,14.0,2.0,0.0,4.0,6.0,12.0,44.0,12.0,2.0,0.0,2.0,4.0
+2024,36,Vasco,Atletico-GO,2,2,16.0,62.0,10.0,2.0,0.0,1.0,5.0,12.0,38.0,10.0,3.0,1.0,3.0,3.0
+2024,37,Corinthians,Bahia,3,0,18.0,52.0,12.0,2.0,0.0,3.0,7.0,12.0,48.0,13.0,4.0,0.0,1.0,4.0
+2024,37,Sao Paulo,Juventude,1,2,10.0,69.0,9.0,0.0,0.0,2.0,12.0,13.0,31.0,15.0,2.0,0.0,0.0,2.0
+2024,37,Criciuma,Flamengo,0,3,16.0,38.0,16.0,1.0,0.0,1.0,7.0,12.0,62.0,6.0,0.0,0.0,0.0,3.0
+2024,37,Vitoria,Gremio,1,1,25.0,49.0,13.0,1.0,0.0,3.0,7.0,7.0,51.0,10.0,2.0,0.0,0.0,1.0
+2024,37,Vasco,Atletico-MG,2,0,11.0,58.0,20.0,4.0,0.0,1.0,3.0,11.0,42.0,13.0,3.0,0.0,2.0,6.0
+2024,37,Athletico-PR,Bragantino,1,2,22.0,53.0,14.0,1.0,0.0,0.0,6.0,13.0,47.0,15.0,5.0,0.0,1.0,5.0
+2024,37,Atletico-GO,Fortaleza,3,1,27.0,56.0,13.0,4.0,0.0,2.0,5.0,12.0,44.0,16.0,3.0,0.0,0.0,3.0
+2024,37,Internacional,Botafogo-RJ,0,1,14.0,67.0,9.0,5.0,0.0,0.0,10.0,2.0,33.0,12.0,2.0,0.0,5.0,1.0
+2024,37,Cruzeiro,Palmeiras,1,2,9.0,46.0,14.0,3.0,0.0,1.0,7.0,31.0,54.0,13.0,1.0,0.0,0.0,6.0
+2024,37,Fluminense,Cuiaba,1,0,24.0,59.0,14.0,3.0,0.0,1.0,10.0,3.0,41.0,9.0,4.0,0.0,1.0,3.0
+2024,38,Bragantino,Criciuma,5,1,18.0,48.0,9.0,1.0,0.0,,6.0,7.0,52.0,13.0,3.0,0.0,,8.0
+2024,38,Fortaleza,Internacional,3,0,10.0,37.0,8.0,1.0,0.0,4.0,4.0,11.0,63.0,13.0,2.0,0.0,2.0,3.0
+2024,38,Cuiaba,Vasco,1,2,11.0,33.0,15.0,0.0,0.0,0.0,2.0,11.0,67.0,8.0,1.0,0.0,2.0,5.0
+2024,38,Juventude,Cruzeiro,0,1,21.0,50.0,13.0,3.0,2.0,0.0,8.0,8.0,50.0,13.0,4.0,1.0,3.0,1.0
+2024,38,Gremio,Corinthians,0,3,18.0,36.0,11.0,2.0,1.0,0.0,6.0,19.0,64.0,14.0,3.0,1.0,1.0,7.0
+2024,38,Atletico-MG,Athletico-PR,1,0,14.0,62.0,12.0,3.0,0.0,0.0,5.0,7.0,38.0,16.0,3.0,0.0,2.0,4.0
+2024,38,Bahia,Atletico-GO,2,0,17.0,48.0,15.0,4.0,0.0,2.0,4.0,13.0,52.0,11.0,1.0,0.0,2.0,5.0
+2024,38,Flamengo,Vitoria,2,2,23.0,67.0,7.0,0.0,0.0,0.0,6.0,12.0,33.0,8.0,2.0,0.0,2.0,4.0
+2024,38,Botafogo-RJ,Sao Paulo,2,1,17.0,46.0,8.0,,,1.0,3.0,5.0,54.0,3.0,,,0.0,0.0
+2024,38,Palmeiras,Fluminense,0,1,11.0,58.0,14.0,2.0,0.0,2.0,11.0,7.0,42.0,11.0,5.0,0.0,0.0,2.0

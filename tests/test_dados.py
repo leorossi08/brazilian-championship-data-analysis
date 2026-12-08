@@ -66,3 +66,16 @@ def test_completar_so_preenche_o_que_falta(criar_partida):
     assert completa['mandante_chutes'].tolist() == [10.0, 3.0]
     assert completa['rodada'].tolist() == [1, 7]
     assert completa['mandante_chutes_no_alvo'].isna().all()
+
+
+def test_vermelho_ausente_vem_da_lista_de_cartoes():
+    jogos = pd.DataFrame({'partida_id': [1, 2], 'mandante': ['Bahia', 'Bahia'], 'visitante': ['Santos', 'Remo']})
+    estatisticas = pd.DataFrame({
+        'partida_id': [1, 1, 2, 2], 'clube': ['mandante', 'visitante'] * 2,
+        'chutes': [10, 8, 9, 7], 'cartao_vermelho': [None, None, None, None]}).astype({'cartao_vermelho': float})
+    cartoes = pd.DataFrame({'partida_id': [1, 1], 'clube': ['Santos', 'Bahia'], 'cartao': ['Vermelho', 'Amarelo']})
+
+    vermelhos = dados.vermelhos_pelos_lances(estatisticas, cartoes, jogos)['cartao_vermelho']
+
+    assert vermelhos[:2].tolist() == [0, 1]
+    assert vermelhos[2:].isna().all()  # sem lista de cartões, continua ausente

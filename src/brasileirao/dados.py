@@ -186,8 +186,37 @@ def montar_partidas(historico: pd.DataFrame, resultados: pd.DataFrame) -> pd.Dat
     return partidas.sort_values(['data', 'mandante'], ignore_index=True)
 
 
+# O que a fonte extra tem para 2024 e 2026 (não há chutes no alvo nem passes).
+ESTATISTICAS_SOFASCORE = ['chutes', 'posse_de_bola', 'faltas', 'cartao_amarelo',
+                          'cartao_vermelho', 'impedimentos', 'escanteios']
+
+
+def vermelhos_pelos_lances(estatisticas: pd.DataFrame, cartoes: pd.DataFrame,
+                           jogos: pd.DataFrame) -> pd.DataFrame:
+    """Completa o vermelho ausente contando a lista de cartões do jogo.
+
+    A fonte costuma omitir o número quando é zero, mas nem sempre. Sem lista de
+    cartões para a partida, o valor continua ausente.
+    """
+    lados = pd.concat([jogos[['partida_id', lado]].rename(columns={lado: 'nome'}).assign(lado=lado)
+                       for lado in LADOS])
+    lances = cartoes[cartoes['partida_id'].isin(jogos['partida_id'])].merge(
+        lados, left_on=['partida_id', 'clube'], right_on=['partida_id', 'nome'], how='left')
+    if lances['lado'].isna().any():
+        raise ValueError(f'{lances["lado"].isna().sum()} cartões de clube que não jogou a partida.')
+    expulsoes = lances[lances['cartao'] == 'Vermelho'].groupby(['partida_id', 'lado']).size()
+
+    df = estatisticas.copy()
+    contagem = pd.Series(
+        expulsoes.reindex(pd.MultiIndex.from_frame(df[['partida_id', 'clube']]), fill_value=0).to_numpy(),
+        index=df.index)
+    preencher = df['cartao_vermelho'].isna() & df['chutes'].notna() & df['partida_id'].isin(lances['partida_id'])
+    df.loc[preencher, 'cartao_vermelho'] = contagem[preencher]
+    return df
+
+
 def ler_sofascore(caminho: Path) -> pd.DataFrame:
-    """Rodada, chutes e posse de 2024 e 2026. Não tem chutes no alvo."""
+    """Rodada e estatísticas de 2024 e 2026."""
     df = pd.read_csv(caminho)
     for lado in LADOS:
         df[lado] = df[lado].map(padronizar_time)
@@ -195,8 +224,7 @@ def ler_sofascore(caminho: Path) -> pd.DataFrame:
 
 
 def completar_estatisticas(partidas: pd.DataFrame, extra: pd.DataFrame) -> pd.DataFrame:
-    """Preenche rodada, chutes e posse apenas onde `partidas` não tem o dado."""
-    colunas = colunas_estatisticas(['chutes', 'posse_de_bola'])
+    """Preenche rodada e estatísticas apenas onde `partidas` não tem o dado."""
     sem_par = extra.merge(partidas[CHAVE], on=CHAVE, how='left', indicator=True)
     if (sem_par['_merge'] == 'left_only').any():
         raise ValueError(f'{(sem_par["_merge"] == "left_only").sum()} partidas da fonte extra sem par.')
@@ -209,9 +237,11 @@ def completar_estatisticas(partidas: pd.DataFrame, extra: pd.DataFrame) -> pd.Da
 
     df = partidas.copy()
     df['rodada'] = df['rodada'].fillna(novo['rodada'].astype('Int64'))
-    # Só aceita a linha inteira: sem dado nosso e com coleta completa na outra fonte.
+    # Só aceita partidas sem dado nosso e com chutes e posse na outra fonte.
+    colunas = [c for c in colunas_estatisticas(ESTATISTICAS_SOFASCORE) if c in novo]
+    basicas = [c for c in colunas_estatisticas(['chutes', 'posse_de_bola']) if c in novo]
     sem_dado = df['mandante_chutes'].isna()
-    completo = novo[colunas].notna().all(axis=1) & (novo['mandante_chutes'] > 0)
+    completo = novo[basicas].notna().all(axis=1) & (novo['mandante_chutes'] > 0)
     df.loc[sem_dado & completo, colunas] = novo.loc[sem_dado & completo, colunas]
     df.loc[sem_dado & completo, 'fonte_estatisticas'] = 'sofascore'
     return df

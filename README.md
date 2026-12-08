@@ -114,7 +114,7 @@ data/raw/ ──► scripts/build_dataset.py ──► data/processed/partidas.p
 | --- | --- |
 | [adaoduque/Brasileirao_Dataset](https://github.com/adaoduque/Brasileirao_Dataset) (commit `15f027c`) | Resultados 2003–2011; estatísticas 2014–2023 e 2025 |
 | [football-data.co.uk](https://www.football-data.co.uk/brazil.php) | Resultados 2012–2026 (horário convertido de Londres para Brasília) |
-| [leeofernandes1980/brasileirao-dataset](https://github.com/leeofernandes1980/brasileirao-dataset) (dados do Sofascore) | Posse e chutes de 2024 e de parte de 2026 |
+| [leeofernandes1980/brasileirao-dataset](https://github.com/leeofernandes1980/brasileirao-dataset) (dados do Sofascore) | Posse, chutes, faltas, cartões, impedimentos e escanteios de 2024 e do 1º turno de 2026. Cartão vermelho omitido pela fonte é contado pela lista de cartões do jogo |
 
 Os créditos são dos autores e provedores originais. Os dois repositórios do GitHub não declaram licença, e os termos de uso do football-data e do Sofascore não foram verificados: confira antes de redistribuir ou usar comercialmente.
 

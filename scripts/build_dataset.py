@@ -40,22 +40,24 @@ def baixar(atualizar: bool) -> None:
 
 
 def baixar_sofascore() -> None:
-    """Os JSONs originais têm 7 MB; guarda só as colunas e temporadas usadas."""
+    """Os JSONs originais têm 16 MB; guarda só as colunas e temporadas usadas."""
     destino = caminhos.DADOS_BRUTOS / 'sofascore-2024-2026.csv'
     if destino.exists():
         return
     print(f'baixando {destino.name}')
     tabelas = {}
-    for nome in ('partidas_resumo', 'estatisticas'):
+    for nome in ('partidas_resumo', 'estatisticas', 'cartoes'):
         with urllib.request.urlopen(f'{SOFASCORE}{nome}.json', timeout=120) as resposta:
             tabelas[nome] = pd.DataFrame(json.load(resposta))
     jogos = tabelas['partidas_resumo']
     jogos = jogos[jogos['temporada'].isin([2024, 2026])]
     jogos = jogos[['partida_id', 'temporada', 'rodada', 'mandante', 'visitante',
                    'gols_mandante', 'gols_visitante']]
+    estatisticas = dados.vermelhos_pelos_lances(tabelas['estatisticas'], tabelas['cartoes'], jogos)
+    colunas = dados.ESTATISTICAS_SOFASCORE
     for lado in dados.LADOS:
-        do_lado = tabelas['estatisticas'].query('clube == @lado')[['partida_id', 'chutes', 'posse_de_bola']]
-        do_lado = do_lado.rename(columns={c: f'{lado}_{c}' for c in ('chutes', 'posse_de_bola')})
+        do_lado = estatisticas.query('clube == @lado')[['partida_id', *colunas]]
+        do_lado = do_lado.rename(columns={c: f'{lado}_{c}' for c in colunas})
         jogos = jogos.merge(do_lado, on='partida_id', how='left', validate='1:1')
     jogos.drop(columns='partida_id').to_csv(destino, index=False)
 
