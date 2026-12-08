@@ -117,3 +117,20 @@ def test_trajetoria_deixa_nulo_o_ano_fora_da_serie_a(criar_partida):
     posicoes = analise.trajetoria(times, 'Santos')['posicao']
     assert posicoes.loc[2020] == 1 and posicoes.loc[2022] == 2
     assert pd.isna(posicoes.loc[2021])
+
+
+def test_intervalo_encolhe_com_mais_jogos_e_aceita_zero():
+    pouco, muito = analise.intervalo_wilson(5, 10), analise.intervalo_wilson(500, 1000)
+    assert muito[1] - muito[0] < pouco[1] - pouco[0]
+    assert pouco[0] < 50 < pouco[1]
+    assert analise.intervalo_wilson(0, 10)[0] == 0
+    assert analise.intervalo_wilson(0, 0) == (0.0, 100.0)
+
+
+def test_temporada_sem_a_estatistica_nao_entra(times, criar_partida):
+    sem = analise.por_time(pd.DataFrame([criar_partida(temporada=2005)]))
+    tudo = pd.concat([times, sem])
+    assert analise.amostra_comum(tudo).empty  # falta chutes no alvo em todas
+    anos = analise.por_temporada(analise.teve_mais(tudo, 'posse_de_bola'), minimo=1)
+    assert anos['temporada'].tolist() == [2022]
+    assert analise.por_temporada(tudo).empty  # menos que o mínimo de jogos

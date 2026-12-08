@@ -7,23 +7,22 @@ from .analise import RESULTADOS, resumo_resultados
 from .times import nome_exibicao
 
 # Verde e vermelho pedem um segundo sinal (daltonismo): sempre há rótulo ou posição fixa.
-CORES = {'Vitória': '#12784a', 'Empate': '#b9bfbb', 'Derrota': '#c93a2b'}
-CAMPEAO, TINTA, APAGADO, GRADE = '#f2b705', '#10231a', '#d5dbd7', '#e6ebe8'
+CORES = {'Vitória': '#1c9a60', 'Empate': '#9aa5a0', 'Derrota': '#de4b3a'}
+# Sem cores de fundo, texto ou grade: o tema do Streamlit (claro ou escuro) cuida delas.
+CAMPEAO, VICE, NEUTRO, APAGADO = '#f2b705', '#4a8fd6', '#7f8f87', 'rgba(128,140,134,.35)'
 
 
 def _limpar(figura: Figure, altura: int) -> Figure:
-    figura.update_layout(
-        height=altura, margin=dict(t=10, b=40, l=10, r=110), showlegend=False,
-        paper_bgcolor='white', plot_bgcolor='white', font=dict(color=TINTA))
+    figura.update_layout(height=altura, margin=dict(t=10, b=40, l=10, r=110), showlegend=False)
     figura.update_xaxes(showgrid=False, zeroline=False, fixedrange=True)
-    figura.update_yaxes(gridcolor=GRADE, zeroline=False, fixedrange=True)
+    figura.update_yaxes(zeroline=False, fixedrange=True)
     return figura
 
 
 def _rotular(figura: Figure, x: float, y: float, texto: str) -> None:
     """Nome na ponta da linha, no lugar de legenda."""
     figura.add_annotation(x=x, y=y, text=texto, showarrow=False, xanchor='left', xshift=8,
-                          font=dict(color=TINTA, size=13))
+                          font=dict(size=13))
 
 
 def mando_casa_fora(evolucao: pd.DataFrame) -> Figure:
@@ -33,7 +32,7 @@ def mando_casa_fora(evolucao: pd.DataFrame) -> Figure:
         figura.add_trace(Scatter(
             x=evolucao.index, y=evolucao[coluna], name=nome, mode='lines',
             line=dict(color=CORES[coluna], width=3),
-            fill='tonexty' if coluna == 'Vitória' else None, fillcolor='rgba(18,120,74,.08)',
+            fill='tonexty' if coluna == 'Vitória' else None, fillcolor='rgba(28,154,96,.12)',
             hovertemplate='%{y:.0f}%'))
         _rotular(figura, evolucao.index[-1], evolucao[coluna].iloc[-1], nome.split()[0])
     _limpar(figura, 320).update_layout(hovermode='x unified')
@@ -45,7 +44,7 @@ def corrida_do_titulo(pontos: pd.DataFrame, campeao: str, vice: str) -> Figure:
     """Campeão em destaque, vice em segundo plano, os demais ao fundo."""
     figura = Figure()
     demais = [t for t in pontos.columns if t not in (campeao, vice)]
-    estilos = [(t, APAGADO, 1) for t in demais] + [(vice, TINTA, 2), (campeao, CAMPEAO, 5)]
+    estilos = [(t, APAGADO, 1) for t in demais] + [(vice, VICE, 2.5), (campeao, CAMPEAO, 5)]
     for time, cor, largura in estilos:
         figura.add_trace(Scatter(
             x=pontos.index, y=pontos[time], name=nome_exibicao(time), mode='lines',
@@ -68,7 +67,7 @@ def posicoes(trajetoria: pd.DataFrame) -> Figure:
         x=trajetoria.index, y=trajetoria['posicao'], mode='lines+markers+text',
         line=dict(color=APAGADO, width=2),
         marker=dict(size=[18 if c else 10 for c in campeao],
-                    color=[CAMPEAO if c else TINTA for c in campeao]),
+                    color=[CAMPEAO if c else NEUTRO for c in campeao]),
         text=[f'{p:.0f}º' if pd.notna(p) else '' for p in trajetoria['posicao']],
         textposition='top center', textfont=dict(size=11),
         customdata=trajetoria['pontos'],
@@ -115,4 +114,52 @@ def linhas_mando(evolucao: pd.DataFrame) -> Figure:
     figura.update_layout(hovermode='x unified', yaxis_title=None, xaxis_title=None,
                          legend_title_text=None)
     figura.update_traces(hovertemplate='%{y:.1f}%')
+    return figura
+
+
+def posicoes_por_rodada(evolucao: pd.DataFrame, rodada: int, destaque: list[str]) -> Figure:
+    """Uma linha por clube até a rodada escolhida; o nome fica na ponta, na posição atual."""
+    visivel = evolucao[evolucao['rodada'] <= rodada]
+    clubes = visivel['time'].nunique()
+    cores = dict(zip(destaque, (CAMPEAO, VICE), strict=False))
+    figura = Figure()
+    # Os destacados são desenhados por último, por cima.
+    for time in sorted(visivel['time'].unique(), key=lambda t: t in cores):
+        linha = visivel[visivel['time'] == time]
+        figura.add_trace(Scatter(
+            x=linha['rodada'], y=linha['posicao'], name=nome_exibicao(time),
+            mode='lines+markers' if rodada == 1 else 'lines',
+            line=dict(color=cores.get(time, APAGADO), width=4 if time in cores else 1.5),
+            customdata=linha[['Pts', 'J']],
+            hovertemplate=(f'<b>{nome_exibicao(time)}</b><br>Rodada %{{x}}: %{{y}}º<br>'
+                           '%{customdata[0]} pts em %{customdata[1]} jogos<extra></extra>')))
+        atual = linha.iloc[-1]
+        _rotular(figura, atual['rodada'], atual['posicao'],
+                 f'{atual["posicao"]}º {nome_exibicao(time)}')
+    _limpar(figura, 90 + 24 * clubes).update_layout(
+        hovermode='closest', margin=dict(r=150), hoverdistance=30)
+    figura.update_yaxes(range=[clubes + 0.7, 0.3], dtick=1, showgrid=False)
+    figura.update_xaxes(title='Rodada', range=[0.8, max(rodada, 2) + 0.2])
+    return figura
+
+
+def resultados_por_temporada(tabela: pd.DataFrame, parciais: set[int]) -> Figure:
+    """Saída de analise.por_temporada, com barras de erro; anos de cobertura parcial vazados."""
+    figura = Figure()
+    for coluna, nome, cor in (('vitorias', 'Venceu', CORES['Vitória']),
+                              ('derrotas', 'Perdeu', CORES['Derrota'])):
+        figura.add_trace(Scatter(
+            x=tabela['temporada'], y=tabela[coluna], name=nome, mode='markers',
+            marker=dict(color=cor, size=10, symbol=[
+                'circle-open' if a in parciais else 'circle' for a in tabela['temporada']]),
+            error_y=dict(type='data', symmetric=False, color=cor, thickness=1.5,
+                         array=tabela[f'{coluna}_max'] - tabela[coluna],
+                         arrayminus=tabela[coluna] - tabela[f'{coluna}_min']),
+            customdata=tabela['jogos'],
+            hovertemplate=f'{nome}: %{{y:.0f}}% de %{{customdata}} jogos'))
+    _limpar(figura, 340).update_layout(
+        hovermode='x unified', showlegend=True, legend=dict(orientation='h', y=1.12, x=0),
+        margin=dict(t=40, r=20))
+    figura.update_yaxes(ticksuffix='%', rangemode='tozero')
+    figura.update_xaxes(dtick=1 if len(tabela) < 8 else 2)
     return figura

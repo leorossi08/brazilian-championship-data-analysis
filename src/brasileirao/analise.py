@@ -29,14 +29,32 @@ def por_time(partidas: pd.DataFrame) -> pd.DataFrame:
     return times
 
 
+def intervalo_wilson(acertos: int, total: int, z: float = 1.96) -> tuple[float, float]:
+    """Intervalo de 95% para uma porcentagem, em pontos percentuais.
+
+    Supõe partidas independentes. Não são (mesmos times, mesma temporada),
+    então a incerteza real tende a ser maior.
+    """
+    if not total:
+        return (0.0, 100.0)
+    p = acertos / total
+    denominador = 1 + z ** 2 / total
+    centro = (p + z ** 2 / (2 * total)) / denominador
+    meia = z * ((p * (1 - p) + z ** 2 / (4 * total)) / total) ** 0.5 / denominador
+    return (100 * max(centro - meia, 0), 100 * min(centro + meia, 1))
+
+
 def resumo_resultados(linhas: pd.DataFrame) -> pd.DataFrame:
     """Jogos e percentual de cada resultado, sempre nas três categorias."""
     jogos = linhas['resultado'].value_counts().reindex(RESULTADOS, fill_value=0)
-    total = jogos.sum()
+    total = int(jogos.sum())
+    baixo, alto = zip(*(intervalo_wilson(int(k), total) for k in jogos), strict=True)
     return pd.DataFrame({
         'resultado': RESULTADOS,
         'jogos': jogos.to_numpy(),
         'percentual': (jogos / total * 100).to_numpy() if total else 0.0,
+        'ic_baixo': baixo,
+        'ic_alto': alto,
     })
 
 
@@ -186,3 +204,26 @@ def rebaixados(temporada: int) -> int:
 def cobertura(partidas: pd.DataFrame, coluna: str = 'mandante_posse_de_bola') -> pd.DataFrame:
     """Por temporada, quantas partidas existem e quantas têm o dado."""
     return partidas.groupby('temporada')[coluna].agg(partidas='size', com_dado='count')
+
+
+MINIMO_POR_TEMPORADA = 100  # abaixo disso o percentual do ano não é mostrado
+COLUNAS_DOS_CRITERIOS = ['posse_de_bola_pro', 'chutes_pro', 'chutes_no_alvo_pro']
+
+
+def amostra_comum(times: pd.DataFrame) -> pd.DataFrame:
+    """Só partidas que têm posse, chutes e chutes no alvo: os critérios ficam comparáveis."""
+    return times.dropna(subset=COLUNAS_DOS_CRITERIOS)
+
+
+def por_temporada(linhas: pd.DataFrame, minimo: int = MINIMO_POR_TEMPORADA) -> pd.DataFrame:
+    """Vitórias e derrotas por ano, com denominador e intervalo; anos com poucos jogos ficam fora."""
+    saida = []
+    for temporada, ano in linhas.groupby('temporada'):
+        if len(ano) < minimo:
+            continue
+        resumo = resumo_resultados(ano).set_index('resultado')
+        saida.append({'temporada': int(temporada), 'jogos': len(ano), **{
+            f'{nome}{sufixo}': resumo.loc[resultado, coluna]
+            for resultado, nome in (('Vitória', 'vitorias'), ('Derrota', 'derrotas'))
+            for coluna, sufixo in (('percentual', ''), ('ic_baixo', '_min'), ('ic_alto', '_max'))}})
+    return pd.DataFrame(saida)
