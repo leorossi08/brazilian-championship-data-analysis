@@ -154,3 +154,26 @@ def montar_partidas(historico: pd.DataFrame, resultados: pd.DataFrame) -> pd.Dat
     partidas['rodada'] = partidas['rodada'].astype('Int64')  # nula em 2026
     partidas = marcar_ausentes(partidas)
     return partidas.sort_values(['data', 'mandante'], ignore_index=True)
+
+
+def ler_sofascore(caminho: Path) -> pd.DataFrame:
+    """Rodada, chutes e posse de 2024 e 2026. Não tem chutes no alvo."""
+    df = pd.read_csv(caminho)
+    for lado in LADOS:
+        df[lado] = df[lado].map(padronizar_time)
+    return df
+
+
+def completar_estatisticas(partidas: pd.DataFrame, extra: pd.DataFrame) -> pd.DataFrame:
+    """Preenche rodada, chutes e posse apenas onde `partidas` não tem o dado."""
+    colunas = colunas_estatisticas(['chutes', 'posse_de_bola'])
+    novo = partidas[CHAVE].merge(extra, on=CHAVE, how='left', validate='1:1')
+    novo.index = partidas.index
+
+    df = partidas.copy()
+    df['rodada'] = df['rodada'].fillna(novo['rodada'].astype('Int64'))
+    # Só aceita a linha inteira: sem dado nosso e com coleta completa na outra fonte.
+    sem_dado = df['mandante_chutes'].isna()
+    completo = novo[colunas].notna().all(axis=1) & (novo['mandante_chutes'] > 0)
+    df.loc[sem_dado & completo, colunas] = novo.loc[sem_dado & completo, colunas]
+    return df

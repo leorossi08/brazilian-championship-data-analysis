@@ -49,3 +49,20 @@ def test_chutes_no_alvo_antes_de_2017_e_nulo(partida_zerada):
     limpa = dados.marcar_ausentes(
         partida_zerada(2016, mandante_chutes=10.0, mandante_chutes_no_alvo=3.0))
     assert np.isnan(limpa.loc[0, 'mandante_chutes_no_alvo'])
+
+
+def test_completar_so_preenche_o_que_falta(criar_partida):
+    partidas = pd.DataFrame([
+        criar_partida('Bahia', 'Santos', mandante_chutes=10.0),
+        criar_partida('Santos', 'Bahia'),
+    ])
+    partidas['rodada'] = pd.array([1, None], dtype='Int64')
+    extra = partidas[dados.CHAVE].assign(
+        rodada=7, mandante_chutes=3.0, visitante_chutes=4.0,
+        mandante_posse_de_bola=60.0, visitante_posse_de_bola=40.0)
+
+    completa = dados.completar_estatisticas(partidas, extra)
+
+    assert completa['mandante_chutes'].tolist() == [10.0, 3.0]
+    assert completa['rodada'].tolist() == [1, 7]
+    assert completa['mandante_chutes_no_alvo'].isna().all()
