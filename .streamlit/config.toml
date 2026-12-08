@@ -1,0 +1,20 @@
+# Há um tema claro e um escuro. O app segue o sistema; para trocar: menu (canto superior direito) > Settings.
+[theme]
+font = "Archivo:https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&display=swap"
+headingFont = "'Saira Extra Condensed':https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@600;800&display=swap"
+
+[theme.light]
+primaryColor = "#0E5230"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EFF3F0"
+textColor = "#10231A"
+
+[theme.dark]
+primaryColor = "#3FBF82"
+backgroundColor = "#0F1713"
+secondaryBackgroundColor = "#18241D"
+textColor = "#E8F0EB"
+
+[client]
+# "viewer" mantém o menu com a escolha de tema e esconde os botões de desenvolvedor.
+toolbarMode = "viewer"

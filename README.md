@@ -1,120 +1,139 @@
-# Desafio de Dados – Liven: **Análise do Brasileirão** ⚽
+# Desafio de Dados – Liven: **Análise do Brasileirão** ⚽
 
-## Visão Geral do Projeto 📝
+## Visão Geral do Projeto 📝
 
-Este projeto aplica **Data Science** ao Campeonato Brasileiro de Futebol para descobrir quais fatores mais influenciam o resultado das partidas.As principais perguntas respondidas foram:
+Este projeto aplica **Data Science** ao Campeonato Brasileiro (Série A, 2003–2026) para descobrir quais fatores acompanham o resultado das partidas.
 
-* **Mandante tem vantagem?** → _Sim._ O time da casa vence **52 %** das partidas.
-* **Posse de bola decide jogo?** → _Não necessariamente._ O time com mais posse perde ou empata em **63 %** dos casos.
-* **Volume e qualidade de finalizações?** → _Sim._ Chutar **no alvo** é o indicador isolado mais forte de vitória (_59,2%_).
-* **Contra‑ataque funciona?** → _Muito._ Quando um time aposta em contra‑ataques (menos posse + mais chutes) ele vence **54,2 %** dos jogos e perde apenas **23,9 %.**
+| Pergunta | Critério | Vitória | Empate | Derrota | Jogos |
+| --- | --- | --- | --- | --- | --- |
+| **Jogar em casa ajuda?** | Mandante | 49,6 % | 26,4 % | 24,0 % | 9.545 |
+| **Posse de bola?** | Mais posse | 33,0 % | 26,8 % | 40,3 % | 4.314 |
+| **Volume de finalizações?** | Mais chutes | 42,2 % | 26,9 % | 30,9 % | 4.173 |
+| **Finalizações no alvo?** | Mais chutes no alvo | 54,0 % | 27,1 % | 18,9 % | 2.672 |
+| **Perfil de contra-ataque?** | Menos posse e mais chutes | 51,2 % | 26,0 % | 22,8 % | 1.302 |
 
-A análise foi organizada em **três grandes atividades**:
+Cada linha usa as partidas que têm aquele dado, então os denominadores diferem. Só nos 3.008 jogos que têm os três dados, os números são parecidos (contra-ataque cai para 48,5 %).
 
-1. **Limpeza & Preparação** – garantir consistência entre 4 bases distintas.
-2. **Construção da Tabela Mestra** – unir todas as estatísticas de cada partida em uma única linha.
-3. **Investigação dos Fatores de Sucesso** – responder às hipóteses com *Pandas* e *SQL (DuckDB)*.
+> São **associações, não causas**: o placar muda a forma de jogar, e quase todo gol já conta como chute no alvo.
 
-Por fim, foi criado um **dashboard interativo** em Streamlit para visualização executiva.
+Os números diferem das primeiras versões do projeto, que descartavam sem querer todas as partidas 0x0 e por isso subestimavam os empates.
 
 ---
 
-## Estrutura do Repositório 🚀
+## Como Rodar 🚀
+
+Python 3.14 (versão usada nos testes).
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt        # só o dashboard
+streamlit run dashboard.py             # abre em http://localhost:8501
+```
+
+Para o notebook e os testes:
+
+```bash
+pip install -r requirements-dev.txt
+pytest
+jupyter lab Challenge_Liven.ipynb
+```
+
+Para reconstruir a tabela de partidas:
+
+```bash
+python scripts/build_dataset.py              # usa os arquivos de data/raw/
+python scripts/build_dataset.py --atualizar  # baixa de novo os resultados do football-data
+```
+
+---
+
+## Dashboard Interativo (Streamlit) 🖥️
+
+O menu lateral tem quatro seções, e os filtros de **temporada** e **time** valem para todas (o filtro de time só lista quem jogou no ano escolhido).
+
+| Seção | O que mostra |
+| --- | --- |
+| Visão geral | O que acompanha a vitória; com um time escolhido, a história dele |
+| Classificação por rodada | Controle deslizante, tabela daquele momento, evolução das posições e dos pontos |
+| Previsão de campeão | Probabilidade de título prevista em cada rodada, separada da tabela real |
+| Análises | Critérios na mesma amostra, ano a ano com intervalo de 95 %, cobertura dos dados |
+
+**Modo escuro:** o app segue o tema do sistema. Para escolher, use o menu no canto superior direito (⋮) e marque **Light**, **Dark** ou **System**.
+
+![Visão geral do dashboard](docs/dashboard.png)
+
+### Rodada e jogos adiados
+
+A "rodada N" é um instante: a data em que o grosso daquela rodada terminou. Jogos adiados só contam quando foram disputados, para a tabela e a previsão não usarem o futuro.
+
+### Previsão de campeão
+
+Gols de Poisson (força de ataque e defesa) e 10.000 simulações dos jogos que faltam. O parâmetro foi ajustado em 2007–2018 e testado em 2019–2026: probabilidade média dada ao campeão de 50 %, contra 34 % de uma regra que olha só a posição na tabela. São apenas 8 temporadas de teste. Detalhes em [`docs/modelo.md`](docs/modelo.md).
+
+```bash
+python scripts/avaliar_modelo.py   # refaz a validação (alguns minutos)
+```
+
+---
+
+## Arquitetura 🏗️
+
+```text
+data/raw/ ──► scripts/build_dataset.py ──► data/processed/partidas.parquet
+                                                     │
+                  carga ──► analise / rodadas / previsao ──► graficos, componentes ──► paginas/
+```
 
 ```text
 .
-├── Brasileirao_Dataset/
-│   ├── campeonato-brasileiro-full.csv
-│   ├── campeonato-brasileiro-estatisticas-full.csv
-│   ├── campeonato-brasileiro-cartoes.csv
-│   ├── campeonato-brasileiro-gols.csv
-│   └── partidas_com_estatisticas_completas.csv   # gerado na etapa 2
-├── Liven_Desafio_Dados.ipynb   # notebook completo
-├── dashboard.py                # aplicação Streamlit
-└── README.md                   # (você está aqui!)
+├── dashboard.py              # menu e filtros
+├── paginas/                  # uma página por seção do menu
+├── Challenge_Liven.ipynb     # análise comentada
+├── scripts/
+│   ├── build_dataset.py      # baixa as fontes, valida e gera a tabela e docs/qualidade.md
+│   └── avaliar_modelo.py     # validação temporal da previsão
+├── src/brasileirao/
+│   ├── dados.py, times.py    # leitura, limpeza e junção das fontes
+│   ├── carga.py              # leitura e validação da tabela final
+│   ├── qualidade.py          # cobertura e avisos
+│   ├── analise.py            # regras de análise
+│   ├── rodadas.py            # classificação rodada a rodada
+│   ├── previsao.py           # probabilidade de título
+│   ├── graficos.py, componentes.py, estilo.css, escudos.py, tela.py
+│   └── caminhos.py
+├── tests/
+└── data/ raw/ e processed/
 ```
 
 ---
 
-## Atividade 1 – Limpeza & Preparação ⚙️
+## Dados 🗂️
 
-* **Carga inicial** das 4 tabelas com _pandas_.
-* **Filtro de qualidade**: removidas partidas sem estatísticas.
-* **Interseção de IDs**: mantidas apenas partidas presentes em **todas** as tabelas.
-* **Tratamento de nulos**
-  * `posse_de_bola`, `precisao_passes` → “Sem Info”
-  * `tipo_de_gol` ausente → “Gol Normal”
-  * colunas irrelevantes removidas (`formacao_*`, `num_camisa`).
+| Fonte | O que fornece |
+| --- | --- |
+| [adaoduque/Brasileirao_Dataset](https://github.com/adaoduque/Brasileirao_Dataset) (commit `15f027c`) | Resultados 2003–2011; estatísticas 2014–2023 e 2025 |
+| [football-data.co.uk](https://www.football-data.co.uk/brazil.php) | Resultados 2012–2026 (horário convertido de Londres para Brasília) |
+| [leeofernandes1980/brasileirao-dataset](https://github.com/leeofernandes1980/brasileirao-dataset) (dados do Sofascore) | Posse, chutes, faltas, cartões, impedimentos e escanteios de 2024 e do 1º turno de 2026. Cartão vermelho omitido pela fonte é contado pela lista de cartões do jogo |
 
----
+Os créditos são dos autores e provedores originais. Os dois repositórios do GitHub não declaram licença, e os termos de uso do football-data e do Sofascore não foram verificados: confira antes de redistribuir ou usar comercialmente.
 
-## Atividade 2 – Construção da Tabela Mestra 🔀
+**Limitações** (detalhes em [`docs/qualidade.md`](docs/qualidade.md))
 
-* Estatísticas separadas em **mandante** × **visitante** com prefixos claros (`mandante_chutes`, `visitante_posse_de_bola`).
-* Junção final pelo `partida_id`, resultando em `partidas_com_estatisticas_completas.csv`.
+* Estatísticas de 2026 só até a rodada 19; 2014 tem apenas 16 partidas com estatísticas.
+* Sem chutes no alvo antes de 2017, nem em 2024 e 2026.
+* 2024 e 2026 vêm de outro provedor: em 2025, onde dá para comparar, o mesmo time aparece com mais posse em 88 % dos jogos e os chutes diferem em cerca de 2.
+* A classificação é calculada pelos placares e não aplica punições do STJD.
+* Dado não coletado fica nulo; nenhuma partida válida é descartada por falta de estatística.
 
----
-
-## Atividade 3 – Análise de Fatores de Sucesso 📊
-
-| Pergunta                                 | Métrica‑chave            | Resultado                                          |
-| ---------------------------------------- | -------------------------- | -------------------------------------------------- |
-| **Vantagem de jogar em casa?**     | Mandante vence?            | 52 % Vitórias · 27 % Derrotas · 21 % Empates |
-| **Posse de bola decide?**          | Quem teve + posse         | 36,7 % Vitórias · 42,6 % Derrotas              |
-| **Chutes influenciam?**            | + chutes (total)          | 46% Vitórias                                      |
-|                                          | + chutes**no alvo** | 59,2 % Vitórias                                  |
-| **Estratégia de contra‑ataque?** | menos posse e mais chutes  | 54,2 % Vitórias · 23,9 % Derrotas              |
-
-> **Insight:** objetividade e transições rápidas superam mero controle de bola.
+Arquivos que o código não usa, mantidos no repositório: `data/raw/campeonato-brasileiro-gols.csv` e `campeonato-brasileiro-cartoes.csv` (para análises futuras) e `Brasileirao_Dataset/partidas_com_estatisticas_completas.csv` (tabela da primeira versão).
 
 ---
 
-## Dashboard Interativo (Streamlit) 🖥️
-
-O arquivo `dashboard.py` gera uma aplicação web onde você pode:
-
-* Selecionar **qualquer time** e ver métricas específicas (vitórias, empates, derrotas, casa × fora).
-* Analisar efeitos de **posse**, **chutes**, **chutes no alvo** e **contra‑ataque** em gráficos de pizza _color‑coded_:
-  * 🟩 **Vitória** – verde
-  * 🟥 **Derrota** – vermelho
-  * 🟨 **Empate** – amarelo
-
-```bash
-streamlit run dashboard.py
-```
-
-1. O navegador abrirá automaticamente em `http://localhost:8501`.
-
-> ⚠️ **Pré‑requisitos**: Python 3.8 ou superior e os arquivos CSV dentro de `Brasileirao_Dataset/`.
-
-Analise Geral do Campeonado pelo Dashboard com ranking:
-
-![image](https://github.com/user-attachments/assets/27a2f594-804f-46f7-801e-fc30ccb5b285)
-
-
-Performance Geral do Campeonato Brasileiro:
-
-![image](https://github.com/user-attachments/assets/ea63a814-336b-46c2-b89b-947f28c014fd)
-
-Filtre pelo seu time:
-
-![image](https://github.com/user-attachments/assets/735e5802-3bb7-4cd8-bce8-6682dcc53381)
-
-Seu time é um bom mandante?
-
-![image](https://github.com/user-attachments/assets/f8229b71-5e60-4353-9b41-7b7de46236e2)
-
-Performance específica para cada time do nosso amado Brasileirão:
-
-![image](https://github.com/user-attachments/assets/278fa42c-577e-48b7-a1e7-ac1a37010edb)
-
-
----
-
-## Próximos Passos 🔮
+## Próximos Passos 🔮
 
 * Incluir métricas de **xG (Expected Goals)**.
 * Analisar gols contra (há algum padrão entre eles?)
-* Treinar modelo de classificação para prever resultado em tempo real.
+* Prever o resultado de cada partida e comparar com as odds do football-data.
 
-*"⁠Eu perdoarei os jogadores se eles não puderem fazer algo direito, mas não perdoarei se eles não tentarem para valer." (Pep Guardiola) ⚽📈*
+*"⁠Eu perdoarei os jogadores se eles não puderem fazer algo direito, mas não perdoarei se eles não tentarem para valer." (Pep Guardiola) ⚽📈*

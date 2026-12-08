@@ -1,0 +1,90 @@
+/* Texto e linhas herdam a cor do tema (currentColor), então claro e escuro funcionam
+   sem detectar qual está ativo. As cores abaixo têm contraste nos dois fundos. */
+:root {
+  --gramado: #0e5230; --cal: #fff;
+  --vitoria: #1c9a60; --empate: #9aa5a0; --derrota: #de4b3a; --campeao: #f2b705;
+  --placar: 'Saira Extra Condensed', 'Arial Narrow', sans-serif;
+}
+.block-container { max-width: 980px; padding-top: 4.5rem; }
+
+.manchete { font-family: var(--placar); font-weight: 800; line-height: .98; margin: 0 0 .6rem;
+  font-size: clamp(2.4rem, 6vw, 4.2rem); color: inherit; text-wrap: balance; }
+.capitulo { font-family: var(--placar); font-weight: 800; line-height: 1.05; margin: 3.5rem 0 .4rem;
+  font-size: clamp(1.8rem, 4vw, 2.6rem); color: inherit; text-wrap: balance; }
+.texto { opacity: .72; max-width: 68ch; line-height: 1.55; margin: 0 0 1.2rem; }
+
+/* O campo: um número em cada metade */
+.campo { position: relative; display: grid; grid-template-columns: 1fr 1fr; overflow: hidden;
+  background: repeating-linear-gradient(90deg, var(--gramado) 0 10%, #115c37 10% 20%);
+  color: var(--cal); border: 2px solid rgba(255,255,255,.7); outline: 10px solid var(--gramado);
+  margin: 1.5rem 10px; text-align: center; }
+.campo::before { content: ''; position: absolute; left: 50%; top: 0; bottom: 0; width: 2px;
+  margin-left: -1px; background: rgba(255,255,255,.7); }
+.campo::after { content: ''; position: absolute; left: 50%; top: 50%; width: 130px; height: 130px;
+  transform: translate(-50%, -50%); border: 2px solid rgba(255,255,255,.7); border-radius: 50%; }
+.metade { position: relative; padding: 2.2rem 3rem 1.8rem; }
+.metade::before { content: ''; position: absolute; top: 22%; bottom: 22%; width: 9%;
+  border: 2px solid rgba(255,255,255,.7); }
+.metade:first-child::before { left: -2px; }
+.metade:last-child::before { right: -2px; }
+.metade b { display: block; font-family: var(--placar); font-weight: 800; line-height: .9;
+  font-size: clamp(4.5rem, 15vw, 9.5rem); font-variant-numeric: tabular-nums; }
+.metade span { font-size: 1.05rem; }
+
+/* Linhas de placar: vitórias à esquerda, derrotas à direita, sempre */
+.placar { display: grid; grid-template-columns: 13rem 4.5rem 1fr 4.5rem; align-items: center;
+  gap: 0 1rem; padding: .7rem 0; border-bottom: 1px solid color-mix(in srgb, currentColor 16%, transparent); }
+.placar .criterio { font-weight: 700; }
+.placar .criterio small { display: block; font-weight: 400; opacity: .72; }
+.placar b { font-family: var(--placar); font-weight: 800; font-size: 2.6rem; line-height: 1;
+  font-variant-numeric: tabular-nums; }
+.placar b.v { color: var(--vitoria); text-align: right; }
+.placar b.d { color: var(--derrota); }
+.barra { display: flex; gap: 2px; height: 14px; }
+.barra i:nth-child(1) { background: var(--vitoria); }
+.barra i:nth-child(2) { background: var(--empate); }
+.barra i:nth-child(3) { background: var(--derrota); }
+.cabecalho { border: 0; padding-bottom: 0; opacity: .72; font-size: .85rem; }
+.cabecalho span:nth-child(2) { text-align: right; }
+.cabecalho span:nth-child(3) { text-align: center; }
+
+/* Ranking e classificação */
+.ranking { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; text-align: center; }
+.ranking img { height: 64px; width: 64px; object-fit: contain; }
+.ranking b { display: block; font-family: var(--placar); font-size: 2.4rem; line-height: 1.2; }
+.clube { display: flex; align-items: center; gap: 1.2rem; margin-top: 1rem; }
+.clube img { height: 92px; width: 92px; object-fit: contain; }
+.clube .manchete { margin: 0; }
+.tabela { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.tabela th, .tabela td { padding: .35rem .5rem; text-align: right; border: 0; border-bottom: 1px solid color-mix(in srgb, currentColor 16%, transparent); }
+.tabela th { opacity: .72; font-weight: 500; font-size: .85rem; }
+.tabela .nome { text-align: left; }
+.tabela td.nome img { height: 20px; width: 20px; object-fit: contain; vertical-align: middle; margin-right: .5rem; }
+.tabela tr.campeao td { background: rgba(242, 183, 5, .2); font-weight: 700; }
+.tabela tr.marcado td { outline: 2px solid var(--campeao); outline-offset: -2px; }
+.tabela tr.g4 td:first-child { box-shadow: inset 4px 0 0 var(--vitoria); }
+.tabela tr.z4 td:first-child { box-shadow: inset 4px 0 0 var(--derrota); }
+
+@media (max-width: 640px) {
+  .placar { grid-template-columns: 3.5rem 1fr 3.5rem; }
+  .placar .criterio { grid-column: 1 / -1; }
+  .placar b { font-size: 2rem; }
+  .cabecalho { display: none; }
+  .metade { padding: 1.4rem .5rem; }
+  .metade::before, .campo::after { display: none; }
+  .ranking { grid-template-columns: repeat(3, 1fr); }
+  .tabela .extra { display: none; }
+}
+
+/* Ranking de probabilidade */
+.chance { display: grid; grid-template-columns: 11rem 1fr 4rem 9rem; align-items: center; gap: 0 .8rem;
+  padding: .4rem 0; border-bottom: 1px solid color-mix(in srgb, currentColor 16%, transparent); }
+.chance img { height: 22px; width: 22px; object-fit: contain; vertical-align: middle; margin-right: .5rem; }
+.chance i { display: block; height: 14px; background: var(--vitoria); min-width: 2px; }
+.chance b { font-family: var(--placar); font-size: 1.6rem; text-align: right; }
+.chance small { opacity: .72; }
+.chance.marcado { outline: 2px solid var(--campeao); outline-offset: 2px; }
+@media (max-width: 640px) {
+  .chance { grid-template-columns: 1fr 4rem; }
+  .chance i, .chance small { grid-column: 1 / -1; }
+}
