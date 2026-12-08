@@ -55,7 +55,7 @@ def secao_resumo(recorte: analise.Recorte) -> None:
             'Gols': milhar(gols),
             'Gols por partida': f'{gols / jogos:.2f}'.replace('.', ','),
         }
-    for coluna, (rotulo, valor) in zip(st.columns(len(valores)), valores.items()):
+    for coluna, (rotulo, valor) in zip(st.columns(len(valores)), valores.items(), strict=True):
         coluna.metric(rotulo, valor)
 
 
@@ -82,7 +82,7 @@ def secao_classificacao(recorte: analise.Recorte, times: pd.DataFrame) -> None:
     elif not recorte.time:
         st.header('🏆 Mais vitórias no período')
         lideres = analise.mais_vitorias(recorte.linhas)
-        for coluna, (nome, total) in zip(st.columns(5), lideres.items()):
+        for coluna, (nome, total) in zip(st.columns(5), lideres.items(), strict=False):
             coluna.image(escudo(nome), width=80)
             coluna.metric(nome, total)
 
