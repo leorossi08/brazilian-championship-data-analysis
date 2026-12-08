@@ -30,7 +30,9 @@ def barras_resultado(grupos: dict[str, pd.DataFrame], titulo: str) -> Figure | N
     figura.update_traces(texttemplate='%{text:.0f}%', textposition='inside',
                          marker_line_color='white', marker_line_width=2)
     figura.update_layout(
-        height=130 + 55 * len(partes), xaxis_title=None, yaxis_title=None,
+        # Margens fixas: com as padrão, um gráfico de uma barra ficava sem área útil.
+        height=110 + 55 * len(partes), margin=dict(t=90, b=10, l=10, r=10),
+        xaxis_title=None, yaxis_title=None,
         xaxis_visible=False, legend_title_text=None,
         legend=dict(orientation='h', y=1.02, yanchor='bottom', x=0))
     return figura
