@@ -26,25 +26,26 @@ def test_temporada_2020_termina_em_2021():
     assert dados.temporada_da_data(datas).tolist() == [2020, 2021, 2026]
 
 
-def partida(temporada=2022, **valores):
-    linha = {'temporada': temporada}
-    for lado in ('mandante', 'visitante'):
-        for coluna in dados.ESTATISTICAS:
-            linha[f'{lado}_{coluna}'] = valores.get(f'{lado}_{coluna}', 0.0)
-    return pd.DataFrame([linha])
+@pytest.fixture
+def partida_zerada(criar_partida):
+    """Como a fonte entrega um jogo sem coleta: tudo zero."""
+    def criar(temporada=2022, **valores):
+        zeros = dict.fromkeys(dados.colunas_estatisticas(), 0.0)
+        return pd.DataFrame([criar_partida(temporada=temporada, **{**zeros, **valores})])
+    return criar
 
 
-def test_partida_sem_chutes_fica_toda_nula():
-    limpa = dados.marcar_ausentes(partida())
+def test_partida_sem_chutes_fica_toda_nula(partida_zerada):
+    limpa = dados.marcar_ausentes(partida_zerada())
     assert np.isnan(limpa.loc[0, 'mandante_cartao_vermelho'])
 
 
-def test_zero_real_e_preservado_quando_ha_dados():
-    limpa = dados.marcar_ausentes(partida(mandante_chutes=10.0, visitante_chutes=8.0))
+def test_zero_real_e_preservado_quando_ha_dados(partida_zerada):
+    limpa = dados.marcar_ausentes(partida_zerada(mandante_chutes=10.0, visitante_chutes=8.0))
     assert limpa.loc[0, 'mandante_cartao_vermelho'] == 0
 
 
-def test_chutes_no_alvo_antes_de_2017_e_nulo():
+def test_chutes_no_alvo_antes_de_2017_e_nulo(partida_zerada):
     limpa = dados.marcar_ausentes(
-        partida(2016, mandante_chutes=10.0, mandante_chutes_no_alvo=3.0))
+        partida_zerada(2016, mandante_chutes=10.0, mandante_chutes_no_alvo=3.0))
     assert np.isnan(limpa.loc[0, 'mandante_chutes_no_alvo'])

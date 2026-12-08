@@ -11,7 +11,8 @@ ESTATISTICAS = [
     'chutes', 'chutes_no_alvo', 'posse_de_bola', 'passes', 'precisao_passes',
     'faltas', 'cartao_amarelo', 'cartao_vermelho', 'impedimentos', 'escanteios',
 ]
-CHAVE = ['temporada', 'mandante', 'visitante']
+LADOS = ('mandante', 'visitante')
+CHAVE = ['temporada', *LADOS]
 PRIMEIRO_ANO_FOOTBALL_DATA = 2012
 # Antes disso a fonte registra quase só zeros em "chutes no alvo".
 PRIMEIRO_ANO_CHUTES_NO_ALVO = 2017
@@ -28,6 +29,11 @@ NOMES_JSON = {
     'Impedimentos': 'impedimentos',
     'Escanteios': 'escanteios',
 }
+
+
+def colunas_estatisticas(estatisticas: list[str] = ESTATISTICAS) -> list[str]:
+    """Nomes das colunas dos dois lados: mandante_chutes, ..., visitante_chutes."""
+    return [f'{lado}_{coluna}' for lado in LADOS for coluna in estatisticas]
 
 
 def para_numero(serie: pd.Series) -> pd.Series:
@@ -50,8 +56,7 @@ def marcar_ausentes(partidas: pd.DataFrame) -> pd.DataFrame:
         return (df[f'mandante_{coluna}'].fillna(0) == 0) & (df[f'visitante_{coluna}'].fillna(0) == 0)
 
     def anular(linhas, colunas):
-        alvo = [f'{lado}_{c}' for lado in ('mandante', 'visitante') for c in colunas]
-        df.loc[linhas, alvo] = np.nan
+        df.loc[linhas, colunas_estatisticas(colunas)] = np.nan
 
     # Sem nenhum chute dos dois lados: a partida não tem estatística alguma.
     anular(zerado_nos_dois('chutes'), ESTATISTICAS)
@@ -72,7 +77,7 @@ def ler_adaoduque(pasta: Path) -> pd.DataFrame:
         'ID': 'partida_id', 'rodata': 'rodada',
         'mandante_Placar': 'gols_mandante', 'visitante_Placar': 'gols_visitante',
     })
-    for lado in ('mandante', 'visitante'):
+    for lado in LADOS:
         partidas[lado] = partidas[lado].map(padronizar_time)
 
     stats['clube'] = stats['clube'].map(padronizar_time)
@@ -80,7 +85,7 @@ def ler_adaoduque(pasta: Path) -> pd.DataFrame:
         stats[coluna] = para_numero(stats[coluna])
 
     # Uma linha por (partida, clube) vira duas famílias de colunas na partida.
-    for lado in ('mandante', 'visitante'):
+    for lado in LADOS:
         do_lado = stats[['partida_id', 'clube', *ESTATISTICAS]].rename(
             columns={'clube': lado, **{c: f'{lado}_{c}' for c in ESTATISTICAS}})
         partidas = partidas.merge(do_lado, on=['partida_id', lado], how='left', validate='1:1')
@@ -107,9 +112,8 @@ def ler_json_temporada(caminho: Path, temporada: int) -> pd.DataFrame:
             linhas.append(linha)
 
     df = pd.DataFrame(linhas)
-    for lado in ('mandante', 'visitante'):
-        for coluna in ESTATISTICAS:
-            df[f'{lado}_{coluna}'] = para_numero(df[f'{lado}_{coluna}'])
+    for coluna in colunas_estatisticas():
+        df[coluna] = para_numero(df[coluna])
     return df
 
 
@@ -132,7 +136,7 @@ def montar_partidas(historico: pd.DataFrame, resultados: pd.DataFrame) -> pd.Dat
     Até 2011 vale o histórico; de 2012 em diante o placar é do football-data
     e o histórico só contribui com rodada e estatísticas.
     """
-    colunas_stats = [f'{lado}_{c}' for lado in ('mandante', 'visitante') for c in ESTATISTICAS]
+    colunas_stats = colunas_estatisticas()
     antigas = historico[historico['temporada'] < PRIMEIRO_ANO_FOOTBALL_DATA]
     complemento = historico[historico['temporada'] >= PRIMEIRO_ANO_FOOTBALL_DATA]
 

@@ -9,13 +9,9 @@ from pathlib import Path
 
 import pandas as pd
 
-RAIZ = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(RAIZ / 'src'))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'src'))
 
-from brasileirao import dados  # noqa: E402
-
-BRUTOS = RAIZ / 'data' / 'raw'
-SAIDA = RAIZ / 'data' / 'processed' / 'partidas.parquet'
+from brasileirao import caminhos, carga, dados  # noqa: E402
 
 # Commit fixo: a mesma execução dá sempre o mesmo resultado.
 ADAODUQUE = ('https://raw.githubusercontent.com/adaoduque/Brasileirao_Dataset/'
@@ -29,9 +25,9 @@ FONTES = {
 
 
 def baixar(atualizar: bool) -> None:
-    BRUTOS.mkdir(parents=True, exist_ok=True)
+    caminhos.DADOS_BRUTOS.mkdir(parents=True, exist_ok=True)
     for nome, url in FONTES.items():
-        destino = BRUTOS / nome
+        destino = caminhos.DADOS_BRUTOS / nome
         if destino.exists() and not (atualizar and nome.startswith('football-data')):
             continue
         print(f'baixando {nome}')
@@ -42,15 +38,16 @@ def baixar(atualizar: bool) -> None:
 def main() -> None:
     baixar('--atualizar' in sys.argv)
     historico = pd.concat([
-        dados.ler_adaoduque(BRUTOS),
-        dados.ler_json_temporada(BRUTOS / 'brasileirao-2025.json', 2025),
+        dados.ler_adaoduque(caminhos.DADOS_BRUTOS),
+        dados.ler_json_temporada(caminhos.DADOS_BRUTOS / 'brasileirao-2025.json', 2025),
     ], ignore_index=True)
     partidas = dados.montar_partidas(
-        historico, dados.ler_football_data(BRUTOS / 'football-data-BRA.csv'))
+        historico, dados.ler_football_data(caminhos.DADOS_BRUTOS / 'football-data-BRA.csv'))
 
-    SAIDA.parent.mkdir(parents=True, exist_ok=True)
-    partidas.to_parquet(SAIDA, index=False)
-    print(f'{len(partidas)} partidas em {SAIDA.relative_to(RAIZ)}')
+    carga.validar_partidas(partidas)  # não grava uma tabela inválida
+    caminhos.PARTIDAS.parent.mkdir(parents=True, exist_ok=True)
+    partidas.to_parquet(caminhos.PARTIDAS, index=False)
+    print(f'{len(partidas)} partidas em {caminhos.PARTIDAS.relative_to(caminhos.RAIZ)}')
 
 
 if __name__ == '__main__':

@@ -1,27 +1,22 @@
-import numpy as np
 import pandas as pd
 import pytest
 
-from brasileirao import analise
-from brasileirao.dados import ESTATISTICAS
-
-
-def jogo(mandante, visitante, placar, posse=(np.nan, np.nan), chutes=(np.nan, np.nan)):
-    linha = {'temporada': 2022, 'mandante': mandante, 'visitante': visitante,
-             'gols_mandante': placar[0], 'gols_visitante': placar[1]}
-    for coluna in ESTATISTICAS:
-        linha[f'mandante_{coluna}'] = linha[f'visitante_{coluna}'] = np.nan
-    linha['mandante_posse_de_bola'], linha['visitante_posse_de_bola'] = posse
-    linha['mandante_chutes'], linha['visitante_chutes'] = chutes
-    return linha
+from brasileirao import analise, carga
 
 
 @pytest.fixture
-def times():
-    return analise.por_time(pd.DataFrame([
-        jogo('Bahia', 'Santos', (0, 0)),
-        jogo('Santos', 'Bahia', (2, 1), posse=(35.0, 65.0), chutes=(12, 9)),
-    ]))
+def partidas(criar_partida):
+    return pd.DataFrame([
+        criar_partida('Bahia', 'Santos', (0, 0)),
+        criar_partida('Santos', 'Bahia', (2, 1),
+                      mandante_posse_de_bola=35.0, visitante_posse_de_bola=65.0,
+                      mandante_chutes=12.0, visitante_chutes=9.0),
+    ])
+
+
+@pytest.fixture
+def times(partidas):
+    return analise.por_time(partidas)
 
 
 def test_cada_time_ve_o_proprio_resultado(times):
@@ -49,18 +44,53 @@ def test_resumo_vazio_nao_quebra(times):
     assert analise.resumo_resultados(times.iloc[0:0])['percentual'].tolist() == [0, 0, 0]
 
 
+def test_recorte_filtra_temporada_e_time(criar_partida):
+    partidas = pd.DataFrame([
+        criar_partida('Bahia', 'Santos', temporada=2021),
+        criar_partida('Bahia', 'Santos', temporada=2022),
+        criar_partida('Gremio', 'Vasco', temporada=2022),
+    ])
+    times = analise.por_time(partidas)
+
+    tudo = analise.Recorte.criar(partidas, times)
+    assert (tudo.periodo, len(tudo.partidas), len(tudo.linhas)) == ('2021–2022', 3, 6)
+
+    santos = analise.Recorte.criar(partidas, times, 2022, 'Santos')
+    assert (santos.periodo, len(santos.partidas)) == ('2022', 1)
+    assert santos.linhas['time'].tolist() == ['Santos']
+    assert analise.times_disponiveis(times, 2021) == ['Bahia', 'Santos']
+
+
+def test_resumos_do_time(times, partidas):
+    santos = times[times['time'] == 'Santos']
+    assert analise.resumo_do_time(santos) == {
+        'Jogos': 2, 'Vitórias': 1, 'Empates': 1, 'Derrotas': 0, 'Gols pró': 2, 'Gols contra': 1}
+    assert analise.total_de_gols(partidas) == 3
+    assert analise.mais_vitorias(times).to_dict() == {'Santos': 1}
+
+
+def test_evolucao_do_mando_deixa_anos_sem_jogos_nulos(criar_partida):
+    times = analise.por_time(pd.DataFrame([
+        criar_partida(placar=(1, 0), temporada=2020),
+        criar_partida(temporada=2022),
+    ]))
+    evolucao = analise.mando_por_temporada(times)
+    assert evolucao.loc[2020].tolist() == [100, 0, 0]
+    assert evolucao.loc[2021].isna().all()
+
+
 CAMPEOES = {
     2003: 'Cruzeiro', 2004: 'Santos', 2005: 'Corinthians', 2006: 'Sao Paulo',
     2007: 'Sao Paulo', 2008: 'Sao Paulo', 2009: 'Flamengo', 2010: 'Fluminense',
     2011: 'Corinthians', 2012: 'Fluminense', 2013: 'Cruzeiro', 2014: 'Cruzeiro',
     2015: 'Corinthians', 2016: 'Palmeiras', 2017: 'Corinthians', 2018: 'Palmeiras',
     2019: 'Flamengo', 2020: 'Flamengo', 2021: 'Atletico-MG', 2022: 'Palmeiras',
-    2023: 'Palmeiras', 2024: 'Botafogo-RJ', 2025: 'Flamengo',
+    2023: 'Palmeiras', 2024: 'Botafogo-RJ', 2025: 'Flamengo', 2026: 'Flamengo',
 }
 
 
 def test_campeoes_calculados_batem_com_os_oficiais():
     """Confere o dataset gerado de ponta a ponta."""
-    times = analise.por_time(analise.carregar_partidas())
+    times = analise.por_time(carga.carregar_partidas())
     calculados = {ano: analise.classificacao(times, ano).loc[1, 'time'] for ano in CAMPEOES}
     assert calculados == CAMPEOES

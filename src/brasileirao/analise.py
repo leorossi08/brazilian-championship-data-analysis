@@ -1,17 +1,12 @@
-"""Análises usadas pelo dashboard e pelo notebook."""
-from pathlib import Path
+"""Regras de análise usadas pelo dashboard e pelo notebook. Sem leitura de arquivo nem tela."""
+from dataclasses import dataclass
 
 import numpy as np
 import pandas as pd
 
 from .dados import ESTATISTICAS
 
-CAMINHO_PARTIDAS = Path(__file__).resolve().parents[2] / 'data' / 'processed' / 'partidas.parquet'
 RESULTADOS = ['Vitória', 'Empate', 'Derrota']
-
-
-def carregar_partidas() -> pd.DataFrame:
-    return pd.read_parquet(CAMINHO_PARTIDAS)
 
 
 def por_time(partidas: pd.DataFrame) -> pd.DataFrame:
@@ -77,7 +72,72 @@ def classificacao(times: pd.DataFrame, temporada: int) -> pd.DataFrame:
 
 
 def mando_por_temporada(times: pd.DataFrame) -> pd.DataFrame:
-    """Percentual de resultados do mandante em cada temporada."""
+    """Percentual de resultados em casa por temporada.
+
+    Anos sem jogos no meio do período ficam nulos (time fora da Série A).
+    """
     casa = times[times['mando'] == 'Casa']
     tabela = pd.crosstab(casa['temporada'], casa['resultado'], normalize='index') * 100
-    return tabela.reindex(columns=RESULTADOS, fill_value=0.0)
+    tabela = tabela.reindex(columns=RESULTADOS, fill_value=0.0)
+    anos = pd.RangeIndex(tabela.index.min(), tabela.index.max() + 1, name='temporada')
+    return tabela.reindex(anos)
+
+
+def criterios(times: pd.DataFrame) -> dict[str, pd.DataFrame]:
+    """Os critérios comparados na análise: nome -> jogos que o atendem."""
+    return {
+        'Mais posse': teve_mais(times, 'posse_de_bola'),
+        'Mais chutes': teve_mais(times, 'chutes'),
+        'Mais chutes no alvo': teve_mais(times, 'chutes_no_alvo'),
+        'Menos posse e mais chutes': contra_ataque(times),
+    }
+
+
+def resumo_do_time(times: pd.DataFrame) -> dict[str, int]:
+    """Campanha das linhas de um time já filtrado."""
+    contagem = times['resultado'].value_counts()
+    return {
+        'Jogos': len(times),
+        'Vitórias': int(contagem.get('Vitória', 0)),
+        'Empates': int(contagem.get('Empate', 0)),
+        'Derrotas': int(contagem.get('Derrota', 0)),
+        'Gols pró': int(times['gols_pro'].sum()),
+        'Gols contra': int(times['gols_contra'].sum()),
+    }
+
+
+def total_de_gols(partidas: pd.DataFrame) -> int:
+    return int(partidas['gols_mandante'].sum() + partidas['gols_visitante'].sum())
+
+
+def mais_vitorias(times: pd.DataFrame, quantos: int = 5) -> pd.Series:
+    return times.loc[times['resultado'] == 'Vitória', 'time'].value_counts().head(quantos)
+
+
+@dataclass(frozen=True)
+class Recorte:
+    """O que os filtros selecionaram. Todas as seções da tela leem daqui."""
+
+    temporada: int | None
+    time: str | None
+    partidas: pd.DataFrame  # uma linha por jogo
+    linhas: pd.DataFrame    # uma linha por time por jogo (só o time, se houver)
+    periodo: str
+
+    @classmethod
+    def criar(cls, partidas: pd.DataFrame, times: pd.DataFrame,
+              temporada: int | None = None, time: str | None = None) -> 'Recorte':
+        periodo = str(temporada or f"{times['temporada'].min()}–{times['temporada'].max()}")
+        if temporada:
+            partidas = partidas[partidas['temporada'] == temporada]
+            times = times[times['temporada'] == temporada]
+        if time:
+            partidas = partidas[(partidas['mandante'] == time) | (partidas['visitante'] == time)]
+            times = times[times['time'] == time]
+        return cls(temporada, time, partidas, times, periodo)
+
+
+def times_disponiveis(times: pd.DataFrame, temporada: int | None = None) -> list[str]:
+    if temporada:
+        times = times[times['temporada'] == temporada]
+    return sorted(times['time'].unique())
